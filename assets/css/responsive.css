@@ -1,0 +1,506 @@
+/**
+ * BJJ INDIA ASSOCIATES - GLOBAL DESIGN SYSTEM
+ * responsive.css - Responsive Media Queries & Fluid Breakpoints
+ * 
+ * Strict Requirement:
+ * - External CSS only.
+ * - Fluid spacing, responsive typography, and mobile-friendly layouts.
+ * - Prevents horizontal overflow across all screen sizes.
+ * - Breakpoints:
+ *   - Desktop / Wide: >= 1200px
+ *   - Laptop / Standard: 992px - 1199.98px
+ *   - Tablet: 768px - 991.98px
+ *   - Mobile Landscape: 576px - 767.98px
+ *   - Mobile Portrait: < 576px
+ */
+
+/* ==========================================================================
+   1. GLOBAL OVERFLOW & BASE RESPONSIVE DEFENSES
+   ========================================================================== */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Ensure all media and tables scale safely */
+img, video, iframe, embed, object {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   2. LARGE SCREENS & LAPTOPS (max-width: 1199.98px)
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+    .bjj-container {
+        max-width: 960px;
+    }
+
+    .bjj-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-pricing-grid {
+        gap: var(--space-md);
+    }
+}
+
+/* ==========================================================================
+   3. TABLETS & COMPACT LAPTOPS (max-width: 991.98px)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .bjj-container {
+        max-width: 720px;
+    }
+
+    /* Kickpro / Rumble Split Hero Stacking */
+    .bjj-hero-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Grids */
+    .bjj-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    /* Navigation collapse pattern */
+    .bjj-nav-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .bjj-nav-cta {
+        order: 2;
+        margin-left: auto;
+        margin-right: var(--space-md);
+    }
+
+    .bjj-nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background-color: var(--bg-dark);
+        border-top: 1px solid var(--border-dark);
+        border-bottom: 2px solid var(--accent-color);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--space-md) var(--container-padding-fluid);
+        gap: var(--space-xs);
+        box-shadow: var(--shadow-dark-card);
+    }
+
+    .bjj-nav-links.bjj-nav-open {
+        display: flex;
+    }
+
+    .bjj-nav-item {
+        width: 100%;
+    }
+
+    .bjj-nav-link {
+        display: block;
+        width: 100%;
+        padding: var(--space-sm) 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .bjj-nav-link::after {
+        display: none;
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-hero-title {
+        letter-spacing: normal;
+    }
+}
+
+/* ==========================================================================
+   4. MOBILE PHONES & COMPACT TABLETS (max-width: 767.98px)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+    .bjj-container {
+        max-width: 540px;
+    }
+
+    /* Stack multi-column grids */
+    .bjj-grid-2,
+    .bjj-grid-3,
+    .bjj-grid-4 {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    /* Hero section */
+    .bjj-hero {
+        padding-top: var(--space-2xl);
+        padding-bottom: var(--space-2xl);
+        text-align: left;
+    }
+
+    .bjj-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-sm);
+    }
+
+    .bjj-hero-actions .bjj-btn {
+        width: 100%;
+    }
+
+    /* Section Headers */
+    .bjj-section-header {
+        margin-bottom: var(--space-xl);
+    }
+
+    /* Cards */
+    .bjj-card-header,
+    .bjj-card-body {
+        padding: var(--space-md);
+    }
+
+    .bjj-card-footer {
+        padding: var(--space-sm) var(--space-md);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+    }
+
+    .bjj-card-footer .bjj-btn {
+        width: 100%;
+    }
+
+    /* Schedule row on mobile */
+    .bjj-schedule-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+        padding: var(--space-md) 0;
+    }
+
+    .bjj-schedule-time {
+        font-size: 1.1rem;
+        color: var(--accent-color);
+    }
+
+    .bjj-marquee-item {
+        font-size: 1.15rem;
+    }
+
+    /* Slider controls on mobile */
+    .bjj-slider-nav-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.15rem;
+    }
+
+    .bjj-slider-prev {
+        left: 8px;
+    }
+
+    .bjj-slider-next {
+        right: 8px;
+    }
+
+    .bjj-slider-dots {
+        bottom: 16px;
+    }
+
+    /* Topbar on mobile */
+    .bjj-topbar-inner {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    }
+
+    /* Ticker on mobile */
+    .bjj-ticker-inner {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+
+    /* CTA Banner on mobile */
+    .bjj-cta-banner {
+        padding: var(--space-xl) var(--space-md);
+        text-align: left;
+    }
+
+    .bjj-cta-banner .bjj-btn {
+        width: 100%;
+    }
+
+    /* Card Media on mobile */
+    .bjj-card-media {
+        height: 180px;
+    }
+
+    /* Filter pills horizontal scroll */
+    .bjj-filter-group {
+        overflow-x: auto;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Brand Logo adjustments */
+    .bjj-brand-emblem {
+        width: 38px;
+        height: 38px;
+        font-size: 1.25rem;
+    }
+
+    .bjj-brand-title {
+        font-size: 1.25rem;
+    }
+
+    .bjj-brand-subtitle {
+        font-size: 0.55rem;
+    }
+
+    /* Tables */
+    .bjj-table-wrapper {
+        border-radius: var(--radius-sm);
+        box-shadow: inset -8px 0 8px -8px rgba(0, 0, 0, 0.15);
+    }
+
+    .bjj-table th,
+    .bjj-table td {
+        padding: 10px 12px;
+        font-size: var(--fs-caption);
+    }
+
+    /* Footer */
+    .bjj-footer {
+        padding-top: var(--space-2xl);
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+
+    .bjj-footer-bottom {
+        flex-direction: column;
+        gap: var(--space-sm);
+        text-align: center;
+    }
+}
+
+/* ==========================================================================
+   5. SMALL MOBILE PHONES (max-width: 575.98px)
+   ========================================================================== */
+@media (max-width: 575.98px) {
+    .bjj-container {
+        padding-left: var(--space-md);
+        padding-right: var(--space-md);
+    }
+
+    /* Touch target comfort */
+    .bjj-btn {
+        min-height: 46px;
+        padding: 12px 20px;
+    }
+
+    .bjj-input,
+    .bjj-select,
+    .bjj-textarea {
+        min-height: 46px;
+        font-size: 16px; /* Prevents auto-zoom on iOS safari */
+    }
+
+    .bjj-nav-cta {
+        display: none; /* Hide top CTA to prevent crowding, accessible inside mobile menu */
+    }
+
+    .bjj-card-stat {
+        padding: var(--space-lg) var(--space-md);
+    }
+
+    .bjj-stat-value {
+        font-size: clamp(2.25rem, 8vw, 3rem);
+    }
+}
+
+/* ==========================================================================
+   6. REFERENCE DESIGN PATTERN RESPONSIVE RULES
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .bjj-journey-grid,
+    .bjj-curriculum-grid,
+    .bjj-promo-banner-split {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-journey-visuals {
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .bjj-about-collage-wrap {
+        max-width: 540px;
+        margin: 0 auto;
+    }
+
+    .bjj-about-main-img {
+        height: 400px;
+    }
+
+    .bjj-curriculum-img {
+        height: 400px;
+    }
+
+    .bjj-promo-img-frame {
+        height: 320px;
+    }
+    .bjj-curriculum-rating-card {
+        left: 16px;
+        top: 16px;
+    }
+
+    .bjj-testimonial-footer-trust {
+        margin-top: var(--space-xl);
+        padding-top: var(--space-md);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .bjj-about-feature-grid,
+    .bjj-promo-box-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .bjj-about-floating-card {
+        right: 0;
+        bottom: -15px;
+        max-width: 250px;
+        padding: var(--space-xs) var(--space-sm);
+    }
+
+    .bjj-about-card-thumb {
+        width: 56px;
+        height: 56px;
+    }
+
+    .bjj-about-main-img {
+        height: 340px;
+    }
+
+    .bjj-journey-img {
+        height: 300px;
+    }
+
+    .bjj-curriculum-img {
+        height: 320px;
+    }
+
+    .bjj-floating-seal {
+        width: 76px;
+        height: 76px;
+    }
+
+    .bjj-floating-seal-icon {
+        font-size: 1.15rem;
+    }
+
+    .bjj-floating-seal-text {
+        font-size: 0.58rem;
+    }
+
+    .bjj-hero-banner-content {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .bjj-hero-banner-title {
+        font-size: clamp(2rem, 6.8vw, 2.75rem);
+    }
+
+    .bjj-hero-banner-lead {
+        font-size: var(--fs-body);
+        margin-bottom: var(--space-lg);
+    }
+
+    .bjj-hero-banner-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-sm);
+    }
+
+    .bjj-btn-hero-solid,
+    .bjj-btn-hero-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-hero-stat-widget {
+        margin-top: var(--space-lg);
+        max-width: 100%;
+    }
+
+    .bjj-step-card {
+        gap: var(--space-md);
+        padding: var(--space-md);
+    }
+
+    .bjj-step-number {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .bjj-pricing-trust-row {
+        gap: var(--space-md);
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bjj-services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .bjj-service-card {
+        aspect-ratio: 1 / 1.15;
+    }
+
+    .bjj-btn-more-classes {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .bjj-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    .bjj-service-card {
+        aspect-ratio: 1 / 1.25;
+    }
+    .bjj-service-card:nth-child(5) {
+        grid-column: span 2;
+    }
+}

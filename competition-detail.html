@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BJJ India Associates - Competition Details: Competing Fight Clubs, Match Winners, Official Scores, and Upcoming Tournament Brackets.">
+    <title>Competition Details | BJJ India Associates</title>
+    <!-- Bootstrap 5 (Grid & Layout Structure Only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@100;200;300;400;600;700;800;900&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <!-- BJJ Global Design System (External CSS Only) -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="bjj-topbar">
+        <div class="bjj-container">
+            <div class="bjj-topbar-inner">
+                <span>&#9733; Official National Competition Hub &bull; Brazilian Jiu-Jitsu India</span>
+                <span>IBJJF Lineage #IND-0428 &bull; Mat Desk: +91 98110 24560</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bjj-header">
+        <div class="bjj-container">
+            <nav class="bjj-navbar">
+                <a href="home.html" class="bjj-brand">
+                    <span class="bjj-brand-emblem">B</span>
+                    <div class="bjj-brand-text">
+                        <span class="bjj-brand-title">BJJ INDIA</span>
+                        <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                    </div>
+                </a>
+
+                <button class="bjj-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+                <ul class="bjj-nav-links">
+                    <li class="bjj-nav-item"><a href="home.html" class="bjj-nav-link">Home</a></li>
+                    <li class="bjj-nav-item"><a href="about.html" class="bjj-nav-link">About Us</a></li>
+                    <li class="bjj-nav-item"><a href="events.html" class="bjj-nav-link active">Competitions</a></li>
+                    <li class="bjj-nav-item"><a href="gallery.html" class="bjj-nav-link">Gallery</a></li>
+                    <li class="bjj-nav-item"><a href="contact.html" class="bjj-nav-link">Contact</a></li>
+                </ul>
+
+                <div class="bjj-nav-cta">
+                    <a href="contact.html" class="bjj-btn-nav">Join Membership</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Dynamic Competition Detail Hero Banner -->
+        <section class="bjj-hero bjj-comp-hero-national" id="bjjCompHero">
+            <div class="bjj-container">
+                <div class="bjj-hero-content">
+                    <a href="events.html" class="bjj-comp-back-link">&larr; Back to All Competitions</a>
+                    <div class="bjj-hero-badge">
+                        <span class="bjj-badge bjj-badge-accent" id="bjjCompStatusBadge">Upcoming &bull; Registration Open</span>
+                    </div>
+                    <h1 class="bjj-hero-title" id="bjjCompTitle">NATIONAL BJJ OPEN <span>CHAMPIONSHIP 2026</span></h1>
+                    <p class="bjj-hero-lead" id="bjjCompDesc">
+                        India's premier annual flagship competition featuring Gi and No-Gi divisions across certified fight clubs nationwide.
+                    </p>
+                    <div class="bjj-comp-hero-meta" id="bjjCompHeroMeta">
+                        <span><strong>Date:</strong> <span id="bjjCompDate">Dec 18 - 20, 2026</span></span>
+                        <span><strong>Venue:</strong> <span id="bjjCompVenue">Indira Gandhi Indoor Stadium, New Delhi</span></span>
+                        <span><strong>Format:</strong> <span id="bjjCompFormat">6-Bout Inter-Club Dual Meet (IBJJF Rules)</span></span>
+                        <span><strong>Matchup:</strong> <span id="bjjCompEntries">Spartans Combat Club vs. Alliance Jiu-Jitsu</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Competition Switcher Bar -->
+        <div class="bjj-comp-switcher-bar">
+            <div class="bjj-container">
+                <div class="bjj-comp-switcher-inner">
+                    <span class="bjj-comp-switcher-label">Switch Competition:</span>
+                    <div class="bjj-comp-switcher-pills" id="bjjCompSwitcher">
+                        <button type="button" class="bjj-comp-switch-btn active" data-comp="national-bjj-open-2026">National Open (Upcoming)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="south-india-open-2027">South India Open (Upcoming)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="all-india-nogi-cup-2027">No-Gi Sub-Only (Upcoming)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="western-india-gi-2027">Western India Gi (Upcoming)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="summer-grappling-open-2026">Summer Open (Ended)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="monsoon-coastal-classic-2026">Monsoon Classic (Ended)</button>
+                        <button type="button" class="bjj-comp-switch-btn" data-comp="spring-national-trials-2026">Spring Trials (Ended)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 1: Two Competing Fight Clubs Face-Off & Fighter Rosters -->
+        <section class="bjj-section bjj-section-bg-secondary">
+            <div class="bjj-container">
+                <div class="bjj-section-header">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Two-Club Dual Showdown</span>
+                    <h2 class="bjj-section-title" id="bjjClubsHeading">COMPETING <span>FIGHT CLUBS</span></h2>
+                    <p class="bjj-lead" id="bjjClubsSub">
+                        Official inter-club head-to-head competition between two sanctioned academies, including team scores, coaching staff, and fighter rosters.
+                    </p>
+                </div>
+
+                <div class="bjj-dual-faceoff" id="bjjDualFaceoff"></div>
+            </div>
+        </section>
+
+        <!-- Section 2A: ENDED COMPETITION VIEW - Winning Fight Club Banner, Bout Winners & Scores -->
+        <section class="bjj-section bjj-section-bg-primary bjj-is-hidden" id="bjjEndedResultsSection">
+            <div class="bjj-container">
+                <!-- Winning Fight Club Spotlight -->
+                <div class="bjj-ended-champion-banner">
+                    <div>
+                        <span class="bjj-badge bjj-badge-accent">&#127942; Official Dual Meet Winner</span>
+                        <h2 class="bjj-h2 bjj-text-light bjj-mt-md" id="bjjEndedChampTitle">SPARTANS COMBAT CLUB WINS THE DUAL MEET</h2>
+                        <p class="bjj-text-accent bjj-mt-sm" id="bjjEndedChampDesc">
+                            Secured victory in the head-to-head club series with decisive submission finishes and superior mat control across the card.
+                        </p>
+                    </div>
+                    <div class="bjj-ended-champion-stats" id="bjjEndedChampStats"></div>
+                </div>
+
+                <!-- Bout-by-Bout Fighter Results & Official Scores -->
+                <div class="bjj-section-header">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Bout-by-Bout Scorecard</span>
+                    <h2 class="bjj-section-title">FIGHTER RESULTS &amp; <span>OFFICIAL SCORES</span></h2>
+                    <p class="bjj-lead">
+                        Verified bout outcomes comparing each club's matched fighter, belt rank, finish method, and final scoreboard tally.
+                    </p>
+                </div>
+
+                <div class="bjj-dual-bouts-list" id="bjjCompWinnersList"></div>
+            </div>
+        </section>
+
+        <!-- Section 2B: UPCOMING COMPETITION VIEW - Scheduled Fighter Matchups & Logistics -->
+        <section class="bjj-section bjj-section-bg-primary" id="bjjUpcomingScheduleSection">
+            <div class="bjj-container">
+                <div class="bjj-section-header">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Official Fight Card</span>
+                    <h2 class="bjj-section-title">CONFIRMED <span>FIGHTER MATCHUPS</span></h2>
+                    <p class="bjj-lead">
+                        Head-to-head pairings between both competing fight clubs showing fighter ranks, weights, records, and specialties.
+                    </p>
+                </div>
+
+                <div class="bjj-matchup-grid bjj-mb-xl" id="bjjCompMatchupsGrid"></div>
+
+                <!-- Competition Schedule & Weigh-In Cards -->
+                <div class="bjj-grid-3" id="bjjCompLogisticsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Section 3: Competition Arena Action Photos & Highlights -->
+        <section class="bjj-section bjj-section-bg-secondary" id="bjjCompGallerySection">
+            <div class="bjj-container">
+                <div class="bjj-section-header">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Arena Visuals &amp; Camp Highlights</span>
+                    <h2 class="bjj-section-title" id="bjjCompGalleryTitle">COMPETITION <span>ACTION HIGHLIGHTS</span></h2>
+                    <p class="bjj-lead" id="bjjCompGallerySub">
+                        Ringside photography, fight club preparation camps, and championship mat moments from this dual series.
+                    </p>
+                </div>
+
+                <div class="bjj-comp-photo-grid" id="bjjCompPhotoGrid"></div>
+            </div>
+        </section>
+
+        <!-- Final CTA Banner -->
+        <section class="bjj-cta-section bjj-section-bg-primary">
+            <div class="bjj-container">
+                <div class="bjj-cta-banner">
+                    <div>
+                        <span class="bjj-badge bjj-badge-accent">&#9733; Athlete &amp; Academy Desk</span>
+                        <h2 class="bjj-h2 bjj-mt-md bjj-text-light" id="bjjCompCtaTitle">REGISTER YOUR FIGHT CLUB OR ATHLETE FOR THIS COMPETITION</h2>
+                        <p class="bjj-text-accent bjj-mt-sm">
+                            Submit club rosters, verify IBJJF athlete licenses, or request official bracket sheets directly through the national secretariat.
+                        </p>
+                    </div>
+                    <div class="bjj-flex bjj-flex-wrap bjj-gap-sm">
+                        <a href="contact.html" class="bjj-btn bjj-btn-accent bjj-btn-lg">Register / Contact Desk &nearr;</a>
+                        <a href="events.html" class="bjj-btn bjj-btn-outline-light bjj-btn-lg">Browse All Competitions &nearr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bjj-footer">
+        <div class="bjj-container">
+            <div class="bjj-footer-grid">
+                <!-- Col 1: Brand & Social -->
+                <div class="bjj-footer-col">
+                    <a href="home.html" class="bjj-brand">
+                        <span class="bjj-brand-emblem">B</span>
+                        <div class="bjj-brand-text">
+                            <span class="bjj-brand-title bjj-text-light">BJJ INDIA</span>
+                            <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                        </div>
+                    </a>
+                    <p class="bjj-footer-desc">
+                        Official national governing academy for Brazilian Jiu-Jitsu in India. Dedicated to athlete welfare and authentic IBJJF standards.
+                    </p>
+                    <div class="bjj-social-links">
+                        <a href="https://instagram.com" class="bjj-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://youtube.com" class="bjj-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3v6z"/></svg>
+                        </a>
+                        <a href="https://facebook.com" class="bjj-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://twitter.com" class="bjj-social-link" aria-label="X (Twitter)" target="_blank" rel="noopener">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links (Compact 2-Col List) -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Quick Links</h3>
+                    <ul class="bjj-footer-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="ranking.html">Ranking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="news.html">Latest News</a></li>
+                        <li><a href="events.html">Competitions</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: National Secretariat Contact -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Contact</h3>
+                    <ul class="bjj-footer-contact-list">
+                        <li>JLN Stadium Complex, Lodhi Road,<br>New Delhi 110003, India</li>
+                        <li><a href="mailto:info@bjjindia.org">info@bjjindia.org</a></li>
+                        <li><a href="tel:+919811024560">+91 98110 24560</a></li>
+                    </ul>
+                    <span class="bjj-footer-cert">IBJJF Certified #IND-0428</span>
+                </div>
+            </div>
+
+            <div class="bjj-footer-bottom">
+                <p class="bjj-footer-copyright">&copy; 2026 BJJ India Associates. All rights reserved.</p>
+                <div class="bjj-footer-legal">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Safety Guidelines</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS (External JS Only) -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

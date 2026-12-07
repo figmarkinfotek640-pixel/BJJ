@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BJJ India Associates - Official Upcoming and Ended Competitions, Sanctioned Tournaments, and National Circuit Brackets across India.">
+    <title>Competitions | BJJ India Associates</title>
+    <!-- Bootstrap 5 (Grid & Layout Structure Only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@100;200;300;400;600;700;800;900&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <!-- BJJ Global Design System (External CSS Only) -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="bjj-topbar">
+        <div class="bjj-container">
+            <div class="bjj-topbar-inner">
+                <span>&#9733; Official National Championship Circuit &bull; Brazilian Jiu-Jitsu India</span>
+                <span>IBJJF Lineage #IND-0428 &bull; Mat Desk: +91 98110 24560</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bjj-header">
+        <div class="bjj-container">
+            <nav class="bjj-navbar">
+                <a href="home.html" class="bjj-brand">
+                    <span class="bjj-brand-emblem">B</span>
+                    <div class="bjj-brand-text">
+                        <span class="bjj-brand-title">BJJ INDIA</span>
+                        <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                    </div>
+                </a>
+
+                <button class="bjj-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+                <ul class="bjj-nav-links">
+                    <li class="bjj-nav-item"><a href="home.html" class="bjj-nav-link">Home</a></li>
+                    <li class="bjj-nav-item"><a href="about.html" class="bjj-nav-link">About Us</a></li>
+                    <li class="bjj-nav-item"><a href="events.html" class="bjj-nav-link active">Competitions</a></li>
+                    <li class="bjj-nav-item"><a href="gallery.html" class="bjj-nav-link">Gallery</a></li>
+                    <li class="bjj-nav-item"><a href="contact.html" class="bjj-nav-link">Contact</a></li>
+                </ul>
+
+                <div class="bjj-nav-cta">
+                    <a href="contact.html" class="bjj-btn-nav">Join Membership</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner Hero with Background Image -->
+        <section class="bjj-hero bjj-hero-bg-events">
+            <div class="bjj-container">
+                <div class="bjj-hero-content">
+                    <div class="bjj-hero-badge">
+                        <span class="bjj-badge bjj-badge-accent">National Circuit 2026&ndash;2027 &bull; IBJJF Sanctioned</span>
+                    </div>
+                    <h1 class="bjj-hero-title">SANCTIONED <span>COMPETITIONS</span></h1>
+                    <p class="bjj-hero-lead">
+                        Explore upcoming IBJJF-regulated competitions open for registration alongside completed championship editions, finalized brackets, and verified podium records.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competition Filter Toolbar & Upcoming Competitions -->
+        <section class="bjj-section bjj-section-bg-secondary">
+            <div class="bjj-container">
+                <!-- Interactive Status Filter Navigation -->
+                <div class="bjj-filter-nav bjj-comp-filter-wrap bjj-reveal" id="bjjCompFilters" role="tablist" aria-label="Filter competitions by status">
+                    <button type="button" class="bjj-filter-btn active" data-comp-filter="all">All Competitions</button>
+                    <button type="button" class="bjj-filter-btn" data-comp-filter="upcoming">Upcoming Competitions</button>
+                    <button type="button" class="bjj-filter-btn" data-comp-filter="ended">Ended Competitions</button>
+                </div>
+
+                <!-- UPCOMING COMPETITIONS GROUP -->
+                <div class="bjj-comp-group" data-comp-group="upcoming">
+                    <div class="bjj-section-header bjj-reveal">
+                        <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Open for Registration</span>
+                        <h2 class="bjj-section-title">UPCOMING <span>COMPETITIONS</span></h2>
+                        <p class="bjj-lead">
+                            Sanctioned tournaments scheduled for the 2026&ndash;2027 national season. Official IBJJF rulesets, medical ringside teams, and digital live brackets.
+                        </p>
+                    </div>
+
+                    <div class="bjj-events-grid">
+                        <!-- Upcoming 1 -->
+                        <div class="bjj-event-card bjj-reveal">
+                            <div class="bjj-event-thumb-wrap">
+                                <img src="assets/images/banner (2).jpg" alt="National BJJ Open 2026" class="bjj-event-thumb" loading="lazy">
+                                <div class="bjj-event-date-badge">
+                                    <div class="bjj-event-date-day">18</div>
+                                    <div class="bjj-event-date-month">DEC</div>
+                                </div>
+                                <span class="bjj-event-status-pill">Registration Open</span>
+                            </div>
+                            <div class="bjj-event-body">
+                                <div class="bjj-event-meta-line">
+                                    <span>&#128197; Dec 18 - 20, 2026</span>
+                                    <span>&#9876; Spartans vs Alliance</span>
+                                </div>
+                                <h3 class="bjj-event-title">National BJJ Open: Spartans vs. Alliance</h3>
+                                <p class="bjj-event-desc">
+                                    Flagship 5-bout inter-club championship dual between defending champions Spartans Combat Club and Alliance Jiu-Jitsu India across Gi &amp; No-Gi brackets.
+                                </p>
+                                <div class="bjj-event-footer">
+                                    <span class="bjj-event-venue">&#128205; Indira Gandhi Indoor Stadium, New Delhi</span>
+                                    <a href="competition-detail.html?comp=national-bjj-open-2026" class="bjj-btn bjj-btn-primary bjj-btn-sm">View Details &amp; Clubs</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upcoming 2 -->
+                        <div class="bjj-event-card bjj-reveal">
+                            <div class="bjj-event-thumb-wrap">
+                                <img src="assets/images/bjj8.jpg" alt="South India Gi & No-Gi Regional Open" class="bjj-event-thumb" loading="lazy">
+                                <div class="bjj-event-date-badge">
+                                    <div class="bjj-event-date-day">14</div>
+                                    <div class="bjj-event-date-month">JAN</div>
+                                </div>
+                                <span class="bjj-event-status-pill">Early Bird</span>
+                            </div>
+                            <div class="bjj-event-body">
+                                <div class="bjj-event-meta-line">
+                                    <span>&#128197; Jan 14 - 16, 2027</span>
+                                    <span>&#9876; Guerilla vs Kerala Academy</span>
+                                </div>
+                                <h3 class="bjj-event-title">South India Dual: Guerilla BJJ vs. Kerala</h3>
+                                <p class="bjj-event-desc">
+                                    Southern 4-bout head-to-head club showdown in Bangalore pitting host squad Guerilla BJJ South Coast against visiting Kerala Grappling Academy.
+                                </p>
+                                <div class="bjj-event-footer">
+                                    <span class="bjj-event-venue">&#128205; Kanteerava Sports Center, Bangalore</span>
+                                    <a href="competition-detail.html?comp=south-india-open-2027" class="bjj-btn bjj-btn-primary bjj-btn-sm">View Details &amp; Clubs</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upcoming 3 -->
+                        <div class="bjj-event-card bjj-reveal">
+                            <div class="bjj-event-thumb-wrap">
+                                <img src="assets/images/bjj9.jpg" alt="All-India No-Gi Submission-Only Cup" class="bjj-event-thumb" loading="lazy">
+                                <div class="bjj-event-date-badge">
+                                    <div class="bjj-event-date-day">27</div>
+                                    <div class="bjj-event-date-month">FEB</div>
+                                </div>
+                                <span class="bjj-event-status-pill">Sub-Only Rules</span>
+                            </div>
+                            <div class="bjj-event-body">
+                                <div class="bjj-event-meta-line">
+                                    <span>&#128197; Feb 27 - Mar 01, 2027</span>
+                                    <span>&#9876; Mumbai Sub vs Spartans</span>
+                                </div>
+                                <h3 class="bjj-event-title">No-Gi Sub-Only: Mumbai vs. Spartans</h3>
+                                <p class="bjj-event-desc">
+                                    Submission-only 4-bout dual clash with EBI overtime and leg-lock legal rules between Mumbai Submissions &amp; Combat and Spartans Combat Club.
+                                </p>
+                                <div class="bjj-event-footer">
+                                    <span class="bjj-event-venue">&#128205; Andheri Sports Complex Arena, Mumbai</span>
+                                    <a href="competition-detail.html?comp=all-india-nogi-cup-2027" class="bjj-btn bjj-btn-primary bjj-btn-sm">View Details &amp; Clubs</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upcoming 4 -->
+                        <div class="bjj-event-card bjj-reveal">
+                            <div class="bjj-event-thumb-wrap">
+                                <img src="assets/images/bjj13.jpg" alt="Western India Championship & Masters Gi" class="bjj-event-thumb" loading="lazy">
+                                <div class="bjj-event-date-badge">
+                                    <div class="bjj-event-date-day">10</div>
+                                    <div class="bjj-event-date-month">APR</div>
+                                </div>
+                                <span class="bjj-event-status-pill">Upcoming</span>
+                            </div>
+                            <div class="bjj-event-body">
+                                <div class="bjj-event-meta-line">
+                                    <span>&#128197; Apr 10 - 12, 2027</span>
+                                    <span>&#9876; Pune Lab vs Gujarat Dojo</span>
+                                </div>
+                                <h3 class="bjj-event-title">Western India Gi: Pune Lab vs. Gujarat Dojo</h3>
+                                <p class="bjj-event-desc">
+                                    Traditional 4-bout IBJJF Gi team showdown in Pune between Pune Combat Lab and Gujarat Dojo Collective featuring Masters, Women, and Adult captains.
+                                </p>
+                                <div class="bjj-event-footer">
+                                    <span class="bjj-event-venue">&#128205; Balewadi Boxing &amp; Wrestling Hall, Pune</span>
+                                    <a href="competition-detail.html?comp=western-india-gi-2027" class="bjj-btn bjj-btn-primary bjj-btn-sm">View Details &amp; Clubs</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENDED COMPETITIONS ARCHIVE GROUP -->
+        <section class="bjj-section bjj-section-bg-primary bjj-comp-group" data-comp-group="ended">
+            <div class="bjj-container">
+                <div class="bjj-section-header bjj-reveal">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Completed Archive</span>
+                    <h2 class="bjj-section-title">ENDED <span>COMPETITIONS</span></h2>
+                    <p class="bjj-lead">
+                        Past sanctioned tournaments and championship editions with finalized podium standings, team medals, and verified ranking point awards.
+                    </p>
+                </div>
+
+                <div class="bjj-events-grid">
+                    <!-- Ended 1 -->
+                    <div class="bjj-event-card bjj-reveal">
+                        <div class="bjj-event-thumb-wrap">
+                            <img src="assets/images/banner3.jpg" alt="All-India Summer Grappling Open 2026" class="bjj-event-thumb" loading="lazy">
+                            <div class="bjj-event-date-badge bjj-event-date-ended">
+                                <div class="bjj-event-date-day">22</div>
+                                <div class="bjj-event-date-month">AUG</div>
+                            </div>
+                            <span class="bjj-event-status-pill bjj-event-status-ended">Ended &bull; Completed</span>
+                        </div>
+                        <div class="bjj-event-body">
+                            <div class="bjj-event-meta-line">
+                                <span>&#128197; Aug 22 - 23, 2026</span>
+                                <span>&#9876; Spartans vs Alliance</span>
+                            </div>
+                            <h3 class="bjj-event-title">Summer Grappling Open: Spartans vs. Alliance</h3>
+                            <p class="bjj-event-desc">
+                                Concluded 6-bout national inter-club dual in New Delhi. Spartans Combat Club claimed 3 submissions and 4 total bouts to defeat Alliance Jiu-Jitsu.
+                            </p>
+                            <div class="bjj-comp-winner-note">
+                                <span>&#127942; Winner: <strong>Spartans Combat Club</strong></span>
+                                <span>Score: 4 - 2</span>
+                            </div>
+                            <div class="bjj-event-footer">
+                                <span class="bjj-event-venue">&#128205; Talkatora Indoor Stadium, New Delhi</span>
+                                <a href="competition-detail.html?comp=summer-grappling-open-2026" class="bjj-btn bjj-btn-secondary bjj-btn-sm">Winners &amp; Scores</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ended 2 -->
+                    <div class="bjj-event-card bjj-reveal">
+                        <div class="bjj-event-thumb-wrap">
+                            <img src="assets/images/bjj10.jpg" alt="Monsoon Coastal Grappling Classic 2026" class="bjj-event-thumb" loading="lazy">
+                            <div class="bjj-event-date-badge bjj-event-date-ended">
+                                <div class="bjj-event-date-day">18</div>
+                                <div class="bjj-event-date-month">JUL</div>
+                            </div>
+                            <span class="bjj-event-status-pill bjj-event-status-ended">Ended &bull; Completed</span>
+                        </div>
+                        <div class="bjj-event-body">
+                            <div class="bjj-event-meta-line">
+                                <span>&#128197; Jul 18 - 19, 2026</span>
+                                <span>&#9876; Alliance vs Mumbai Sub</span>
+                            </div>
+                            <h3 class="bjj-event-title">Monsoon Classic: Alliance vs. Mumbai</h3>
+                            <p class="bjj-event-desc">
+                                Completed 4-bout coastal showdown in Goa where Alliance Jiu-Jitsu India overcame Mumbai Submissions &amp; Combat across Gi weight divisions.
+                            </p>
+                            <div class="bjj-comp-winner-note">
+                                <span>&#127942; Winner: <strong>Alliance Jiu-Jitsu</strong></span>
+                                <span>Score: 3 - 1</span>
+                            </div>
+                            <div class="bjj-event-footer">
+                                <span class="bjj-event-venue">&#128205; Peddem Indoor Stadium, Mapusa, Goa</span>
+                                <a href="competition-detail.html?comp=monsoon-coastal-classic-2026" class="bjj-btn bjj-btn-secondary bjj-btn-sm">Winners &amp; Scores</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ended 3 -->
+                    <div class="bjj-event-card bjj-reveal">
+                        <div class="bjj-event-thumb-wrap">
+                            <img src="assets/images/bjj12.jpg" alt="Spring National Trials & Gi Championship 2026" class="bjj-event-thumb" loading="lazy">
+                            <div class="bjj-event-date-badge bjj-event-date-ended">
+                                <div class="bjj-event-date-day">08</div>
+                                <div class="bjj-event-date-month">MAY</div>
+                            </div>
+                            <span class="bjj-event-status-pill bjj-event-status-ended">Ended &bull; Completed</span>
+                        </div>
+                        <div class="bjj-event-body">
+                            <div class="bjj-event-meta-line">
+                                <span>&#128197; May 08 - 09, 2026</span>
+                                <span>&#9876; Guerilla vs Spartans</span>
+                            </div>
+                            <h3 class="bjj-event-title">Spring Trials Dual: Guerilla vs. Spartans</h3>
+                            <p class="bjj-event-desc">
+                                Official 4-bout qualification showdown in New Delhi. Guerilla BJJ South Coast won 3 bouts to defeat host club Spartans Combat Club.
+                            </p>
+                            <div class="bjj-comp-winner-note">
+                                <span>&#127942; Winner: <strong>Guerilla BJJ</strong></span>
+                                <span>Score: 3 - 1</span>
+                            </div>
+                            <div class="bjj-event-footer">
+                                <span class="bjj-event-venue">&#128205; Spartans Combat Club, New Delhi</span>
+                                <a href="competition-detail.html?comp=spring-national-trials-2026" class="bjj-btn bjj-btn-secondary bjj-btn-sm">Winners &amp; Scores</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Unified CTA Banner Section -->
+        <section class="bjj-cta-section bjj-section-bg-secondary">
+            <div class="bjj-container">
+                <div class="bjj-cta-banner bjj-reveal">
+                    <div>
+                        <span class="bjj-badge bjj-badge-accent">&#9733; Host A Competition &bull; Sanctioned Protocols</span>
+                        <h2 class="bjj-h2 bjj-mt-md bjj-text-light">WANT TO HOST A SANCTIONED COMPETITION OR CHECK RESULTS?</h2>
+                        <p class="bjj-text-accent bjj-mt-sm">
+                            BJJ India Associates provides certified mat judges, electronic scoreboards, medical staffing, and verified bracket software. Strict IBJJF weigh-in protocols with zero weight tolerance apply to all competitions.
+                        </p>
+                    </div>
+                    <div class="bjj-flex bjj-flex-wrap bjj-gap-sm">
+                        <a href="contact.html" class="bjj-btn bjj-btn-accent bjj-btn-lg">Sanction a Competition &nearr;</a>
+                        <a href="competition-detail.html?comp=summer-grappling-open-2026" class="bjj-btn bjj-btn-outline-light bjj-btn-lg">View Past Competition Scores &nearr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bjj-footer">
+        <div class="bjj-container">
+            <div class="bjj-footer-grid">
+                <!-- Col 1: Brand & Social -->
+                <div class="bjj-footer-col">
+                    <a href="home.html" class="bjj-brand">
+                        <span class="bjj-brand-emblem">B</span>
+                        <div class="bjj-brand-text">
+                            <span class="bjj-brand-title bjj-text-light">BJJ INDIA</span>
+                            <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                        </div>
+                    </a>
+                    <p class="bjj-footer-desc">
+                        Official national governing academy for Brazilian Jiu-Jitsu in India. Dedicated to athlete welfare and authentic IBJJF standards.
+                    </p>
+                    <div class="bjj-social-links">
+                        <a href="https://instagram.com" class="bjj-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://youtube.com" class="bjj-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3v6z"/></svg>
+                        </a>
+                        <a href="https://facebook.com" class="bjj-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://twitter.com" class="bjj-social-link" aria-label="X (Twitter)" target="_blank" rel="noopener">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links (Compact 2-Col List) -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Quick Links</h3>
+                    <ul class="bjj-footer-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="ranking.html">Ranking</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="news.html">Latest News</a></li>
+                        <li><a href="events.html">Competitions</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: National Secretariat Contact -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Contact</h3>
+                    <ul class="bjj-footer-contact-list">
+                        <li>JLN Stadium Complex, Lodhi Road,<br>New Delhi 110003, India</li>
+                        <li><a href="mailto:info@bjjindia.org">info@bjjindia.org</a></li>
+                        <li><a href="tel:+919811024560">+91 98110 24560</a></li>
+                    </ul>
+                    <span class="bjj-footer-cert">IBJJF Certified #IND-0428</span>
+                </div>
+            </div>
+
+            <div class="bjj-footer-bottom">
+                <p class="bjj-footer-copyright">&copy; 2026 BJJ India Associates. All rights reserved.</p>
+                <div class="bjj-footer-legal">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Safety Guidelines</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS (External JS Only) -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
