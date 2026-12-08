@@ -140,12 +140,32 @@ document.addEventListener('DOMContentLoaded', function () {
         let slideInterval = null;
 
         function goToSlide(n) {
-            slides[currentSlide].classList.remove('active');
+            const nextIndex = (n + slides.length) % slides.length;
+            if (nextIndex === currentSlide) return;
+
+            const prevSlideEl = slides[currentSlide];
+            const nextSlideEl = slides[nextIndex];
+
+            if (prevSlideEl._exitTimer) {
+                clearTimeout(prevSlideEl._exitTimer);
+            }
+            if (nextSlideEl._exitTimer) {
+                clearTimeout(nextSlideEl._exitTimer);
+            }
+
+            prevSlideEl.classList.remove('active');
+            prevSlideEl.classList.add('is-exiting');
             if (dots[currentSlide]) dots[currentSlide].classList.remove('active');
 
-            currentSlide = (n + slides.length) % slides.length;
+            prevSlideEl._exitTimer = setTimeout(function () {
+                prevSlideEl.classList.remove('is-exiting');
+                prevSlideEl._exitTimer = null;
+            }, 900);
 
-            slides[currentSlide].classList.add('active');
+            currentSlide = nextIndex;
+
+            nextSlideEl.classList.remove('is-exiting');
+            nextSlideEl.classList.add('active');
             if (dots[currentSlide]) dots[currentSlide].classList.add('active');
         }
 
@@ -1521,6 +1541,54 @@ document.addEventListener('DOMContentLoaded', function () {
                         window.history.replaceState(null, '', '?comp=' + encodeURIComponent(targetComp));
                     }
                 }
+            });
+        });
+    }
+
+    // Courses Page Filter Controller
+    const courseFilterWrap = document.getElementById('bjjCourseFilters');
+    const courseCards = document.querySelectorAll('.bjj-course-card[data-course-cat]');
+    if (courseFilterWrap && courseCards.length > 0) {
+        const courseBtns = courseFilterWrap.querySelectorAll('.bjj-filter-btn');
+        courseBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                courseBtns.forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                const target = btn.getAttribute('data-course-filter') || 'all';
+                courseCards.forEach(function (card) {
+                    const cat = card.getAttribute('data-course-cat') || '';
+                    if (target === 'all' || cat.split(' ').indexOf(target) !== -1) {
+                        card.classList.remove('bjj-d-none');
+                    } else {
+                        card.classList.add('bjj-d-none');
+                    }
+                });
+            });
+        });
+    }
+
+    // Our Gyms Page Regional Filter Controller
+    const gymFilterWrap = document.getElementById('bjjGymFilters');
+    const gymsGrid = document.getElementById('bjjGymsGrid');
+    const gymCards = document.querySelectorAll('.bjj-gym-card[data-gym-region]');
+    if (gymFilterWrap && gymCards.length > 0) {
+        const gymBtns = gymFilterWrap.querySelectorAll('.bjj-filter-btn');
+        gymBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                gymBtns.forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                const target = btn.getAttribute('data-gym-filter') || 'all';
+                if (gymsGrid) {
+                    gymsGrid.classList.toggle('is-filtered', target !== 'all');
+                }
+                gymCards.forEach(function (card) {
+                    const region = card.getAttribute('data-gym-region') || '';
+                    if (target === 'all' || region.split(' ').indexOf(target) !== -1) {
+                        card.classList.remove('bjj-d-none');
+                    } else {
+                        card.classList.add('bjj-d-none');
+                    }
+                });
             });
         });
     }

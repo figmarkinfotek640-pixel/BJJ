@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Brazilian Jiu-Jitsu courses at BJJ India Associates — Gi Fundamentals, No-Gi Submission Grappling, Youth & Kids BJJ, Women's Self-Defense, and Competition Prep.">
+    <title>Courses &amp; Training Programs | BJJ India Associates</title>
+    <!-- Bootstrap 5 Grid & Base Layer -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@100;200;300;400;600;700;800;900&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    <!-- BJJ Global Design System (External CSS Only) -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="bjj-topbar">
+        <div class="bjj-container">
+            <div class="bjj-topbar-inner">
+                <div>
+                    <span class="bjj-topbar-badge">&#9733; Next National Championship</span>
+                    <span>National BJJ Open 2026 &bull; Dec 18&ndash;20 &bull; New Delhi Indoor Stadium</span>
+                </div>
+                <div>
+                    <span>Official IBJJF Lineage #IND-0428 &bull; Mat Desk: +91 98110 24560</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bjj-header">
+        <div class="bjj-container">
+            <nav class="bjj-navbar">
+                <a href="home.html" class="bjj-brand">
+                    <span class="bjj-brand-emblem">B</span>
+                    <div class="bjj-brand-text">
+                        <span class="bjj-brand-title">BJJ INDIA</span>
+                        <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                    </div>
+                </a>
+
+                <button class="bjj-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+                <ul class="bjj-nav-links">
+                    <li class="bjj-nav-item"><a href="home.html" class="bjj-nav-link">Home</a></li>
+                    <li class="bjj-nav-item"><a href="about.html" class="bjj-nav-link">About Us</a></li>
+                    <li class="bjj-nav-item"><a href="courses.html" class="bjj-nav-link active">Courses</a></li>
+                    <li class="bjj-nav-item"><a href="gyms.html" class="bjj-nav-link">Our Gyms</a></li>
+                    <li class="bjj-nav-item"><a href="events.html" class="bjj-nav-link">Competitions</a></li>
+                    <li class="bjj-nav-item"><a href="gallery.html" class="bjj-nav-link">Gallery</a></li>
+                    <li class="bjj-nav-item"><a href="contact.html" class="bjj-nav-link">Contact</a></li>
+                </ul>
+
+                <div class="bjj-nav-cta">
+                    <a href="contact.html" class="bjj-btn-nav">Join Membership</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner Hero with Background Image -->
+        <section class="bjj-hero bjj-hero-bg-courses">
+            <div class="bjj-container">
+                <div class="bjj-hero-content">
+                    <div class="bjj-hero-badge">
+                        <span class="bjj-badge bjj-badge-accent">Structured Curriculum &bull; All Belt Levels</span>
+                    </div>
+                    <h1 class="bjj-hero-title">BRAZILIAN JIU-JITSU <span>COURSES &amp; TRACKS</span></h1>
+                    <p class="bjj-hero-lead">
+                        Progressive, syllabus-driven Gi and No-Gi programs crafted for absolute beginners, youth
+                        athletes, working professionals, and national podium competitors.
+                    </p>
+                    <div class="bjj-hero-actions bjj-mt-md">
+                        <a href="#catalog" class="bjj-btn bjj-btn-accent">Explore All Courses &darr;</a>
+                        <a href="contact.html" class="bjj-btn bjj-btn-outline-light">Book Free Trial Class</a>
+                    </div>
+                    <div class="bjj-page-hero-stats">
+                        <div class="bjj-page-hero-stat">
+                            <strong>6 Tracks</strong>
+                            <span>Specialized Programs</span>
+                        </div>
+                        <div class="bjj-page-hero-stat">
+                            <strong>60 Min</strong>
+                            <span>Guided Mat Sessions</span>
+                        </div>
+                        <div class="bjj-page-hero-stat">
+                            <strong>7 Days</strong>
+                            <span>Weekly Training Access</span>
+                        </div>
+                        <div class="bjj-page-hero-stat">
+                            <strong>Loaner Gi</strong>
+                            <span>Provided For Free Trial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Filterable Course Catalog (Warm Sand Surface) -->
+        <section id="catalog" class="bjj-section bjj-section-bg-secondary">
+            <div class="bjj-container">
+                <div class="bjj-section-header bjj-text-center bjj-reveal">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Training Programs</span>
+                    <h2 class="bjj-section-title">CHOOSE YOUR <span>MAT PATHWAY</span></h2>
+                    <p class="bjj-lead">
+                        Filter by discipline or age group to find the program tailored to your goals, fitness level,
+                        and weekly schedule.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="bjj-filter-nav bjj-mb-xl bjj-reveal" id="bjjCourseFilters" role="tablist"
+                    aria-label="Filter courses by category">
+                    <button type="button" class="bjj-filter-btn active" data-course-filter="all">All Courses</button>
+                    <button type="button" class="bjj-filter-btn" data-course-filter="gi">Gi &amp; Fundamentals</button>
+                    <button type="button" class="bjj-filter-btn" data-course-filter="nogi">No-Gi Grappling</button>
+                    <button type="button" class="bjj-filter-btn" data-course-filter="youth">Youth &amp; Women</button>
+                    <button type="button" class="bjj-filter-btn" data-course-filter="elite">Competition &amp; Private</button>
+                </div>
+
+                <!-- Course Cards Grid -->
+                <div class="bjj-courses-grid">
+                    <!-- Course 1: Introduction to BJJ & Gi Fundamentals -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="gi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/bjj12.jpg" alt="Brazilian Jiu-Jitsu Gi Fundamentals class on mats"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">Beginner Friendly</span>
+                            <span class="bjj-course-format-pill">Traditional Gi &bull; White to Blue Belt</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">Introduction to BJJ &amp; Gi Fundamentals</h3>
+                            <p class="bjj-course-desc">
+                                Build an unshakeable foundation in posture, hip escapes, guard retention, self-defense
+                                distance management, and essential positional control in the Gi.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 60 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; 4x / Week</span>
+                                <span class="bjj-course-meta-pill">&#128101; Max 18 Mats</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Safe breakfalls, escapes &amp; closed guard mechanics</li>
+                                <li><span>&#10003;</span> Lapel &amp; sleeve grip control fundamentals</li>
+                                <li><span>&#10003;</span> Zero prior martial arts experience required</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Lead Instructor
+                                    <strong>Prof. Arjun Kapoor</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Book Trial &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 2: No-Gi Submission Grappling -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="nogi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/bjj1.jpg" alt="Athletes training No-Gi submission grappling"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">All Levels</span>
+                            <span class="bjj-course-format-pill">No-Gi &bull; Wrestling &amp; Submissions</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">No-Gi Submission Wrestling</h3>
+                            <p class="bjj-course-desc">
+                                Fast-paced submission grappling focused on underhooks, bodylock takedowns, scrambles,
+                                guillotine chains, and modern back-take systems without the Gi.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 60 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; 5x / Week</span>
+                                <span class="bjj-course-meta-pill">&#128293; High Tempo</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Takedown entries, snapdowns &amp; mat returns</li>
+                                <li><span>&#10003;</span> Darce, guillotine &amp; rear-naked choke sequences</li>
+                                <li><span>&#10003;</span> Leg entanglement defense &amp; passing flow</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Lead Instructor
+                                    <strong>Coach Rahul Verma</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Book Trial &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 3: Youth & Kids BJJ Academy -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="youth gi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/course-youth.jpg"
+                                alt="Indian BJJ black belt instructor teaching young kids in Gis"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">Ages 6&ndash;15</span>
+                            <span class="bjj-course-format-pill">Youth &amp; Teens &bull; Anti-Bullying</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">Youth &amp; Teens Martial Academy</h3>
+                            <p class="bjj-course-desc">
+                                Age-grouped classes developing balance, coordination, bully-proof verbal &amp; physical
+                                confidence, and respectful discipline in a supportive dojo culture.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 50 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; 3x / Week</span>
+                                <span class="bjj-course-meta-pill">&#128737; Parent Lounge</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Non-striking control &amp; calm conflict resolution</li>
+                                <li><span>&#10003;</span> IBJJF youth belt &amp; stripe milestones</li>
+                                <li><span>&#10003;</span> Agility drills &amp; cooperative partner games</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Lead Instructor
+                                    <strong>Prof. Ananya Sen</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Book Trial &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 4: Women's BJJ & Practical Self-Defense -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="youth gi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/bjj4.webp" alt="Female BJJ practitioner drilling guard pass control"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">Women Only Option</span>
+                            <span class="bjj-course-format-pill">Leverage &amp; Self-Defense</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">Women's BJJ &amp; Empowerment</h3>
+                            <p class="bjj-course-desc">
+                                Welcoming, ego-free sessions led by senior female instructors emphasizing leverage over
+                                strength, grip breaks, pin escapes, and athletic confidence.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 60 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; 3x / Week</span>
+                                <span class="bjj-course-meta-pill">&#10022; Ego-Free Mats</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Escaping mount, side control &amp; wrist grabs</li>
+                                <li><span>&#10003;</span> Technical guard attacks for smaller frames</li>
+                                <li><span>&#10003;</span> Supportive all-women sparring community</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Lead Instructor
+                                    <strong>Prof. Ananya Sen</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Book Trial &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 5: Competition Team & Positional Sparring -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="elite nogi gi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/bjj8.jpg" alt="Competition BJJ guard sweep in tournament training"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">Blue Belt+ / Comp</span>
+                            <span class="bjj-course-format-pill">Tournament Prep &bull; IBJJF Rules</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">National Competition Squad</h3>
+                            <p class="bjj-course-desc">
+                                High-intensity situational sparring, IBJJF point-scoring strategy, takedown-to-pass
+                                transitions, and conditioning camps for active national &amp; Asian circuit athletes.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 75 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; 5x / Week</span>
+                                <span class="bjj-course-meta-pill">&#127942; Podium Prep</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Clock management, advantages &amp; sweeps</li>
+                                <li><span>&#10003;</span> Timed 6-minute shark-tank positional rounds</li>
+                                <li><span>&#10003;</span> Video match review with black belt coaches</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Head Master
+                                    <strong>Prof. Vikram Rao</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Apply Now &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 6: Executive Masters & Private 1-on-1 -->
+                    <article class="bjj-course-card bjj-reveal" data-course-cat="elite gi">
+                        <div class="bjj-course-media">
+                            <img src="assets/images/bjj7.jpg" alt="Executive Masters and Private 1-on-1 BJJ coaching"
+                                class="bjj-course-img" loading="lazy">
+                            <div class="bjj-course-media-overlay"></div>
+                            <span class="bjj-course-level-badge">35+ / 1-on-1</span>
+                            <span class="bjj-course-format-pill">Custom Pacing &amp; Longevity</span>
+                        </div>
+                        <div class="bjj-course-body">
+                            <h3 class="bjj-course-title">Executive Masters &amp; Private 1-on-1</h3>
+                            <p class="bjj-course-desc">
+                                Joint-friendly, precision-focused Jiu-Jitsu designed for busy executives and practitioners
+                                35+, plus bespoke 1-on-1 technical private sessions built around your schedule.
+                            </p>
+                            <div class="bjj-course-meta-strip">
+                                <span class="bjj-course-meta-pill">&#9201; 60 Mins</span>
+                                <span class="bjj-course-meta-pill">&#128197; Flexible Slots</span>
+                                <span class="bjj-course-meta-pill">&#128170; Longevity Focus</span>
+                            </div>
+                            <ul class="bjj-course-points">
+                                <li><span>&#10003;</span> Controlled pressure passing &amp; low-impact rolls</li>
+                                <li><span>&#10003;</span> Customized game-plan &amp; mobility warmups</li>
+                                <li><span>&#10003;</span> Morning &amp; late-evening private mat availability</li>
+                            </ul>
+                            <div class="bjj-course-footer">
+                                <div class="bjj-course-coach">
+                                    Senior Faculty
+                                    <strong>Prof. Vikram Rao</strong>
+                                </div>
+                                <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Schedule 1-on-1 &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Weekly Mat Timetable (Light Primary Surface) -->
+        <section id="schedule" class="bjj-section bjj-section-bg-primary">
+            <div class="bjj-container">
+                <div class="bjj-section-header bjj-text-center bjj-reveal">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Weekly Timetable</span>
+                    <h2 class="bjj-section-title">ACADEMY <span>MAT SCHEDULE</span></h2>
+                    <p class="bjj-lead">
+                        Morning, evening, and weekend batches at our flagship New Delhi National Center so you never miss
+                        a mat session.
+                    </p>
+                </div>
+
+                <div class="bjj-schedule-container bjj-reveal">
+                    <div class="bjj-schedule-tabs" role="tablist" aria-label="Filter schedule by training days">
+                        <button type="button" class="bjj-schedule-tab active" data-day="all">All Batches</button>
+                        <button type="button" class="bjj-schedule-tab" data-day="mwf">Mon / Wed / Fri</button>
+                        <button type="button" class="bjj-schedule-tab" data-day="tts">Tue / Thu / Sat</button>
+                        <button type="button" class="bjj-schedule-tab" data-day="weekend">Weekend Open Mat</button>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="mwf">
+                        <div class="bjj-schedule-time">06:30 AM</div>
+                        <div class="bjj-schedule-session">
+                            Executive Masters &amp; Gi Fundamentals
+                            <span>Morning Technical Drilling &bull; All Levels</span>
+                        </div>
+                        <div>Prof. Vikram Rao</div>
+                        <div>Mat A (Main Tatami)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="tts">
+                        <div class="bjj-schedule-time">07:00 AM</div>
+                        <div class="bjj-schedule-session">
+                            No-Gi Submission Wrestling
+                            <span>Takedowns, Scrambles &amp; Back Attacks</span>
+                        </div>
+                        <div>Coach Rahul Verma</div>
+                        <div>Mat B (No-Gi Zone)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="mwf">
+                        <div class="bjj-schedule-time">04:45 PM</div>
+                        <div class="bjj-schedule-session">
+                            Youth &amp; Teens BJJ Academy (Ages 6&ndash;15)
+                            <span>Balance, Discipline &amp; Bully-Proof Confidence</span>
+                        </div>
+                        <div>Prof. Ananya Sen</div>
+                        <div>Mat A (Main Tatami)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="tts">
+                        <div class="bjj-schedule-time">06:00 PM</div>
+                        <div class="bjj-schedule-session">
+                            Women's BJJ &amp; Self-Defense
+                            <span>Leverage Mechanics &amp; Supportive Sparring</span>
+                        </div>
+                        <div>Prof. Ananya Sen</div>
+                        <div>Mat B (Private Studio)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="mwf">
+                        <div class="bjj-schedule-time">07:15 PM</div>
+                        <div class="bjj-schedule-session">
+                            Introduction to BJJ &amp; Gi Foundations
+                            <span>Adult Beginners &bull; Loaner Gi Provided</span>
+                        </div>
+                        <div>Prof. Arjun Kapoor</div>
+                        <div>Mat A (Main Tatami)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="tts">
+                        <div class="bjj-schedule-time">08:15 PM</div>
+                        <div class="bjj-schedule-session">
+                            National Competition Squad &amp; Positional Rounds
+                            <span>IBJJF Ruleset Strategy &amp; Timed Rolling</span>
+                        </div>
+                        <div>Prof. Vikram Rao</div>
+                        <div>Mat A (Main Tatami)</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Reserve</a>
+                    </div>
+
+                    <div class="bjj-schedule-row" data-day="weekend">
+                        <div class="bjj-schedule-time">09:30 AM</div>
+                        <div class="bjj-schedule-session">
+                            Sunday Federation Open Mat &amp; Q&amp;A Clinic
+                            <span>Cross-Club Friendly Sparring &bull; Gi &amp; No-Gi</span>
+                        </div>
+                        <div>All Senior Faculty</div>
+                        <div>Full 8,000 sq ft Arena</div>
+                        <a href="contact.html" class="bjj-btn bjj-btn-primary bjj-btn-sm">Join Mat</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: IBJJF Belt Progression Pathway (Dark Grid Surface) -->
+        <section class="bjj-section bjj-section-bg-dark-grid">
+            <div class="bjj-container">
+                <div class="bjj-section-header bjj-text-center bjj-reveal">
+                    <span class="bjj-section-tag"><span class="bjj-tag-dot"></span> Rank Progression</span>
+                    <h2 class="bjj-section-title bjj-text-light">THE IBJJF <span>BELT PATHWAY</span></h2>
+                    <p class="bjj-lead bjj-text-accent">
+                        Every stripe and belt promotion is earned through verified mat hours, technical mastery, and
+                        character under certified black belt oversight.
+                    </p>
+                </div>
+
+                <div class="bjj-belt-pathway-grid bjj-reveal">
+                    <div class="bjj-belt-stage-card">
+                        <div class="bjj-belt-swatch bjj-belt-swatch-white"></div>
+                        <div class="bjj-belt-stage-time">Stage 01 &bull; Survival</div>
+                        <h3 class="bjj-belt-stage-title">White Belt</h3>
+                        <p class="bjj-belt-stage-desc">
+                            Learn posture, breath control under pressure, fundamental escapes from bad positions, and
+                            basic guard retention.
+                        </p>
+                    </div>
+
+                    <div class="bjj-belt-stage-card">
+                        <div class="bjj-belt-swatch bjj-belt-swatch-blue"></div>
+                        <div class="bjj-belt-stage-time">Stage 02 &bull; Mechanics</div>
+                        <h3 class="bjj-belt-stage-title">Blue Belt</h3>
+                        <p class="bjj-belt-stage-desc">
+                            Build a reliable offensive toolkit—combining guard sweeps, passing chains, and high-percentage
+                            submissions.
+                        </p>
+                    </div>
+
+                    <div class="bjj-belt-stage-card">
+                        <div class="bjj-belt-swatch bjj-belt-swatch-purple"></div>
+                        <div class="bjj-belt-stage-time">Stage 03 &bull; Flow</div>
+                        <h3 class="bjj-belt-stage-title">Purple Belt</h3>
+                        <p class="bjj-belt-stage-desc">
+                            Connect techniques seamlessly across transitions, dictate pace in live sparring, and begin
+                            mentoring junior students.
+                        </p>
+                    </div>
+
+                    <div class="bjj-belt-stage-card">
+                        <div class="bjj-belt-swatch bjj-belt-swatch-brown"></div>
+                        <div class="bjj-belt-stage-time">Stage 04 &bull; Precision</div>
+                        <h3 class="bjj-belt-stage-title">Brown Belt</h3>
+                        <p class="bjj-belt-stage-desc">
+                            Refine micro-adjustments, close defensive gaps, sharpen pressure passing, and prepare for
+                            senior teaching standards.
+                        </p>
+                    </div>
+
+                    <div class="bjj-belt-stage-card">
+                        <div class="bjj-belt-swatch bjj-belt-swatch-black"></div>
+                        <div class="bjj-belt-stage-time">Stage 05 &bull; Mastery</div>
+                        <h3 class="bjj-belt-stage-title">Black Belt</h3>
+                        <p class="bjj-belt-stage-desc">
+                            Verified IBJJF lineage certification—representing lifelong dedication, coaching excellence,
+                            and tactical mastery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Banner Section -->
+        <section class="bjj-cta-section bjj-section-bg-primary">
+            <div class="bjj-container">
+                <div class="bjj-cta-banner bjj-reveal">
+                    <div>
+                        <span class="bjj-badge bjj-badge-accent">&#9733; COMPLIMENTARY INTRO CLASS</span>
+                        <h2 class="bjj-h2 bjj-mt-md bjj-text-light">NOT SURE WHICH COURSE FITS YOU BEST?</h2>
+                        <p class="bjj-text-accent bjj-mt-sm">
+                            Step onto the mats with a free guided trial session. Our coaches will recommend the ideal
+                            track for your goals—and we provide a clean loaner Gi.
+                        </p>
+                    </div>
+                    <div class="bjj-flex bjj-flex-wrap bjj-gap-md">
+                        <a href="contact.html" class="bjj-btn bjj-btn-accent bjj-btn-lg">Book Free Trial Today &nearr;</a>
+                        <a href="gyms.html" class="bjj-btn bjj-btn-outline-light bjj-btn-lg">Explore Our Gyms</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bjj-footer">
+        <div class="bjj-container">
+            <div class="bjj-footer-grid">
+                <!-- Col 1: Brand & Social -->
+                <div class="bjj-footer-col">
+                    <a href="home.html" class="bjj-brand">
+                        <span class="bjj-brand-emblem">B</span>
+                        <div class="bjj-brand-text">
+                            <span class="bjj-brand-title bjj-text-light">BJJ INDIA</span>
+                            <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
+                        </div>
+                    </a>
+                    <p class="bjj-footer-desc">
+                        Official national governing academy for Brazilian Jiu-Jitsu in India. Dedicated to athlete
+                        welfare and authentic IBJJF standards.
+                    </p>
+                    <div class="bjj-social-links">
+                        <a href="https://instagram.com" class="bjj-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://youtube.com" class="bjj-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3v6z"/></svg>
+                        </a>
+                        <a href="https://facebook.com" class="bjj-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://twitter.com" class="bjj-social-link" aria-label="X (Twitter)" target="_blank" rel="noopener">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Quick Links</h3>
+                    <ul class="bjj-footer-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="gyms.html">Our Gyms</a></li>
+                        <li><a href="events.html">Competitions</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: National Secretariat Contact -->
+                <div class="bjj-footer-col">
+                    <h3 class="bjj-footer-heading">Contact</h3>
+                    <ul class="bjj-footer-contact-list">
+                        <li>JLN Stadium Complex, Lodhi Road,<br>New Delhi 110003, India</li>
+                        <li><a href="mailto:info@bjjindia.org">info@bjjindia.org</a></li>
+                        <li><a href="tel:+919811024560">+91 98110 24560</a></li>
+                    </ul>
+                    <span class="bjj-footer-cert">IBJJF Certified #IND-0428</span>
+                </div>
+            </div>
+
+            <div class="bjj-footer-bottom">
+                <p class="bjj-footer-copyright">&copy; 2026 BJJ India Associates. All rights reserved.</p>
+                <div class="bjj-footer-legal">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Safety Guidelines</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button type="button" class="bjj-back-to-top" aria-label="Back to top">&uarr;</button>
+
+    <!-- Global Design System JavaScript Controller -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
