@@ -31,9 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (targetId === '#' || targetId.length <= 1) return;
 
             const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-            const isCurrentPage = path === '' || path === currentPath ||
-                (currentPath === 'index.html' && path === 'home.html') ||
-                (currentPath === 'home.html' && path === 'index.html');
+            const isCurrentPage = path === '' || path === currentPath;
 
             if (isCurrentPage) {
                 const targetElement = document.querySelector(targetId);
@@ -276,69 +274,168 @@ document.addEventListener('DOMContentLoaded', function () {
         startFeedbackAuto();
     }
 
-    // Services Carousel Slider Controller (Smooth multi-card scrolling & snap)
+    // Services Carousel Slider Controller (Responsive stops, smooth scrolling & synced dots)
     const servicesTrack = document.getElementById('bjjServicesTrack');
     const servicesPrev = document.querySelector('.bjj-services-prev');
     const servicesNext = document.querySelector('.bjj-services-next');
-    const servicesDots = document.querySelectorAll('.bjj-services-dot');
+    const servicesDotsContainer = document.getElementById('bjjServicesDots');
 
     if (servicesTrack) {
+        const serviceCards = Array.from(servicesTrack.querySelectorAll('.bjj-service-card'));
+        let scrollStops = [];
+        let serviceDotButtons = [];
         let autoPlayTimer = null;
+        let isHoveredOrTouched = false;
+        let programmaticTargetIdx = null;
+        let programmaticTimer = null;
 
-        function getCardWidth() {
-            const firstCard = servicesTrack.querySelector('.bjj-service-card');
-            if (!firstCard) return 300;
-            const style = window.getComputedStyle(servicesTrack);
-            const gap = parseFloat(style.gap) || 16;
-            return firstCard.offsetWidth + gap;
+        function computeScrollStops() {
+            if (serviceCards.length === 0) return [0];
+            const firstOffset = serviceCards[0].offsetLeft;
+            const maxScroll = Math.max(0, servicesTrack.scrollWidth - servicesTrack.clientWidth);
+            const stops = [];
+
+            serviceCards.forEach(function (card) {
+                const pos = Math.min(Math.max(0, card.offsetLeft - firstOffset), maxScroll);
+                if (stops.length === 0 || pos - stops[stops.length - 1] > 8) {
+                    stops.push(pos);
+                }
+            });
+
+            return stops.length > 0 ? stops : [0];
+        }
+
+        function getNearestStopIndex(scrollLeft) {
+            if (scrollStops.length === 0) return 0;
+            let bestIdx = 0;
+            let bestDist = Infinity;
+
+            for (let i = 0; i < scrollStops.length; i++) {
+                const dist = Math.abs(scrollStops[i] - scrollLeft);
+                if (dist < bestDist) {
+                    bestDist = dist;
+                    bestIdx = i;
+                }
+            }
+
+            return bestIdx;
+        }
+
+        function setActiveDot(activeIdx) {
+            serviceDotButtons.forEach(function (dot, i) {
+                const isActive = i === activeIdx;
+                dot.classList.toggle('active', isActive);
+                if (isActive) {
+                    dot.setAttribute('aria-current', 'true');
+                } else {
+                    dot.removeAttribute('aria-current');
+                }
+            });
+        }
+
+        function renderDots() {
+            scrollStops = computeScrollStops();
+            if (!servicesDotsContainer) return;
+
+            if (serviceDotButtons.length !== scrollStops.length) {
+                servicesDotsContainer.innerHTML = '';
+                serviceDotButtons = scrollStops.map(function (_, idx) {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'bjj-services-dot';
+                    btn.setAttribute('data-index', String(idx));
+                    btn.setAttribute('aria-label', 'Go to service slide ' + (idx + 1));
+                    btn.addEventListener('click', function () {
+                        goToStop(idx);
+                        resetAutoPlay();
+                    });
+                    servicesDotsContainer.appendChild(btn);
+                    return btn;
+                });
+            }
+
+            const currentIdx = programmaticTargetIdx !== null
+                ? Math.min(programmaticTargetIdx, scrollStops.length - 1)
+                : getNearestStopIndex(servicesTrack.scrollLeft);
+            setActiveDot(currentIdx);
+        }
+
+        function goToStop(idx) {
+            if (scrollStops.length === 0) return;
+            const targetIdx = ((idx % scrollStops.length) + scrollStops.length) % scrollStops.length;
+            programmaticTargetIdx = targetIdx;
+
+            if (programmaticTimer) {
+                clearTimeout(programmaticTimer);
+            }
+            programmaticTimer = setTimeout(function () {
+                programmaticTargetIdx = null;
+                programmaticTimer = null;
+            }, 650);
+
+            setActiveDot(targetIdx);
+            servicesTrack.scrollTo({ left: scrollStops[targetIdx], behavior: 'smooth' });
         }
 
         function scrollNext() {
-            const cardWidth = getCardWidth();
-            const maxScroll = servicesTrack.scrollWidth - servicesTrack.clientWidth;
-            if (servicesTrack.scrollLeft >= maxScroll - 10) {
-                servicesTrack.scrollTo({ left: 0, behavior: 'smooth' });
-            } else {
-                servicesTrack.scrollBy({ left: cardWidth, behavior: 'smooth' });
-            }
+            const currentIdx = programmaticTargetIdx !== null
+                ? programmaticTargetIdx
+                : getNearestStopIndex(servicesTrack.scrollLeft);
+            goToStop(currentIdx + 1);
         }
 
         function scrollPrev() {
-            const cardWidth = getCardWidth();
-            if (servicesTrack.scrollLeft <= 10) {
-                const maxScroll = servicesTrack.scrollWidth - servicesTrack.clientWidth;
-                servicesTrack.scrollTo({ left: maxScroll, behavior: 'smooth' });
-            } else {
-                servicesTrack.scrollBy({ left: -cardWidth, behavior: 'smooth' });
+            const currentIdx = programmaticTargetIdx !== null
+                ? programmaticTargetIdx
+                : getNearestStopIndex(servicesTrack.scrollLeft);
+            goToStop(currentIdx - 1);
+        }
+
+        if (servicesNext) {
+            servicesNext.addEventListener('click', function () {
+                scrollNext();
+                resetAutoPlay();
+            });
+        }
+        if (servicesPrev) {
+            servicesPrev.addEventListener('click', function () {
+                scrollPrev();
+                resetAutoPlay();
+            });
+        }
+
+        function updateActiveDotOnScroll() {
+            if (programmaticTargetIdx !== null) {
+                const targetPos = scrollStops[programmaticTargetIdx];
+                if (targetPos !== undefined && Math.abs(servicesTrack.scrollLeft - targetPos) <= 2) {
+                    programmaticTargetIdx = null;
+                    if (programmaticTimer) {
+                        clearTimeout(programmaticTimer);
+                        programmaticTimer = null;
+                    }
+                } else {
+                    return;
+                }
             }
+            setActiveDot(getNearestStopIndex(servicesTrack.scrollLeft));
         }
 
-        if (servicesNext) servicesNext.addEventListener('click', scrollNext);
-        if (servicesPrev) servicesPrev.addEventListener('click', scrollPrev);
+        servicesTrack.addEventListener('scroll', updateActiveDotOnScroll, { passive: true });
 
-        // Dot navigation
-        servicesDots.forEach(function (dot) {
-            dot.addEventListener('click', function () {
-                const idx = parseInt(dot.getAttribute('data-index') || '0', 10);
-                const cardWidth = getCardWidth();
-                servicesTrack.scrollTo({ left: idx * cardWidth, behavior: 'smooth' });
+        // Keep stops & indicator dot count synced on resize / load
+        if ('ResizeObserver' in window) {
+            const trackResizeObserver = new ResizeObserver(function () {
+                renderDots();
             });
-        });
-
-        // Update active dot on scroll
-        function updateActiveDot() {
-            const cardWidth = getCardWidth();
-            const currentIdx = Math.round(servicesTrack.scrollLeft / cardWidth);
-            servicesDots.forEach(function (dot, i) {
-                dot.classList.toggle('active', i === currentIdx);
-            });
+            trackResizeObserver.observe(servicesTrack);
+        } else {
+            window.addEventListener('resize', renderDots);
         }
-
-        servicesTrack.addEventListener('scroll', updateActiveDot, { passive: true });
+        window.addEventListener('load', renderDots);
 
         // Auto Advance
         function startAutoPlay() {
-            if (!autoPlayTimer) {
+            if (!autoPlayTimer && !isHoveredOrTouched) {
                 autoPlayTimer = setInterval(scrollNext, 4500);
             }
         }
@@ -350,14 +447,32 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        const sliderWrap = document.querySelector('.bjj-services-slider-wrap');
-        if (sliderWrap) {
-            sliderWrap.addEventListener('mouseenter', stopAutoPlay);
-            sliderWrap.addEventListener('mouseleave', startAutoPlay);
-            sliderWrap.addEventListener('touchstart', stopAutoPlay, { passive: true });
-            sliderWrap.addEventListener('touchend', startAutoPlay, { passive: true });
+        function resetAutoPlay() {
+            stopAutoPlay();
+            startAutoPlay();
         }
 
+        const sliderWrap = document.querySelector('.bjj-services-slider-wrap');
+        if (sliderWrap) {
+            sliderWrap.addEventListener('mouseenter', function () {
+                isHoveredOrTouched = true;
+                stopAutoPlay();
+            });
+            sliderWrap.addEventListener('mouseleave', function () {
+                isHoveredOrTouched = false;
+                startAutoPlay();
+            });
+            sliderWrap.addEventListener('touchstart', function () {
+                isHoveredOrTouched = true;
+                stopAutoPlay();
+            }, { passive: true });
+            sliderWrap.addEventListener('touchend', function () {
+                isHoveredOrTouched = false;
+                startAutoPlay();
+            }, { passive: true });
+        }
+
+        renderDots();
         startAutoPlay();
     }
 
@@ -1589,6 +1704,260 @@ document.addEventListener('DOMContentLoaded', function () {
                         card.classList.add('bjj-d-none');
                     }
                 });
+            });
+        });
+    }
+
+    // Trainers Detail Page Dynamic Controller (trainers.html?coach=...)
+    const coachSwitcher = document.getElementById('bjjCoachSwitcher');
+    const coachSpotlight = document.getElementById('bjjCoachSpotlight');
+
+    if (coachSwitcher && coachSpotlight) {
+        const coachesData = {
+            'vikram-rao': {
+                name: 'PROF. VIKRAM RAO',
+                role: 'Head Master',
+                rank: '4th Deg. Black Belt',
+                img: 'assets/images/coach4.jpg',
+                imgClass: '',
+                lineage: 'Carlson Gracie Black Belt Lineage',
+                academy: 'Spartans Combat Club, New Delhi',
+                division: 'Adult Gi & Competition Squad',
+                bio: 'Trained for over a decade in Rio de Janeiro under verified Carlson Gracie black belts, Prof. Vikram Rao leads national curriculum architecture, competition squad tactics, and executive black-belt mentorship across India.',
+                metrics: [
+                    { num: '20+', lbl: 'Years on the Mats' },
+                    { num: '14', lbl: 'National Champions Coached' },
+                    { num: '4th', lbl: 'Degree IBJJF Black Belt' }
+                ],
+                specialties: [
+                    'Pressure Passing',
+                    'Submission Chains',
+                    'IBJJF Competition Strategy',
+                    'Executive Masters Mentoring'
+                ],
+                achievements: [
+                    'IBJJF Verified 4th Degree Black Belt (#IND-0428)',
+                    '12+ years training in Rio de Janeiro under Carlson Gracie masters',
+                    'Head Coach of defending National Open champions Spartans Combat Club',
+                    'Technical Director for Executive Masters (40+) & 1-on-1 Mentorship'
+                ],
+                schedule: [
+                    { days: 'Mon / Wed / Fri', time: '07:00 AM - 08:30 AM', cls: 'Executive Masters (40+) Gi' },
+                    { days: 'Mon / Wed / Fri', time: '06:30 PM - 08:00 PM', cls: 'Adult Advanced Gi & Pressure Passing' },
+                    { days: 'Tue / Thu / Sat', time: '07:30 PM - 09:00 PM', cls: 'National Competition Squad Sparring' }
+                ]
+            },
+            'arjun-kapoor': {
+                name: 'PROF. ARJUN KAPOOR',
+                role: 'Gi Specialist',
+                rank: '3rd Deg. Black Belt',
+                img: 'assets/images/coach3.jpg',
+                imgClass: '',
+                lineage: 'Alliance International Black Belt Lineage',
+                academy: 'Alliance Jiu-Jitsu India, New Delhi',
+                division: 'Fundamentals & Guard Mastery',
+                bio: 'A methodical technician and multi-time IBJJF Open medalist, Prof. Arjun Kapoor specializes in foundational mechanics, closed and open guard systems, and structured white-to-blue belt progression.',
+                metrics: [
+                    { num: '15+', lbl: 'Years on the Mats' },
+                    { num: '8x', lbl: 'IBJJF Open Medalist' },
+                    { num: '3rd', lbl: 'Degree IBJJF Black Belt' }
+                ],
+                specialties: [
+                    'Closed & Open Guard',
+                    'Sweep Mechanics',
+                    'Beginner Onboarding',
+                    'Positional Escapes'
+                ],
+                achievements: [
+                    'IBJJF Open Gold Medalist in Feather & Light Gi Divisions',
+                    'Lead Curriculum Architect for Introduction to BJJ Fundamentals',
+                    'Guided 400+ beginners to blue belt with injury-prevention protocols',
+                    'National Federation Rules & Referee Certification Panelist'
+                ],
+                schedule: [
+                    { days: 'Mon / Wed / Fri', time: '06:00 PM - 07:15 PM', cls: 'Introduction to BJJ (Gi Fundamentals)' },
+                    { days: 'Tue / Thu', time: '07:00 PM - 08:30 PM', cls: 'Open Guard & Sweep Mechanics' },
+                    { days: 'Saturday', time: '10:00 AM - 11:30 AM', cls: 'Belt Promotion & Positional Drilling' }
+                ]
+            },
+            'rahul-verma': {
+                name: 'RAHUL VERMA',
+                role: 'No-Gi Coach',
+                rank: '2nd Deg. Black Belt',
+                img: 'assets/images/coach5.jpg',
+                imgClass: '',
+                lineage: 'ADCC & IBJJF No-Gi Specialist',
+                academy: 'Mumbai Submissions & Combat',
+                division: 'No-Gi & Submission Grappling',
+                bio: 'Known for relentless pace and high-percentage submission chains, Coach Rahul Verma directs BJJ India\'s No-Gi competition program, bridging freestyle wrestling takedowns with modern leg-lock and back-attack systems.',
+                metrics: [
+                    { num: '12+', lbl: 'Years on the Mats' },
+                    { num: '22', lbl: 'Sub-Only Tournament Finishes' },
+                    { num: '2nd', lbl: 'Degree Black Belt' }
+                ],
+                specialties: [
+                    'Wrestling Takedowns',
+                    'Front Headlock Chokes',
+                    'Leg-Lock Defense & Entries',
+                    'EBI Overtime Strategy'
+                ],
+                achievements: [
+                    'ADCC Asia-Oceania Trials Quarterfinalist & National No-Gi Champion',
+                    'Head No-Gi Strategist for Professional Submission Grappling Division',
+                    '22 career tournament submission victories across Gi & No-Gi rulesets',
+                    'Co-Lead Coach for Coed Competition & Takedown Clinics'
+                ],
+                schedule: [
+                    { days: 'Mon / Wed / Fri', time: '07:30 PM - 09:00 PM', cls: 'Professional No-Gi Submission Grappling' },
+                    { days: 'Tue / Thu', time: '06:00 PM - 07:30 PM', cls: 'Takedowns, Scrambles & Back Control' },
+                    { days: 'Saturday', time: '05:00 PM - 06:30 PM', cls: 'Sub-Only & EBI Overtime Live Rounds' }
+                ]
+            },
+            'ananya-sen': {
+                name: 'PROF. ANANYA SEN',
+                role: 'Youth & Gi Director',
+                rank: 'Black Belt \u2022 IBJJF',
+                img: 'assets/images/coach-ananya-crop.jpg',
+                imgClass: 'bjj-trainer-img--ananya',
+                lineage: 'IBJJF Certified Black Belt',
+                academy: 'Spartans Combat Club & South Hub',
+                division: 'Women\'s BJJ & Youth Pathways',
+                bio: 'A pioneer for women\'s grappling and structured youth martial arts in India, Prof. Ananya Sen directs ego-free onboarding, situational self-defense, and discipline-first teen competition pathways.',
+                metrics: [
+                    { num: '11+', lbl: 'Years on the Mats' },
+                    { num: '300+', lbl: 'Youth & Women Mentored' },
+                    { num: '1st', lbl: 'Degree IBJJF Black Belt' }
+                ],
+                specialties: [
+                    'Women\'s Self-Defense',
+                    'Teen Discipline & Anti-Bullying',
+                    'Leverage & Guard Retention',
+                    'Competition Confidence'
+                ],
+                achievements: [
+                    'Director of BJJ India\'s National Women\'s & Youth Academy',
+                    'Asian Open Gi Podium Finisher & National Women\'s Champion',
+                    'SafeSport & Youth Athletic Development Certified Instructor',
+                    'Architect of age-tiered BJJ For Teens & Women\'s BJJ tracks'
+                ],
+                schedule: [
+                    { days: 'Tue / Thu / Sat', time: '04:30 PM - 05:45 PM', cls: 'BJJ For Teens & Youth Development' },
+                    { days: 'Mon / Wed / Fri', time: '05:30 PM - 06:45 PM', cls: 'Women\'s BJJ & Self-Defense' },
+                    { days: 'Saturday', time: '11:30 AM - 01:00 PM', cls: 'All-Female Open Mat & Technical Q&A' }
+                ]
+            }
+        };
+
+        function createCoachEl(tag, className, text) {
+            const el = document.createElement(tag);
+            if (className) el.className = className;
+            if (text !== undefined && text !== null) el.textContent = text;
+            return el;
+        }
+
+        function renderCoach(coachId, scrollToView) {
+            const resolvedId = coachesData[coachId] ? coachId : 'vikram-rao';
+            const data = coachesData[resolvedId];
+
+            document.querySelectorAll('.bjj-comp-switch-btn[data-coach], .bjj-trainer-dir-btn[data-coach]').forEach(function (btn) {
+                btn.classList.toggle('active', btn.getAttribute('data-coach') === resolvedId);
+            });
+
+            const imgEl = document.getElementById('bjjCoachImg');
+            if (imgEl) {
+                imgEl.src = data.img;
+                imgEl.alt = data.name;
+                imgEl.className = 'bjj-trainer-spotlight-img' + (data.imgClass ? ' ' + data.imgClass : '');
+            }
+
+            const rankEl = document.getElementById('bjjCoachRankText');
+            if (rankEl) rankEl.textContent = data.rank;
+
+            const lineageEl = document.getElementById('bjjCoachLineage');
+            if (lineageEl) lineageEl.textContent = data.lineage;
+
+            const academyEl = document.getElementById('bjjCoachAcademy');
+            if (academyEl) academyEl.textContent = data.academy;
+
+            const divEl = document.getElementById('bjjCoachDivision');
+            if (divEl) divEl.textContent = data.division;
+
+            const roleTagEl = document.getElementById('bjjCoachRoleTag');
+            if (roleTagEl) {
+                roleTagEl.textContent = '';
+                roleTagEl.appendChild(createCoachEl('span', 'bjj-tag-dot'));
+                roleTagEl.appendChild(document.createTextNode(' ' + data.role));
+            }
+
+            const nameEl = document.getElementById('bjjCoachName');
+            if (nameEl) nameEl.textContent = data.name;
+
+            const bioEl = document.getElementById('bjjCoachBio');
+            if (bioEl) bioEl.textContent = data.bio;
+
+            const metricsEl = document.getElementById('bjjCoachMetrics');
+            if (metricsEl) {
+                metricsEl.textContent = '';
+                data.metrics.forEach(function (m) {
+                    const card = createCoachEl('div', 'bjj-trainer-metric-card');
+                    card.appendChild(createCoachEl('div', 'bjj-trainer-metric-num', m.num));
+                    card.appendChild(createCoachEl('div', 'bjj-trainer-metric-lbl', m.lbl));
+                    metricsEl.appendChild(card);
+                });
+            }
+
+            const specEl = document.getElementById('bjjCoachSpecialties');
+            if (specEl) {
+                specEl.textContent = '';
+                data.specialties.forEach(function (s) {
+                    specEl.appendChild(createCoachEl('span', 'bjj-trainer-tag', s));
+                });
+            }
+
+            const achEl = document.getElementById('bjjCoachAchievements');
+            if (achEl) {
+                achEl.textContent = '';
+                data.achievements.forEach(function (a) {
+                    achEl.appendChild(createCoachEl('li', '', a));
+                });
+            }
+
+            const schedEl = document.getElementById('bjjCoachSchedule');
+            if (schedEl) {
+                schedEl.textContent = '';
+                data.schedule.forEach(function (row) {
+                    const r = createCoachEl('div', 'bjj-trainer-sched-row');
+                    r.appendChild(createCoachEl('span', 'bjj-trainer-sched-days', row.days));
+                    r.appendChild(createCoachEl('span', 'bjj-trainer-sched-time', row.time));
+                    r.appendChild(createCoachEl('span', 'bjj-trainer-sched-class', row.cls));
+                    schedEl.appendChild(r);
+                });
+            }
+
+            if (scrollToView) {
+                const section = document.getElementById('bjjCoachSpotlightSection');
+                if (section) {
+                    const headerEl = document.querySelector('.bjj-header');
+                    const offset = headerEl ? headerEl.offsetHeight + 12 : 80;
+                    const top = section.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                }
+            }
+        }
+
+        const coachParams = new URLSearchParams(window.location.search);
+        renderCoach(coachParams.get('coach') || 'vikram-rao', false);
+
+        document.querySelectorAll('.bjj-comp-switch-btn[data-coach], .bjj-trainer-dir-btn[data-coach]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const targetCoach = btn.getAttribute('data-coach');
+                if (targetCoach) {
+                    const isDirectoryBtn = btn.classList.contains('bjj-trainer-dir-btn');
+                    renderCoach(targetCoach, isDirectoryBtn);
+                    if (window.history && window.history.replaceState) {
+                        window.history.replaceState(null, '', '?coach=' + encodeURIComponent(targetCoach));
+                    }
+                }
             });
         });
     }

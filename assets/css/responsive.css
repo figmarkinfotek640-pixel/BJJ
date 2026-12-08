@@ -154,6 +154,11 @@ img, video, iframe, embed, object {
     }
 
     /* Hero section */
+    .bjj-hero,
+    .bjj-hero-slider {
+        min-height: 520px;
+    }
+
     .bjj-hero {
         padding-top: var(--space-2xl);
         padding-bottom: var(--space-2xl);
@@ -270,12 +275,29 @@ img, video, iframe, embed, object {
         font-size: 1.25rem;
     }
 
+    .bjj-brand-logo {
+        width: 46px;
+        height: 46px;
+        padding: 2px;
+    }
+
+    .bjj-footer .bjj-brand-logo {
+        width: 62px;
+        height: 62px;
+    }
+
     .bjj-brand-title {
-        font-size: 1.25rem;
+        font-size: 1.2rem;
     }
 
     .bjj-brand-subtitle {
         font-size: 0.55rem;
+    }
+
+    .bjj-btn-nav {
+        padding: 9px 14px;
+        font-size: 0.74rem;
+        letter-spacing: 0.08em;
     }
 
     /* Tables */
