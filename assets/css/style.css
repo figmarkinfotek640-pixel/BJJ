@@ -10699,6 +10699,8 @@ button:hover .bjj-arrow-icon {
 .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-body {
     padding: clamp(26px, 3vw, 38px);
     justify-content: center;
+    margin-top: 0;
+    margin-left: -2px;
 }
 
 .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-name {
@@ -10710,8 +10712,6 @@ button:hover .bjj-arrow-icon {
     height: 225px;
     overflow: hidden;
     background-color: #081324;
-    isolation: isolate;
-    transform: translateZ(0);
     z-index: 1;
 }
 
@@ -10721,25 +10721,23 @@ button:hover .bjj-arrow-icon {
     object-fit: cover;
     object-position: center 30%;
     display: block;
-    backface-visibility: hidden;
-    transform: scale(1.001) translateZ(0);
     transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .bjj-gym-card:hover .bjj-gym-img {
-    transform: scale(1.06) translateZ(0);
+    transform: scale(1.06);
 }
 
 .bjj-gym-media-overlay {
     position: absolute;
-    inset: -2px;
-    background: linear-gradient(180deg, rgba(4, 10, 20, 0.22) 0%, rgba(5, 13, 26, 0.52) 58%, #081324 98%);
+    inset: 0;
+    background: linear-gradient(180deg, rgba(4, 10, 20, 0.22) 0%, rgba(5, 13, 26, 0.56) 56%, #081324 94%, #081324 100%);
     pointer-events: none;
     z-index: 1;
 }
 
 .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-media-overlay {
-    background: linear-gradient(90deg, rgba(4, 10, 20, 0.15) 0%, rgba(5, 13, 26, 0.45) 70%, #081324 99%);
+    background: linear-gradient(90deg, rgba(4, 10, 20, 0.15) 0%, rgba(5, 13, 26, 0.48) 68%, #081324 95%, #081324 100%);
 }
 
 .bjj-gym-index-watermark {
@@ -10838,7 +10836,9 @@ button:hover .bjj-arrow-icon {
 .bjj-gym-body {
     position: relative;
     z-index: 2;
-    padding: 18px 22px 22px;
+    margin-top: -2px;
+    background: linear-gradient(180deg, #081324 0%, #050d1a 100%);
+    padding: 20px 22px 22px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -10967,8 +10967,13 @@ button:hover .bjj-arrow-icon {
         min-height: 0;
     }
 
+    .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-body {
+        margin-left: 0;
+        margin-top: -2px;
+    }
+
     .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-media-overlay {
-        background: linear-gradient(180deg, rgba(4, 10, 20, 0.22) 0%, rgba(5, 13, 26, 0.55) 60%, #071121 100%);
+        background: linear-gradient(180deg, rgba(4, 10, 20, 0.22) 0%, rgba(5, 13, 26, 0.55) 56%, #081324 94%, #081324 100%);
     }
 }
 
