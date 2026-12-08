@@ -45,7 +45,9 @@
    --text-primary: #213555;
    --text-secondary: #3E5879;
    --text-light: #FFFFFF;
-   --text-accent: #D8C4B6;
+   /* --text-accent: #D8C4B6; */
+
+   --text-accent :#BEBFC5;
    --text-muted: #8E9BAE;
 
    /* ==========================================================================
