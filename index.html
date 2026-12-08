@@ -8,6 +8,7 @@
     <meta name="description"
         content="Official national association for Brazilian Jiu-Jitsu in India. Train the mind before training the body with certified IBJJF black belt lineage, programs, and championships.">
 
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <!-- Bootstrap 5 Grid & Base Layer (Layout Only) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <!-- Google Fonts Preconnect & Stylesheet -->
@@ -19,6 +20,7 @@
     <link rel="stylesheet" href="assets/css/variables.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="preload" as="image" href="assets/images/bjj1.jpg" fetchpriority="high">
 </head>
 
 <body>
@@ -43,7 +45,7 @@
         <div class="bjj-container">
             <nav class="bjj-navbar">
                 <a href="index.html" class="bjj-brand">
-                    <img src="assets/images/bjj-logo.png" alt="Brazilian Jiu-Jitsu India Association Logo" class="bjj-brand-logo">
+                    <img src="assets/images/bjj-logo.png" alt="Brazilian Jiu-Jitsu India Association Logo" class="bjj-brand-logo" decoding="async">
                     <div class="bjj-brand-text">
                         <span class="bjj-brand-title">BJJ INDIA</span>
                         <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
@@ -163,11 +165,11 @@
                     <div class="bjj-about-collage-wrap bjj-reveal-left">
                         <div class="bjj-about-main-frame">
                             <img src="assets/images/img6.jpg" alt="Athletes training on mats in white Gi"
-                                class="bjj-about-main-img" width="800" height="520">
+                                class="bjj-about-main-img" width="800" height="520" decoding="async" loading="lazy">
                         </div>
                         <div class="bjj-about-floating-card">
                             <img src="assets/images/img2.jpg" alt="Mat session thumbnail"
-                                class="bjj-about-card-thumb" width="64" height="64">
+                                class="bjj-about-card-thumb" width="64" height="64" decoding="async" loading="lazy">
                             <div>
                                 <div class="bjj-about-card-stat-num">1,450+</div>
                                 <div class="bjj-about-card-stat-lbl">Active Student Training</div>
@@ -252,7 +254,7 @@
                         <!-- Card 1: Introduction to BJJ -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Introduction to BJJ">
                             <img src="assets/images/bjj12.jpg" alt="Introduction to BJJ Groundwork"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">INTRODUCTION TO<br>BJJ</h3>
                         </a>
@@ -260,7 +262,7 @@
                         <!-- Card 2: Professional No-Gi -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Professional No-Gi">
                             <img src="assets/images/bjj1.jpg" alt="Professional No-Gi Submission Grappling"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">PROFESSIONAL<br>NO-GI</h3>
                         </a>
@@ -268,7 +270,7 @@
                         <!-- Card 3: Women's BJJ -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Women's BJJ">
                             <img src="assets/images/bjj13.jpg" alt="Women's Brazilian Jiu-Jitsu"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">WOMEN'S<br>BJJ</h3>
                         </a>
@@ -276,7 +278,7 @@
                         <!-- Card 4: Coed Competition -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Coed Competition">
                             <img src="assets/images/bjj8.jpg" alt="Coed Competition Training"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">COED<br>COMPETITION</h3>
                         </a>
@@ -284,7 +286,7 @@
                         <!-- Card 5: BJJ For Teens -->
                         <a href="#pricing" class="bjj-service-card" aria-label="BJJ For Teens">
                             <img src="assets/images/bjj14.jpg" alt="BJJ For Teens Sparring"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">BJJ FOR<br>TEENS</h3>
                         </a>
@@ -292,7 +294,7 @@
                         <!-- Card 6: Executive Masters (40+) -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Executive Masters (40+)">
                             <img src="assets/images/bjj7.jpg" alt="Executive Masters Brazilian Jiu-Jitsu"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">EXECUTIVE<br>MASTERS (40+)</h3>
                         </a>
@@ -300,7 +302,7 @@
                         <!-- Card 7: Private 1-on-1 Mentorship -->
                         <a href="#pricing" class="bjj-service-card" aria-label="Private 1-on-1 Mentorship">
                             <img src="assets/images/bjj9.jpg" alt="Private One on One Coaching Session"
-                                class="bjj-service-card-img" width="400" height="520" loading="lazy">
+                                class="bjj-service-card-img" width="400" height="520" loading="lazy" decoding="async">
                             <div class="bjj-service-card-overlay"></div>
                             <h3 class="bjj-service-card-title">PRIVATE 1-ON-1<br>MENTORSHIP</h3>
                         </a>
@@ -329,7 +331,7 @@
         <section class="bjj-champions-split-section" aria-label="Academy Heritage and Merit Milestones">
             <!-- Left Half: Dramatic Martial Arts Studio Photography -->
             <div class="bjj-champions-media bjj-reveal-left">
-                <img src="assets/images/bjj7.jpg" alt="Brazilian Jiu-Jitsu submission grappling drill in dark dojo" class="bjj-champions-img" loading="lazy">
+                <img src="assets/images/bjj7.jpg" alt="Brazilian Jiu-Jitsu submission grappling drill in dark dojo" class="bjj-champions-img" loading="lazy" decoding="async">
                 <div class="bjj-champions-media-vignette" aria-hidden="true"></div>
             </div>
 
@@ -376,7 +378,7 @@
                         <!-- Story 1 -->
                         <div class="bjj-story-card">
                             <img src="assets/images/coach4.jpg" alt="Aarav Sharma" class="bjj-story-avatar"
-                                width="56" height="56">
+                                width="56" height="56" decoding="async" loading="lazy">
                             <div>
                                 <div class="bjj-story-name">Focus on Discipline and Confidence</div>
                                 <div class="bjj-story-belt">Aarav Sharma &bull; Blue Belt Competitor</div>
@@ -388,7 +390,7 @@
                         <!-- Story 2 -->
                         <div class="bjj-story-card">
                             <img src="assets/images/coach1.jpg" alt="Meera Sen" class="bjj-story-avatar"
-                                width="56" height="56">
+                                width="56" height="56" decoding="async" loading="lazy">
                             <div>
                                 <div class="bjj-story-name">Structured Training Programs</div>
                                 <div class="bjj-story-belt">Meera Sen &bull; Purple Belt Mentor</div>
@@ -407,11 +409,11 @@
                     <div class="bjj-journey-visuals bjj-reveal bjj-reveal-delay-2">
                         <div class="bjj-journey-frame-1">
                             <img src="assets/images/bjj10.jpg" alt="Dynamic BJJ throw on mat"
-                                class="bjj-journey-img" width="600" height="380">
+                                class="bjj-journey-img" width="600" height="380" decoding="async" loading="lazy">
                         </div>
                         <div class="bjj-journey-frame-2">
                             <img src="assets/images/bjj9.jpg" alt="BJJ grip fighting on mat"
-                                class="bjj-journey-img" width="600" height="380">
+                                class="bjj-journey-img" width="600" height="380" decoding="async" loading="lazy">
                         </div>
                         <div class="bjj-floating-seal">
                             <span class="bjj-floating-seal-icon">&#9733;</span>
@@ -430,16 +432,16 @@
                     <div class="bjj-curriculum-visual-wrap bjj-reveal">
                         <div class="bjj-curriculum-img-wrap">
                             <img src="assets/images/bjj12.jpg" alt="BJJ curriculum ground technique"
-                                class="bjj-curriculum-img" width="800" height="520">
+                                class="bjj-curriculum-img" width="800" height="520" decoding="async" loading="lazy">
                         </div>
                         <div class="bjj-curriculum-rating-card">
                             <div class="bjj-avatar-stack">
                                 <img src="assets/images/coach1.jpg" alt="Student"
-                                    class="bjj-avatar-stack-item">
+                                    class="bjj-avatar-stack-item" decoding="async" loading="lazy">
                                 <img src="assets/images/coach4.jpg" alt="Student"
-                                    class="bjj-avatar-stack-item">
+                                    class="bjj-avatar-stack-item" decoding="async" loading="lazy">
                                 <img src="assets/images/coach5.jpg" alt="Student"
-                                    class="bjj-avatar-stack-item">
+                                    class="bjj-avatar-stack-item" decoding="async" loading="lazy">
                             </div>
                             <div class="bjj-rating-score-row">
                                 <span>4.9</span> <span class="bjj-star">&#9733;</span>
@@ -517,7 +519,7 @@
                     <!-- Trainer 1 -->
                     <a href="trainers.html?coach=vikram-rao" class="bjj-trainer-card" aria-label="Prof. Vikram Rao - Head Master">
                         <img src="assets/images/coach4.jpg" alt="Professor Vikram Rao" class="bjj-trainer-img"
-                            loading="lazy">
+                            loading="lazy" decoding="async">
                         <div class="bjj-trainer-overlay"></div>
                         <span class="bjj-trainer-rank">
                             <span class="bjj-trainer-belt-bar" aria-hidden="true"></span>
@@ -536,7 +538,7 @@
                     <!-- Trainer 2 -->
                     <a href="trainers.html?coach=arjun-kapoor" class="bjj-trainer-card" aria-label="Prof. Arjun Kapoor - Gi Specialist">
                         <img src="assets/images/coach3.jpg" alt="Professor Arjun Kapoor"
-                            class="bjj-trainer-img" loading="lazy">
+                            class="bjj-trainer-img" loading="lazy" decoding="async">
                         <div class="bjj-trainer-overlay"></div>
                         <span class="bjj-trainer-rank">
                             <span class="bjj-trainer-belt-bar" aria-hidden="true"></span>
@@ -555,7 +557,7 @@
                     <!-- Trainer 3 -->
                     <a href="trainers.html?coach=rahul-verma" class="bjj-trainer-card" aria-label="Rahul Verma - No-Gi Coach">
                         <img src="assets/images/coach5.jpg" alt="Coach Rahul Verma" class="bjj-trainer-img"
-                            loading="lazy">
+                            loading="lazy" decoding="async">
                         <div class="bjj-trainer-overlay"></div>
                         <span class="bjj-trainer-rank">
                             <span class="bjj-trainer-belt-bar" aria-hidden="true"></span>
@@ -574,7 +576,7 @@
                     <!-- Trainer 4 -->
                     <a href="trainers.html?coach=ananya-sen" class="bjj-trainer-card" aria-label="Prof. Ananya Sen - Youth and Gi Director">
                         <img src="assets/images/coach-ananya-crop.jpg" alt="Professor Ananya Sen"
-                            class="bjj-trainer-img bjj-trainer-img--ananya" loading="lazy">
+                            class="bjj-trainer-img bjj-trainer-img--ananya" loading="lazy" decoding="async">
                         <div class="bjj-trainer-overlay"></div>
                         <span class="bjj-trainer-rank">
                             <span class="bjj-trainer-belt-bar" aria-hidden="true"></span>
@@ -648,7 +650,7 @@
                     <!-- Right: Martial Artist Action Cutout Photo Frame (KickPro Reference Image 3) -->
                     <div class="bjj-promo-img-frame">
                         <img src="assets/images/img4.jpg" alt="Martial arts training in dojo" class="bjj-promo-img"
-                            width="900" height="400">
+                            width="900" height="400" decoding="async" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -779,7 +781,7 @@
 
                             <!-- Main Martial Artist Standing Portrait -->
                             <div class="bjj-feedback-main-frame">
-                                <img src="assets/images/coach4.jpg" alt="Dedicated BJJ India Practitioner in Gi" class="bjj-feedback-portrait-img" width="370" height="490" loading="lazy">
+                                <img src="assets/images/coach4.jpg" alt="Dedicated BJJ India Practitioner in Gi" class="bjj-feedback-portrait-img" width="370" height="490" loading="lazy" decoding="async">
                                 
                                 <!-- Integrated BJJ Black Belt & Rank Bar Overlay (Authentic Martial Element) -->
                                 <div class="bjj-feedback-belt-bar">
@@ -806,7 +808,7 @@
                                     <span class="bjj-pass-id">#08</span>
                                 </div>
                                 <div class="bjj-action-pass-img-wrap">
-                                    <img src="assets/images/bjj2.jpg" alt="Live sparring drills on regulation tatami mats" class="bjj-action-pass-img" width="165" height="110" loading="lazy">
+                                    <img src="assets/images/bjj2.jpg" alt="Live sparring drills on regulation tatami mats" class="bjj-action-pass-img" width="165" height="110" loading="lazy" decoding="async">
                                 </div>
                                 <div class="bjj-action-pass-footer">
                                     <span>LIVE DRILLS &bull; ALL BELTS</span>
@@ -856,7 +858,7 @@
                                         &ldquo;Joining the martial arts training at BJJ India has been a life-changing experience! The professors are incredibly knowledgeable and supportive, guiding us through each technique with patience and precision.&rdquo;
                                     </p>
                                     <div class="bjj-feedback-author-row">
-                                        <img src="assets/images/coach2.jpg" alt="Aarav Sharma" class="bjj-feedback-author-img" width="60" height="60" loading="lazy">
+                                        <img src="assets/images/coach2.jpg" alt="Aarav Sharma" class="bjj-feedback-author-img" width="60" height="60" loading="lazy" decoding="async">
                                         <div class="bjj-feedback-author-details">
                                             <div class="bjj-feedback-author-name">
                                                 Aarav Sharma <span class="bjj-feedback-check" title="Verified Member">&#10004;</span>
@@ -872,7 +874,7 @@
                                         &ldquo;As a female practitioner, I was initially intimidated by combat sports. The atmosphere here is deeply respectful, empowering, and completely ego-free. I have gained both self-defense confidence and great friendships.&rdquo;
                                     </p>
                                     <div class="bjj-feedback-author-row">
-                                        <img src="assets/images/coach3.jpg" alt="Pooja Kulkarni" class="bjj-feedback-author-img" width="60" height="60" loading="lazy">
+                                        <img src="assets/images/coach3.jpg" alt="Pooja Kulkarni" class="bjj-feedback-author-img" width="60" height="60" loading="lazy" decoding="async">
                                         <div class="bjj-feedback-author-details">
                                             <div class="bjj-feedback-author-name">
                                                 Pooja Kulkarni <span class="bjj-feedback-check" title="Verified Member">&#10004;</span>
@@ -888,7 +890,7 @@
                                         &ldquo;My 9-year-old son joined the youth program. In six months, his discipline at school, physical posture, and self-esteem have risen tremendously. The coaches are phenomenal mentors.&rdquo;
                                     </p>
                                     <div class="bjj-feedback-author-row">
-                                        <img src="assets/images/coach1.jpg" alt="Vikram Malhotra" class="bjj-feedback-author-img" width="60" height="60" loading="lazy">
+                                        <img src="assets/images/coach1.jpg" alt="Vikram Malhotra" class="bjj-feedback-author-img" width="60" height="60" loading="lazy" decoding="async">
                                         <div class="bjj-feedback-author-details">
                                             <div class="bjj-feedback-author-name">
                                                 Vikram Malhotra <span class="bjj-feedback-check" title="Verified Member">&#10004;</span>
@@ -904,7 +906,7 @@
                                         &ldquo;The competitive sparring camps and technical game-planning under Prof. Vikram Rao helped me secure Gold at the Asian Trials. Truly world-class coaching right here in India.&rdquo;
                                     </p>
                                     <div class="bjj-feedback-author-row">
-                                        <img src="assets/images/coach5.jpg" alt="Ananya Deshmukh" class="bjj-feedback-author-img" width="60" height="60" loading="lazy">
+                                        <img src="assets/images/coach5.jpg" alt="Ananya Deshmukh" class="bjj-feedback-author-img" width="60" height="60" loading="lazy" decoding="async">
                                         <div class="bjj-feedback-author-details">
                                             <div class="bjj-feedback-author-name">
                                                 Ananya Deshmukh <span class="bjj-feedback-check" title="Verified Member">&#10004;</span>
@@ -920,7 +922,7 @@
                                         &ldquo;Starting Brazilian Jiu-Jitsu at 41 felt daunting, but the structured curriculum and safe training protocols made it the best fitness and mental resilience decision of my life.&rdquo;
                                     </p>
                                     <div class="bjj-feedback-author-row">
-                                        <img src="assets/images/coach4.jpg" alt="Rohan Mehra" class="bjj-feedback-author-img" width="60" height="60" loading="lazy">
+                                        <img src="assets/images/coach4.jpg" alt="Rohan Mehra" class="bjj-feedback-author-img" width="60" height="60" loading="lazy" decoding="async">
                                         <div class="bjj-feedback-author-details">
                                             <div class="bjj-feedback-author-name">
                                                 Rohan Mehra <span class="bjj-feedback-check" title="Verified Member">&#10004;</span>
@@ -968,7 +970,7 @@
                             <!-- Competition 1 -->
                             <article class="bjj-home-news-item">
                                 <div class="bjj-home-news-thumb-wrap">
-                                    <img src="assets/images/banner (2).jpg" alt="National BJJ Open 2026: Spartans vs. Alliance" class="bjj-home-news-thumb" loading="lazy">
+                                    <img src="assets/images/banner (2).jpg" alt="National BJJ Open 2026: Spartans vs. Alliance" class="bjj-home-news-thumb" loading="lazy" decoding="async">
                                 </div>
                                 <div class="bjj-home-news-content">
                                     <span class="bjj-home-news-date">Dec 18&ndash;20, 2026 &bull; New Delhi</span>
@@ -984,7 +986,7 @@
                             <!-- Competition 2 -->
                             <article class="bjj-home-news-item">
                                 <div class="bjj-home-news-thumb-wrap">
-                                    <img src="assets/images/bjj8.jpg" alt="South India Dual: Guerilla BJJ vs. Kerala" class="bjj-home-news-thumb" loading="lazy">
+                                    <img src="assets/images/bjj8.jpg" alt="South India Dual: Guerilla BJJ vs. Kerala" class="bjj-home-news-thumb" loading="lazy" decoding="async">
                                 </div>
                                 <div class="bjj-home-news-content">
                                     <span class="bjj-home-news-date">Jan 14&ndash;16, 2027 &bull; Bangalore</span>
@@ -1000,7 +1002,7 @@
                             <!-- Competition 3 -->
                             <article class="bjj-home-news-item">
                                 <div class="bjj-home-news-thumb-wrap">
-                                    <img src="assets/images/bjj9.jpg" alt="All-India No-Gi Submission-Only Cup" class="bjj-home-news-thumb" loading="lazy">
+                                    <img src="assets/images/bjj9.jpg" alt="All-India No-Gi Submission-Only Cup" class="bjj-home-news-thumb" loading="lazy" decoding="async">
                                 </div>
                                 <div class="bjj-home-news-content">
                                     <span class="bjj-home-news-date">Feb 27&ndash;Mar 01, 2027 &bull; Mumbai</span>
@@ -1019,7 +1021,7 @@
 
                     <!-- Right Column: Standing Cutout Martial Artist -->
                     <div class="bjj-home-news-fighter-wrap bjj-reveal-right">
-                        <img src="assets/images/bjj-news-fighter.png" alt="Indian BJJ Black Belt Athlete in White Gi" class="bjj-home-news-fighter-img" loading="lazy">
+                        <img src="assets/images/bjj-news-fighter.png" alt="Indian BJJ Black Belt Athlete in White Gi" class="bjj-home-news-fighter-img" loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>
@@ -1055,7 +1057,7 @@
                 <!-- Col 1: Brand & Social -->
                 <div class="bjj-footer-col">
                     <a href="index.html" class="bjj-brand">
-                        <img src="assets/images/bjj-logo.png" alt="Brazilian Jiu-Jitsu India Association Logo" class="bjj-brand-logo" loading="lazy">
+                        <img src="assets/images/bjj-logo.png" alt="Brazilian Jiu-Jitsu India Association Logo" class="bjj-brand-logo" loading="lazy" decoding="async">
                         <div class="bjj-brand-text">
                             <span class="bjj-brand-title bjj-text-light">BJJ INDIA</span>
                             <span class="bjj-brand-subtitle">Associates &bull; National Academy</span>
@@ -1120,7 +1122,7 @@
     <button class="bjj-back-to-top" id="bjjBackToTop" aria-label="Back to Top">&#8593;</button>
 
     <!-- Global Design System JavaScript Controller (External JS Only) -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>

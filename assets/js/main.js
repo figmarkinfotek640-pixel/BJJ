@@ -63,11 +63,34 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    // ScrollSpy: dynamically update active link based on scroll position
+    // ScrollSpy: dynamically update active link based on scroll position (rAF-throttled)
     const trackedSections = document.querySelectorAll('section[id]');
-    if (trackedSections.length > 0) {
-        window.addEventListener('scroll', function () {
-            const scrollPos = window.pageYOffset + 130;
+    const backToTopBtn = document.querySelector('.bjj-back-to-top');
+    const scrollProgressBar = document.createElement('div');
+    scrollProgressBar.className = 'bjj-scroll-progress';
+    scrollProgressBar.setAttribute('aria-hidden', 'true');
+    document.body.prepend(scrollProgressBar);
+
+    let cachedDocHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    function refreshDocHeight() {
+        cachedDocHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    }
+    window.addEventListener('resize', refreshDocHeight, { passive: true });
+    window.addEventListener('load', refreshDocHeight, { passive: true });
+
+    let scrollTicking = false;
+    function handleWindowScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+
+        if (backToTopBtn) {
+            backToTopBtn.classList.toggle('visible', scrollTop > 300);
+        }
+
+        const percent = cachedDocHeight > 0 ? Math.min(Math.max((scrollTop / cachedDocHeight) * 100, 0), 100) : 0;
+        document.documentElement.style.setProperty('--bjj-scroll-percent', percent + '%');
+
+        if (trackedSections.length > 0) {
+            const scrollPos = scrollTop + 130;
             trackedSections.forEach(function (section) {
                 const top = section.offsetTop;
                 const height = section.offsetHeight;
@@ -83,20 +106,19 @@ document.addEventListener('DOMContentLoaded', function () {
                     });
                 }
             });
-        }, { passive: true });
+        }
+        scrollTicking = false;
     }
 
-    // Back to top floating button
-    const backToTopBtn = document.querySelector('.bjj-back-to-top');
-    if (backToTopBtn) {
-        window.addEventListener('scroll', function () {
-            if (window.scrollY > 300) {
-                backToTopBtn.classList.add('visible');
-            } else {
-                backToTopBtn.classList.remove('visible');
-            }
-        });
+    window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+            scrollTicking = true;
+            requestAnimationFrame(handleWindowScroll);
+        }
+    }, { passive: true });
+    handleWindowScroll();
 
+    if (backToTopBtn) {
         backToTopBtn.addEventListener('click', function () {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
@@ -420,7 +442,16 @@ document.addEventListener('DOMContentLoaded', function () {
             setActiveDot(getNearestStopIndex(servicesTrack.scrollLeft));
         }
 
-        servicesTrack.addEventListener('scroll', updateActiveDotOnScroll, { passive: true });
+        let servicesScrollTicking = false;
+        servicesTrack.addEventListener('scroll', function () {
+            if (!servicesScrollTicking) {
+                servicesScrollTicking = true;
+                requestAnimationFrame(function () {
+                    updateActiveDotOnScroll();
+                    servicesScrollTicking = false;
+                });
+            }
+        }, { passive: true });
 
         // Keep stops & indicator dot count synced on resize / load
         if ('ResizeObserver' in window) {
@@ -503,21 +534,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // Top Scroll Depth Progress Indicator (Zero markup intrusion, CSS variable driven)
-    const scrollProgressBar = document.createElement('div');
-    scrollProgressBar.className = 'bjj-scroll-progress';
-    scrollProgressBar.setAttribute('aria-hidden', 'true');
-    document.body.prepend(scrollProgressBar);
-
-    function updateScrollProgress() {
-        const scrollTop = window.scrollY || document.documentElement.scrollTop;
-        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const percent = docHeight > 0 ? Math.min(Math.max((scrollTop / docHeight) * 100, 0), 100) : 0;
-        document.documentElement.style.setProperty('--bjj-scroll-percent', percent + '%');
-    }
-
-    window.addEventListener('scroll', updateScrollProgress, { passive: true });
-    updateScrollProgress();
+    // Top Scroll Depth Progress Indicator is updated in the rAF-throttled handleWindowScroll above
 
     // Dynamic Numeric Counter Animation (Athletic Merit Numbers)
     const counterElements = document.querySelectorAll('.bjj-about-card-stat-num, .bjj-stat-num, .bjj-champions-stat-num');
