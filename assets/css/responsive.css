@@ -696,6 +696,10 @@ img, video, iframe, embed, object {
         text-align: left;
     }
 
+    .bjj-service-sub {
+        text-align: center;
+    }
+
     /* Index: Student Stories (Why Choose Us) Mobile Fixes */
     .bjj-story-card {
         padding: 12px;
