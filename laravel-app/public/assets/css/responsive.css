@@ -1,0 +1,1740 @@
+/**
+ * BJJ INDIA ASSOCIATES - GLOBAL DESIGN SYSTEM
+ * responsive.css - Responsive Media Queries & Fluid Breakpoints
+ * 
+ * Strict Requirement:
+ * - External CSS only.
+ * - Fluid spacing, responsive typography, and mobile-friendly layouts.
+ * - Prevents horizontal overflow across all screen sizes.
+ * - Breakpoints:
+ *   - Desktop / Wide: >= 1200px
+ *   - Laptop / Standard: 992px - 1199.98px
+ *   - Tablet: 768px - 991.98px
+ *   - Mobile Landscape: 576px - 767.98px
+ *   - Mobile Portrait: < 576px
+ */
+
+/* ==========================================================================
+   1. GLOBAL OVERFLOW & BASE RESPONSIVE DEFENSES
+   ========================================================================== */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Ensure all media and tables scale safely */
+img, video, iframe, embed, object {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   2. LARGE SCREENS & LAPTOPS (max-width: 1199.98px)
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+    .bjj-container {
+        max-width: 960px;
+    }
+
+    .bjj-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-pricing-grid {
+        gap: var(--space-md);
+    }
+}
+
+/* ==========================================================================
+   3. TABLETS & COMPACT LAPTOPS (max-width: 991.98px)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .bjj-container {
+        max-width: 720px;
+    }
+
+    /* Kickpro / Rumble Split Hero Stacking */
+    .bjj-hero-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Grids */
+    .bjj-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    /* Navigation collapse pattern */
+    .bjj-nav-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .bjj-nav-cta {
+        order: 2;
+        margin-left: auto;
+        margin-right: var(--space-md);
+    }
+
+    .bjj-nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background-color: var(--bg-dark);
+        border-top: 1px solid var(--border-dark);
+        border-bottom: 2px solid var(--accent-color);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--space-md) var(--container-padding-fluid);
+        gap: var(--space-xs);
+        box-shadow: var(--shadow-dark-card);
+    }
+
+    .bjj-nav-links.bjj-nav-open {
+        display: flex;
+    }
+
+    .bjj-nav-item {
+        width: 100%;
+    }
+
+    .bjj-nav-link {
+        display: block;
+        width: 100%;
+        padding: var(--space-sm) 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .bjj-nav-link::after {
+        display: none;
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-hero-title {
+        letter-spacing: normal;
+    }
+}
+
+/* ==========================================================================
+   4. MOBILE PHONES & COMPACT TABLETS (max-width: 767.98px)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+    .bjj-container {
+        max-width: 540px;
+    }
+
+    /* Stack multi-column grids */
+    .bjj-grid-2,
+    .bjj-grid-3,
+    .bjj-grid-4 {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    /* Hero section */
+    .bjj-hero,
+    .bjj-hero-slider {
+        min-height: 520px;
+    }
+
+    .bjj-hero {
+        padding-top: var(--space-2xl);
+        padding-bottom: var(--space-2xl);
+        text-align: left;
+    }
+
+    .bjj-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-sm);
+    }
+
+    .bjj-hero-actions .bjj-btn {
+        width: 100%;
+    }
+
+    /* Section Headers */
+    .bjj-section-header {
+        margin-bottom: var(--space-xl);
+    }
+
+    /* Cards */
+    .bjj-card-header,
+    .bjj-card-body {
+        padding: var(--space-md);
+    }
+
+    .bjj-card-footer {
+        padding: var(--space-sm) var(--space-md);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+    }
+
+    .bjj-card-footer .bjj-btn {
+        width: 100%;
+    }
+
+    /* Schedule row on mobile */
+    .bjj-schedule-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+        padding: var(--space-md) 0;
+    }
+
+    .bjj-schedule-time {
+        font-size: 1.1rem;
+        color: var(--accent-color);
+    }
+
+    .bjj-marquee-item {
+        font-size: 1.15rem;
+    }
+
+    /* Slider controls on mobile */
+    .bjj-slider-nav-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.15rem;
+    }
+
+    .bjj-slider-prev {
+        left: 8px;
+    }
+
+    .bjj-slider-next {
+        right: 8px;
+    }
+
+    .bjj-slider-dots {
+        bottom: 16px;
+    }
+
+    /* Topbar on mobile */
+    .bjj-topbar-inner {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    }
+
+    /* Ticker on mobile */
+    .bjj-ticker-inner {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+
+    /* CTA Banner on mobile */
+    .bjj-cta-banner {
+        padding: var(--space-xl) var(--space-md);
+        text-align: left;
+    }
+
+    .bjj-cta-banner .bjj-btn {
+        width: 100%;
+    }
+
+    /* Card Media on mobile */
+    .bjj-card-media {
+        height: 180px;
+    }
+
+    /* Filter pills horizontal scroll */
+    .bjj-filter-group {
+        overflow-x: auto;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Brand Logo adjustments */
+    .bjj-brand-emblem {
+        width: 38px;
+        height: 38px;
+        font-size: 1.25rem;
+    }
+
+    .bjj-brand-logo {
+        width: 46px;
+        height: 46px;
+        padding: 2px;
+    }
+
+    .bjj-footer .bjj-brand-logo {
+        width: 62px;
+        height: 62px;
+    }
+
+    .bjj-brand-title {
+        font-size: 1.2rem;
+    }
+
+    .bjj-brand-subtitle {
+        font-size: 0.55rem;
+    }
+
+    .bjj-btn-nav {
+        padding: 9px 14px;
+        font-size: 0.74rem;
+        letter-spacing: 0.08em;
+    }
+
+    /* Tables */
+    .bjj-table-wrapper {
+        border-radius: var(--radius-sm);
+        box-shadow: inset -8px 0 8px -8px rgba(0, 0, 0, 0.15);
+    }
+
+    .bjj-table th,
+    .bjj-table td {
+        padding: 10px 12px;
+        font-size: var(--fs-caption);
+    }
+
+    /* Footer */
+    .bjj-footer {
+        padding-top: var(--space-2xl);
+    }
+
+    .bjj-footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+
+    .bjj-footer-bottom {
+        flex-direction: column;
+        gap: var(--space-sm);
+        text-align: center;
+    }
+}
+
+/* ==========================================================================
+   5. SMALL MOBILE PHONES (max-width: 575.98px)
+   ========================================================================== */
+@media (max-width: 575.98px) {
+    .bjj-container {
+        padding-left: var(--space-md);
+        padding-right: var(--space-md);
+    }
+
+    /* Touch target & compact button sizing on small mobile */
+    .bjj-btn {
+        min-height: 36px;
+        padding: 8px 14px;
+        font-size: 0.76rem;
+    }
+
+    .bjj-input,
+    .bjj-select,
+    .bjj-textarea {
+        min-height: 46px;
+        font-size: 16px; /* Prevents auto-zoom on iOS safari */
+    }
+
+    .bjj-nav-cta {
+        display: none; /* Hide top CTA to prevent crowding, accessible inside mobile menu */
+    }
+
+    .bjj-card-stat {
+        padding: var(--space-lg) var(--space-md);
+    }
+
+    .bjj-stat-value {
+        font-size: clamp(2.25rem, 8vw, 3rem);
+    }
+}
+
+/* ==========================================================================
+   6. REFERENCE DESIGN PATTERN RESPONSIVE RULES
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .bjj-journey-grid,
+    .bjj-curriculum-grid,
+    .bjj-promo-banner-split {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .bjj-journey-visuals {
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .bjj-about-collage-wrap {
+        max-width: 540px;
+        margin: 0 auto;
+    }
+
+    .bjj-about-main-img {
+        height: 400px;
+    }
+
+    .bjj-curriculum-img {
+        height: 400px;
+    }
+
+    .bjj-promo-img-frame {
+        height: 320px;
+    }
+    .bjj-curriculum-rating-card {
+        left: 16px;
+        top: 16px;
+    }
+
+    .bjj-testimonial-footer-trust {
+        margin-top: var(--space-xl);
+        padding-top: var(--space-md);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .bjj-about-feature-grid,
+    .bjj-promo-box-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .bjj-about-floating-card {
+        right: 0;
+        bottom: -15px;
+        max-width: 250px;
+        padding: var(--space-xs) var(--space-sm);
+    }
+
+    .bjj-about-card-thumb {
+        width: 56px;
+        height: 56px;
+    }
+
+    .bjj-about-main-img {
+        height: 340px;
+    }
+
+    .bjj-journey-img {
+        height: 300px;
+    }
+
+    .bjj-curriculum-img {
+        height: 320px;
+    }
+
+    .bjj-floating-seal {
+        width: 76px;
+        height: 76px;
+    }
+
+    .bjj-floating-seal-icon {
+        font-size: 1.15rem;
+    }
+
+    .bjj-floating-seal-text {
+        font-size: 0.58rem;
+    }
+
+    .bjj-hero-banner-content {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .bjj-hero-banner-title {
+        font-size: clamp(2rem, 6.8vw, 2.75rem);
+    }
+
+    .bjj-hero-banner-lead {
+        font-size: var(--fs-body);
+        margin-bottom: var(--space-lg);
+    }
+
+    .bjj-hero-banner-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-sm);
+    }
+
+    .bjj-btn-hero-solid,
+    .bjj-btn-hero-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-hero-stat-widget {
+        margin-top: var(--space-lg);
+        max-width: 100%;
+    }
+
+    .bjj-step-card {
+        gap: var(--space-md);
+        padding: var(--space-md);
+    }
+
+    .bjj-step-number {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .bjj-pricing-trust-row {
+        gap: var(--space-md);
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bjj-services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .bjj-service-card {
+        aspect-ratio: 1 / 1.15;
+    }
+
+    .bjj-btn-more-classes {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .bjj-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    .bjj-service-card {
+        aspect-ratio: 1 / 1.25;
+    }
+    .bjj-service-card:nth-child(5) {
+        grid-column: span 2;
+    }
+}
+
+/* ==========================================================================
+   7. MOBILE-FIRST REFINEMENTS: MINIMAL PADDING/MARGIN, CLEAN UI & ZERO OVERFLOW
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .bjj-clash-arena,
+    .bjj-clash-rosters-grid,
+    .bjj-matchup-grid,
+    .bjj-ended-champion-banner,
+    .bjj-bout-result-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .bjj-comp-photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        --section-spacing-fluid: 20px;
+        --container-padding-fluid: 12px;
+        --fs-display: 1.65rem;
+        --fs-h1: 1.45rem;
+        --fs-h2: 1.25rem;
+        --fs-h3: 1.08rem;
+        --fs-h4: 0.96rem;
+        --fs-h5: 0.9rem;
+        --fs-lead: 0.84rem;
+        --fs-body: 0.82rem;
+        --fs-small: 0.75rem;
+        --fs-caption: 0.68rem;
+    }
+
+    body {
+        font-size: 0.82rem;
+    }
+
+    /* Prevent any grid/flex child from forcing horizontal scroll */
+    .bjj-container *,
+    main * {
+        min-width: 0;
+    }
+
+    .bjj-container {
+        max-width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    /* Hide unwanted / cluttering UI in mobile view (including hero stat strip on courses/gyms) */
+    .bjj-topbar,
+    .bjj-slider-nav-btn,
+    .bjj-services-nav-btn,
+    .bjj-floating-seal,
+    .bjj-home-news-visual,
+    .bjj-page-hero-stats {
+        display: none !important;
+    }
+
+    /* Minimal section & hero padding/margin */
+    .bjj-section,
+    .bjj-services-section,
+    .bjj-champions-split-section,
+    .bjj-trainers-dark-section,
+    .bjj-pricing-dark-section,
+    .bjj-feedback-section,
+    .bjj-home-news-section,
+    .bjj-cta-section {
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    /* Equal banner height across all pages + prevent hero slider text/button clipping */
+    .bjj-hero,
+    .bjj-hero-slider {
+        min-height: 410px;
+        height: auto;
+    }
+
+    .bjj-hero {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .bjj-slide.active {
+        position: relative;
+        min-height: 410px;
+        height: auto;
+    }
+
+    .bjj-slide-inner {
+        padding: 24px 0 48px;
+        width: 100%;
+    }
+
+    .bjj-hero-banner-title,
+    .bjj-hero-title {
+        font-size: clamp(1.35rem, 5.2vw, 1.85rem);
+        line-height: 1.15;
+        margin-bottom: 10px;
+    }
+
+    .bjj-hero-banner-lead,
+    .bjj-hero-lead,
+    .bjj-lead {
+        font-size: 0.82rem;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+
+    .bjj-hero-banner-actions,
+    .bjj-hero-actions {
+        gap: 8px;
+        margin-top: 10px !important;
+    }
+
+    .bjj-btn,
+    .bjj-btn-hero-solid,
+    .bjj-btn-hero-outline,
+    .bjj-hero-actions .bjj-btn {
+        min-height: 36px;
+        padding: 8px 14px;
+        font-size: 0.76rem;
+        letter-spacing: 0.06em;
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-btn-sm {
+        min-height: 32px;
+        padding: 6px 12px;
+        font-size: 0.72rem;
+    }
+
+    .bjj-slider-dots {
+        bottom: 12px;
+    }
+
+    /* Justified paragraph text alignment on mobile (wide paragraphs only; keep narrow cards left-aligned to avoid word gaps) */
+    main p,
+    .bjj-lead,
+    .bjj-hero-lead,
+    .bjj-hero-banner-lead {
+        text-align: justify;
+        text-justify: inter-word;
+    }
+
+    .bjj-about-feature-box p,
+    .bjj-feature-desc,
+    .bjj-card p,
+    .bjj-course-desc,
+    .bjj-gym-desc,
+    .bjj-standard-desc,
+    .bjj-feedback-card p,
+    .bjj-plan-ref-card p,
+    .bjj-fight-ticket-sub,
+    .bjj-scorecard-summary,
+    .bjj-value-desc,
+    .bjj-story-quote,
+    .bjj-feedback-quote,
+    .bjj-section-subtitle,
+    .bjj-belt-stage-desc,
+    .bjj-footer p {
+        text-align: left;
+    }
+
+    .bjj-service-sub {
+        text-align: center;
+    }
+
+    /* Index: Student Stories (Why Choose Us) Mobile Fixes */
+    .bjj-story-card {
+        padding: 12px;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .bjj-story-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .bjj-story-name {
+        font-size: 0.92rem;
+    }
+
+    .bjj-story-belt {
+        font-size: 0.72rem;
+        margin-bottom: 4px;
+    }
+
+    .bjj-story-quote {
+        font-size: 0.78rem;
+        line-height: 1.45;
+        margin: 0;
+    }
+
+    /* Index: Pricing Section Mobile Fixes */
+    .bjj-pricing-ref-header {
+        margin-bottom: 16px;
+    }
+
+    .bjj-pricing-ref-bar {
+        display: none;
+    }
+
+    .bjj-plan-ref-card {
+        padding: 16px 14px;
+    }
+
+    .bjj-plan-ref-card.featured {
+        order: 0;
+        padding: 18px 14px;
+    }
+
+    .bjj-plan-ref-name,
+    .bjj-plan-ref-card.featured .bjj-plan-ref-name {
+        font-size: 1.05rem;
+    }
+
+    .bjj-plan-ref-price,
+    .bjj-plan-ref-card.featured .bjj-plan-ref-price {
+        font-size: 2rem;
+        margin: 6px 0 2px;
+    }
+
+    .bjj-plan-ref-list {
+        margin: 10px 0 14px;
+        gap: 6px;
+        font-size: 0.78rem;
+    }
+
+    .bjj-plan-ref-btn {
+        padding: 9px 16px;
+        font-size: 0.76rem;
+        width: 100%;
+    }
+
+    .bjj-pricing-ref-trust {
+        gap: 6px 12px;
+        font-size: 0.74rem;
+        margin-top: 14px;
+    }
+
+    /* Index: Testimonials / Feedback Card Mobile Fixes */
+    .bjj-feedback-card-wrap {
+        padding: 14px;
+    }
+
+    .bjj-feedback-card-top {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+        padding-bottom: 10px;
+    }
+
+    .bjj-feedback-category-pill {
+        font-size: 0.66rem;
+        padding: 4px 10px;
+    }
+
+    .bjj-feedback-stars-wrap .bjj-feedback-stars {
+        font-size: 0.82rem;
+    }
+
+    .bjj-feedback-score {
+        font-size: 0.76rem;
+    }
+
+    .bjj-feedback-arrow-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .bjj-feedback-slider {
+        min-height: 0;
+    }
+
+    .bjj-feedback-quote {
+        font-size: 0.84rem;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .bjj-feedback-author-img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .bjj-feedback-author-name {
+        font-size: 0.92rem;
+    }
+
+    .bjj-feedback-author-role {
+        font-size: 0.7rem;
+    }
+
+    /* About Page: Core Values, Vision & Mission Mobile Fixes */
+    .bjj-about-values-photo-wrap {
+        min-height: 0;
+    }
+
+    .bjj-values-watermark {
+        display: none !important;
+    }
+
+    .bjj-values-athlete-img {
+        height: 220px;
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+    }
+
+    .bjj-values-cards-wrap {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .bjj-value-card {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .bjj-value-check-box {
+        width: 30px;
+        height: 30px;
+        font-size: 0.85rem;
+    }
+
+    .bjj-value-title {
+        font-size: 0.95rem;
+        margin-bottom: 4px;
+    }
+
+    .bjj-value-desc {
+        font-size: 0.78rem;
+        line-height: 1.45;
+    }
+
+    .bjj-about-feature-box {
+        padding: 12px;
+    }
+
+    .bjj-feature-icon-badge {
+        width: 34px;
+        height: 34px;
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+    }
+
+    .bjj-feature-title {
+        font-size: 0.95rem;
+        margin-bottom: 4px;
+    }
+
+    .bjj-section-header {
+        margin-bottom: 16px;
+    }
+
+    .bjj-section-title {
+        margin-bottom: 6px;
+    }
+
+    /* Compact Navbar on Mobile */
+    .bjj-navbar {
+        padding-top: 6px;
+        padding-bottom: 6px;
+    }
+
+    /* Swipeable single-row filter bar on mobile (events, gyms, courses) */
+    .bjj-filter-nav {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 8px;
+        margin-bottom: 16px;
+        padding-bottom: 4px;
+    }
+
+    .bjj-filter-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .bjj-filter-btn {
+        flex: 0 0 auto;
+        padding: 7px 14px;
+        font-size: 0.76rem;
+        white-space: nowrap;
+    }
+
+    /* Minimal Grid Gaps */
+    .bjj-grid-2,
+    .bjj-grid-3,
+    .bjj-grid-4,
+    .bjj-courses-grid,
+    .bjj-gyms-grid,
+    .bjj-belt-pathway-grid,
+    .bjj-standards-grid,
+    .bjj-contact-channels-grid,
+    .bjj-contact-main-grid,
+    .bjj-scorecards-grid,
+    .bjj-fight-tickets,
+    .bjj-plan-ref-grid,
+    .bjj-feedback-grid,
+    .bjj-home-news-grid,
+    .bjj-champions-split,
+    .bjj-journey-grid,
+    .bjj-curriculum-grid,
+    .bjj-promo-banner-split,
+    .bjj-about-triad-grid,
+    .bjj-about-mentor-grid,
+    .bjj-about-values-grid,
+    .bjj-about-awards-grid,
+    .bjj-masters-grid,
+    .bjj-faq-grid,
+    .bjj-belt-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    /* Minimal Card & Panel Paddings */
+    .bjj-card-header,
+    .bjj-card-body,
+    .bjj-contact-form-card,
+    .bjj-hours-box,
+    .bjj-fight-headliner-body,
+    .bjj-scorecard-card,
+    .bjj-course-body,
+    .bjj-gym-body,
+    .bjj-gym-spotlight-body,
+    .bjj-standard-card,
+    .bjj-plan-ref-card,
+    .bjj-feedback-card,
+    .bjj-cta-banner,
+    .bjj-step-card {
+        padding: 14px;
+    }
+
+    /* Index Page Specific Mobile Refinements */
+    .bjj-about-main-img,
+    .bjj-curriculum-img,
+    .bjj-journey-img,
+    .bjj-promo-img-frame {
+        height: 240px;
+    }
+
+    .bjj-journey-frame-2 {
+        margin-top: 0;
+    }
+
+    .bjj-service-card {
+        aspect-ratio: 4 / 3;
+    }
+
+    .bjj-champions-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .bjj-champions-stat {
+        padding: 10px 6px;
+    }
+
+    /* Events Page Mobile Refinements */
+    .bjj-fight-headliner {
+        margin-bottom: 14px;
+    }
+
+    .bjj-fight-headliner-media {
+        min-height: 190px;
+    }
+
+    .bjj-fight-headliner-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding-top: 12px;
+    }
+
+    .bjj-fight-headliner-footer .bjj-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-fight-ticket {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .bjj-fight-ticket-date {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 8px 12px;
+    }
+
+    .bjj-fight-ticket-thumb {
+        grid-column: 1 / -1;
+        width: 100%;
+        height: 160px;
+    }
+
+    .bjj-fight-ticket-info {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .bjj-fight-ticket-action {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .bjj-fight-ticket-action .bjj-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-scoreboard-box {
+        gap: 6px;
+        padding: 10px 8px;
+    }
+
+    .bjj-scoreboard-team strong,
+    .bjj-scoreboard-tag {
+        overflow-wrap: anywhere;
+        font-size: 0.78rem;
+    }
+
+    /* Contact Page Mobile Refinements */
+    .bjj-contact-channels-grid {
+        margin-bottom: 16px;
+    }
+
+    .bjj-contact-channel-card {
+        padding: 0;
+    }
+
+    .bjj-channel-card-head {
+        padding: 12px 14px;
+    }
+
+    .bjj-channel-card-top {
+        margin-bottom: 8px;
+    }
+
+    .bjj-channel-card-body {
+        padding: 12px 14px 14px;
+    }
+
+    .bjj-contact-channel-title {
+        font-size: 1.08rem;
+        overflow-wrap: anywhere;
+    }
+
+    .bjj-contact-channel-sub {
+        font-size: 0.74rem;
+    }
+
+    .bjj-contact-channel-detail {
+        text-align: left;
+        margin-bottom: 12px;
+        gap: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    .bjj-channel-meta-val {
+        font-size: 0.78rem;
+    }
+
+    .bjj-contact-channel-btn {
+        padding: 9px 12px;
+        font-size: 0.74rem;
+    }
+
+    .bjj-hours-item {
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 8px 0;
+    }
+
+    .bjj-map-frame iframe {
+        height: 220px;
+    }
+
+    /* Courses Page Mobile Refinements */
+    .bjj-course-media {
+        height: 150px;
+    }
+
+    .bjj-course-title {
+        font-size: 1rem;
+        margin-bottom: 6px;
+    }
+
+    .bjj-course-desc {
+        font-size: 0.76rem;
+        margin-bottom: 10px;
+    }
+
+    .bjj-course-specs {
+        grid-template-columns: repeat(3, 1fr);
+        margin-bottom: 10px;
+    }
+
+    .bjj-course-spec {
+        padding: 6px 5px;
+    }
+
+    .bjj-course-spec span {
+        font-size: 0.58rem;
+    }
+
+    .bjj-course-spec strong {
+        font-size: 0.68rem;
+    }
+
+    .bjj-course-list {
+        gap: 4px;
+        font-size: 0.74rem;
+        margin-bottom: 10px;
+    }
+
+    .bjj-course-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding-top: 10px;
+    }
+
+    .bjj-course-footer .bjj-btn,
+    .bjj-course-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .bjj-schedule-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 6px;
+        margin-bottom: 12px;
+        padding-bottom: 4px;
+    }
+
+    .bjj-schedule-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .bjj-schedule-tab {
+        flex: 0 0 auto;
+        padding: 7px 12px;
+        font-size: 0.76rem;
+        white-space: nowrap;
+    }
+
+    .bjj-schedule-modern {
+        padding: 10px 12px;
+    }
+
+    .bjj-schedule-modern .bjj-schedule-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 12px 0;
+    }
+
+    .bjj-schedule-time {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.92rem;
+        font-weight: 800;
+        color: var(--primary-color);
+    }
+
+    .bjj-schedule-time small {
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: var(--secondary-color);
+        letter-spacing: 0.06em;
+    }
+
+    .bjj-schedule-session {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .bjj-schedule-coach,
+    .bjj-schedule-mat {
+        font-size: 0.78rem;
+        line-height: 1.35;
+    }
+
+    .bjj-schedule-row .bjj-btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 2px;
+    }
+
+    /* Gyms Page Mobile Refinements */
+    .bjj-gym-media,
+    .bjj-gyms-grid:not(.is-filtered) .bjj-gym-card-featured .bjj-gym-media {
+        height: 150px;
+    }
+
+    .bjj-gym-crest {
+        width: 42px;
+        height: 42px;
+    }
+
+    .bjj-gym-title {
+        font-size: 1rem;
+    }
+
+    .bjj-gym-desc {
+        font-size: 0.76rem;
+        margin-bottom: 10px;
+    }
+
+    .bjj-gym-telemetry {
+        margin-bottom: 10px;
+    }
+
+    .bjj-gym-telemetry-cell {
+        padding: 7px 4px;
+    }
+
+    .bjj-gym-telemetry-lbl {
+        font-size: 0.56rem;
+    }
+
+    .bjj-gym-telemetry-val {
+        font-size: 0.72rem;
+        white-space: normal;
+        line-height: 1.2;
+    }
+
+    .bjj-gym-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding-top: 10px;
+    }
+
+    .bjj-gym-visit-btn {
+        width: 100%;
+        text-align: center;
+        padding: 8px 12px;
+        font-size: 0.74rem;
+    }
+
+    /* Compact Back to Top & Footer */
+    .bjj-back-to-top {
+        width: 36px;
+        height: 36px;
+        bottom: 72px;
+        right: 12px;
+        font-size: 0.95rem;
+    }
+
+    body {
+        padding-bottom: calc(60px + env(safe-area-inset-bottom));
+    }
+
+    .bjj-footer {
+        padding-top: 24px;
+    }
+
+    .bjj-footer-grid {
+        gap: 14px;
+    }
+
+    .bjj-footer-desc {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .bjj-footer-heading {
+        font-size: 0.85rem;
+        margin-bottom: 8px;
+    }
+
+    .bjj-footer-links,
+    .bjj-footer-contact-list {
+        font-size: 0.78rem;
+        gap: 6px;
+    }
+
+    .bjj-footer-bottom {
+        margin-top: 14px;
+        padding: 12px 0 16px;
+        gap: 8px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .bjj-footer-copyright {
+        font-size: 0.74rem;
+        margin: 0;
+    }
+
+    .bjj-footer-legal {
+        gap: 6px 12px;
+    }
+
+    .bjj-footer-legal a {
+        font-size: 0.72rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    /* Hide decorative floating collage card on small phones */
+    .bjj-about-floating-card {
+        display: none !important;
+    }
+
+    .bjj-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .bjj-section,
+    .bjj-services-section,
+    .bjj-champions-split-section,
+    .bjj-trainers-dark-section,
+    .bjj-pricing-dark-section,
+    .bjj-feedback-section,
+    .bjj-home-news-section,
+    .bjj-cta-section {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .bjj-card-header,
+    .bjj-card-body,
+    .bjj-contact-form-card,
+    .bjj-hours-box,
+    .bjj-fight-headliner-body,
+    .bjj-scorecard-card,
+    .bjj-course-body,
+    .bjj-gym-body,
+    .bjj-gym-spotlight-body,
+    .bjj-standard-card,
+    .bjj-plan-ref-card,
+    .bjj-feedback-card,
+    .bjj-cta-banner,
+    .bjj-step-card {
+        padding: 12px;
+    }
+
+    .bjj-comp-photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   8. COMPETITION DETAIL PAGE MOBILE FIXES (competition-detail.html)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+    .bjj-comp-back-link {
+        font-size: 0.74rem;
+        margin-bottom: 8px;
+    }
+
+    .bjj-comp-hero-meta {
+        gap: 6px 10px;
+        font-size: 0.74rem;
+        margin-top: 10px;
+    }
+
+    .bjj-comp-switcher-bar {
+        padding: 10px 0;
+    }
+
+    .bjj-comp-switcher-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .bjj-comp-switcher-label {
+        font-size: 0.7rem;
+    }
+
+    .bjj-comp-switcher-pills {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 6px;
+        padding-bottom: 2px;
+    }
+
+    .bjj-comp-switcher-pills::-webkit-scrollbar {
+        display: none;
+    }
+
+    .bjj-comp-switch-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: 6px 12px;
+        font-size: 0.72rem;
+    }
+
+    .bjj-dual-faceoff {
+        gap: 14px;
+    }
+
+    .bjj-clash-arena {
+        grid-template-columns: 1fr;
+        padding: 14px 12px;
+        gap: 12px;
+    }
+
+    .bjj-clash-wing,
+    .bjj-clash-wing-right {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .bjj-clash-wing-right .bjj-clash-club-row {
+        flex-direction: row;
+    }
+
+    .bjj-clash-wing-right .bjj-clash-badges-row {
+        justify-content: flex-start;
+    }
+
+    .bjj-clash-crest {
+        width: 52px;
+        height: 52px;
+    }
+
+    .bjj-clash-club-name {
+        font-size: 1rem;
+    }
+
+    .bjj-clash-vs-core {
+        padding: 6px 0;
+    }
+
+    .bjj-clash-rosters-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .bjj-dual-club-panel,
+    .bjj-matchup-card,
+    .bjj-bout-result-card,
+    .bjj-ended-champion-banner {
+        padding: 12px;
+    }
+
+    .bjj-club-panel-banner {
+        height: 120px;
+    }
+
+    .bjj-fighter-mini-card {
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+    }
+
+    .bjj-fighter-mini-left {
+        gap: 10px;
+        flex: 1 1 auto;
+    }
+
+    .bjj-fighter-mini-avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .bjj-fighter-mini-name {
+        font-size: 0.86rem;
+    }
+
+    .bjj-fighter-mini-meta {
+        font-size: 0.7rem;
+        line-height: 1.35;
+    }
+
+    .bjj-ended-champion-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .bjj-ended-stat-num {
+        font-size: 1.1rem;
+    }
+
+    .bjj-ended-stat-lbl {
+        font-size: 0.64rem;
+    }
+
+    .bjj-matchup-vs-row,
+    .bjj-bout-result-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        text-align: left;
+    }
+
+    .bjj-matchup-fighter-right,
+    .bjj-bout-fighter-right {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .bjj-matchup-avatar {
+        width: 52px;
+        height: 52px;
+    }
+
+    .bjj-vs-lightning-wrap {
+        justify-self: start;
+    }
+
+    .bjj-bout-result-head {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .bjj-comp-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .bjj-comp-photo-img {
+        height: 180px;
+    }
+
+    /* ======================================================================
+       TRAINERS PAGE MOBILE FIXES (trainers.html)
+       ====================================================================== */
+    .bjj-trainer-spotlight {
+        padding: 12px;
+        gap: 14px;
+    }
+
+    .bjj-trainer-spotlight-frame {
+        aspect-ratio: 4 / 3;
+    }
+
+    .bjj-trainer-lineage-box {
+        padding: 10px 12px;
+        gap: 6px;
+    }
+
+    .bjj-trainer-lineage-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        padding-bottom: 6px;
+    }
+
+    .bjj-trainer-lineage-lbl {
+        font-size: 0.64rem;
+    }
+
+    .bjj-trainer-lineage-val {
+        text-align: left;
+        font-size: 0.78rem;
+    }
+
+    .bjj-trainer-spotlight-body {
+        gap: 12px;
+    }
+
+    .bjj-trainer-spotlight-name {
+        font-size: 1.35rem;
+        margin-top: 0;
+    }
+
+    .bjj-trainer-spotlight-bio {
+        font-size: 0.8rem;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    .bjj-trainer-metrics {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .bjj-trainer-metric-card {
+        padding: 8px 6px;
+        text-align: center;
+    }
+
+    .bjj-trainer-metric-num {
+        font-size: 1.15rem;
+    }
+
+    .bjj-trainer-metric-lbl {
+        font-size: 0.58rem;
+        line-height: 1.2;
+    }
+
+    .bjj-trainer-block-title {
+        font-size: 0.74rem;
+        margin-bottom: 6px;
+    }
+
+    .bjj-trainer-tags {
+        gap: 6px;
+    }
+
+    .bjj-trainer-tag {
+        font-size: 0.7rem;
+        padding: 4px 10px;
+    }
+
+    .bjj-trainer-achievements {
+        gap: 6px;
+    }
+
+    .bjj-trainer-achievements li {
+        font-size: 0.76rem;
+        line-height: 1.4;
+        padding-left: 16px;
+    }
+
+    .bjj-trainer-sched-row {
+        padding: 8px 10px;
+        gap: 2px;
+        font-size: 0.75rem;
+    }
+
+    .bjj-trainer-spotlight-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .bjj-trainer-spotlight-actions .bjj-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ==========================================================================
+   9. PWA MOBILE BOTTOM NAVIGATION BAR (Reference App Bar)
+   ========================================================================== */
+.bjj-bottom-nav {
+    display: none;
+}
+
+@media (max-width: 767.98px) {
+    .bjj-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 950;
+        background-color: var(--bg-dark);
+        border-top: 1px solid var(--border-dark);
+        padding: 6px 2px calc(6px + env(safe-area-inset-bottom));
+        box-shadow: 0 -4px 18px rgba(2, 14, 32, 0.45);
+    }
+
+    .bjj-bottom-nav-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        padding: 4px 1px;
+        min-width: 0;
+        white-space: nowrap;
+        color: var(--text-muted);
+        text-decoration: none;
+        font-family: var(--font-nav-btn);
+        font-size: 0.62rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        line-height: 1.1;
+        transition: color var(--transition-fast);
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .bjj-bottom-nav-item svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+    }
+
+    .bjj-bottom-nav-item:hover,
+    .bjj-bottom-nav-item:focus-visible {
+        color: var(--white);
+    }
+
+    .bjj-bottom-nav-item.active {
+        color: var(--accent-color);
+        font-weight: 700;
+    }
+}

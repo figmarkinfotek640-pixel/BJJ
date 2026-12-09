@@ -1,0 +1,1529 @@
+{
+  "national-bjj-open-2026": {
+    "status": "upcoming",
+    "badge": "Upcoming Dual Meet • Registration Open",
+    "heroClass": "bjj-comp-hero-national",
+    "titleMain": "NATIONAL BJJ OPEN:",
+    "titleAccent": "SPARTANS VS ALLIANCE",
+    "desc": "Flagship 5-bout inter-club championship showdown pitting defending champions Spartans Combat Club against Alliance Jiu-Jitsu India across Gi and No-Gi divisions.",
+    "date": "Dec 18 - 20, 2026",
+    "venue": "Indira Gandhi Indoor Stadium, New Delhi",
+    "format": "5-Bout Club Dual Series (IBJJF Rules)",
+    "entries": "Spartans Combat Club vs. Alliance Jiu-Jitsu",
+    "ctaTitle": "BOOK VIP MATSIDE SEATS FOR SPARTANS VS ALLIANCE",
+    "centerHub": {
+      "label": "Upcoming Dual",
+      "score": "VS",
+      "sub": "5 Head-to-Head Bouts • Best of 5 Series",
+      "winnerTag": "Winner TBD"
+    },
+    "clubA": {
+      "code": "SCC",
+      "logo": "assets/images/clubs/club-spartans.jpg",
+      "name": "Spartans Combat Club",
+      "city": "New Delhi • Head Coach: Prof. Vikram Rao",
+      "statusTag": "Defending Champions",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "5",
+          "key": "Fighters"
+        },
+        {
+          "val": "18-4",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#1",
+          "key": "National Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Rahul Verma",
+          "rankWeight": "Black Belt (2nd Deg) • Absolute / -88kg",
+          "detail": "Record: 24-3 • Armbar Specialist",
+          "outcomeTag": "24-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Prof. Vikram Rao",
+          "rankWeight": "Black Belt (4th Deg) • Heavyweight -94kg",
+          "detail": "Record: 31-2 • Cross Collar & Pressure",
+          "outcomeTag": "31-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Prof. Ananya Sen",
+          "rankWeight": "Black Belt • Women Gi -64kg",
+          "detail": "Record: 19-2 • Triangle & Guard Sweeps",
+          "outcomeTag": "19-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Karan Mehta",
+          "rankWeight": "Brown Belt • Middleweight -82kg",
+          "detail": "Record: 16-4 • Berimbolo & Back Takes",
+          "outcomeTag": "16-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Kabir Bedi",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Record: 14-3 • Takedowns & Kimura",
+          "outcomeTag": "14-3",
+          "won": null
+        }
+      ]
+    },
+    "clubB": {
+      "code": "AJJ",
+      "logo": "assets/images/clubs/club-alliance.jpg",
+      "name": "Alliance Jiu-Jitsu India",
+      "city": "Delhi NCR • Head Coach: Prof. Arjun Kapoor",
+      "statusTag": "Top Challenger",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "5",
+          "key": "Fighters"
+        },
+        {
+          "val": "15-5",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#2",
+          "key": "National Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Dhruv Saxena",
+          "rankWeight": "Black Belt • Absolute / -88kg",
+          "detail": "Record: 21-4 • Top Pressure & Half-Guard",
+          "outcomeTag": "21-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Devender Malhotra",
+          "rankWeight": "Black Belt • Heavyweight -94kg",
+          "detail": "Record: 18-5 • Judo Throws & Scarf Hold",
+          "outcomeTag": "18-5",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Pooja Deshmukh",
+          "rankWeight": "Black Belt • Women Gi -64kg",
+          "detail": "Record: 17-3 • Spider Guard & Lasso",
+          "outcomeTag": "17-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Aman Sharma",
+          "rankWeight": "Brown Belt • Middleweight -82kg",
+          "detail": "Record: 15-4 • Leg Drags & Chokes",
+          "outcomeTag": "15-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Rohit Verma",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Record: 13-2 • Guillotine Specialist",
+          "outcomeTag": "13-2",
+          "won": null
+        }
+      ]
+    },
+    "matchups": [
+      {
+        "div": "Bout 1 • Black Belt Absolute Open",
+        "mat": "Mat 1 • Dec 19, 18:30",
+        "f1": "Rahul Verma",
+        "c1": "Spartans Combat Club",
+        "img1": "assets/images/coach4.jpg",
+        "specs1": "Black Belt • -88kg • 24-3 (16 Subs)",
+        "f2": "Dhruv Saxena",
+        "c2": "Alliance Jiu-Jitsu India",
+        "img2": "assets/images/coach5.jpg",
+        "specs2": "Black Belt • -88kg • 21-4 (11 Subs)"
+      },
+      {
+        "div": "Bout 2 • Black Belt Heavyweight (-94kg)",
+        "mat": "Mat 1 • Dec 19, 17:45",
+        "f1": "Prof. Vikram Rao",
+        "c1": "Spartans Combat Club",
+        "img1": "assets/images/coach2.jpg",
+        "specs1": "4th Deg Black • -94kg • 31-2",
+        "f2": "Devender Malhotra",
+        "c2": "Alliance Jiu-Jitsu India",
+        "img2": "assets/images/coach3.jpg",
+        "specs2": "Black Belt • -94kg • 18-5"
+      },
+      {
+        "div": "Bout 3 • Women's Gi (-64kg)",
+        "mat": "Mat 1 • Dec 19, 17:00",
+        "f1": "Prof. Ananya Sen",
+        "c1": "Spartans Combat Club",
+        "img1": "assets/images/coach1.jpg",
+        "specs1": "Black Belt • -64kg • 19-2",
+        "f2": "Pooja Deshmukh",
+        "c2": "Alliance Jiu-Jitsu India",
+        "img2": "assets/images/bjj13.jpg",
+        "specs2": "Black Belt • -64kg • 17-3"
+      },
+      {
+        "div": "Bout 4 • Brown Belt Middleweight (-82kg)",
+        "mat": "Mat 1 • Dec 19, 16:15",
+        "f1": "Karan Mehta",
+        "c1": "Spartans Combat Club",
+        "img1": "assets/images/coach3.jpg",
+        "specs1": "Brown Belt • -82kg • 16-4",
+        "f2": "Aman Sharma",
+        "c2": "Alliance Jiu-Jitsu India",
+        "img2": "assets/images/coach2.jpg",
+        "specs2": "Brown Belt • -82kg • 15-4"
+      }
+    ],
+    "logistics": [
+      {
+        "title": "Dual Scoring Rules",
+        "sub": "Each individual bout win awards 1 Dual Point (Submission adds +1 Bonus Point). Club with most points after 5 bouts wins the Trophy."
+      },
+      {
+        "title": "Weigh-In Protocol",
+        "sub": "Official team scale check at 08:00 IST with zero weight tolerance for both Spartans and Alliance rosters."
+      },
+      {
+        "title": "Broadcast & Referees",
+        "sub": "Officiated by 3 certified IBJJF black belt mat judges with live electronic point & advantage displays."
+      }
+    ]
+  },
+  "south-india-open-2027": {
+    "status": "upcoming",
+    "badge": "Upcoming Dual Meet • Early Bird",
+    "heroClass": "bjj-comp-hero-south",
+    "titleMain": "SOUTH INDIA DUAL:",
+    "titleAccent": "GUERILLA BJJ VS KERALA ACADEMY",
+    "desc": "High-stakes southern inter-club clash between host club Guerilla BJJ South Coast and visiting Kerala Grappling Academy across 4 Gi & No-Gi championship bouts.",
+    "date": "Jan 14 - 16, 2027",
+    "venue": "Kanteerava Sports Center, Bangalore",
+    "format": "4-Bout Regional Club Dual (Double Pts)",
+    "entries": "Guerilla BJJ vs. Kerala Grappling Academy",
+    "ctaTitle": "RESERVE FAN ACCESS FOR GUERILLA VS KERALA",
+    "centerHub": {
+      "label": "Upcoming Dual",
+      "score": "VS",
+      "sub": "4 Championship Bouts • Regional Cup",
+      "winnerTag": "Winner TBD"
+    },
+    "clubA": {
+      "code": "GBJ",
+      "logo": "assets/images/clubs/club-guerilla.jpg",
+      "name": "Guerilla BJJ South Coast",
+      "city": "Bangalore • Head Coach: Siddharth Nair",
+      "statusTag": "Home Club",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "14-3",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#1",
+          "key": "South Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Siddharth Nair",
+          "rankWeight": "Black Belt • Lightweight -76kg",
+          "detail": "Record: 20-3 • Kimura & Back Control",
+          "outcomeTag": "20-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Farhan Qureshi",
+          "rankWeight": "Brown Belt • Featherweight -70kg",
+          "detail": "Record: 15-2 • De La Riva Sweeps",
+          "outcomeTag": "15-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Sneha Reddy",
+          "rankWeight": "Purple Belt • Women Open",
+          "detail": "Record: 12-3 • Closed Guard Armbar",
+          "outcomeTag": "12-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Vikram Menon",
+          "rankWeight": "Purple Belt • Middleweight -82kg",
+          "detail": "Record: 11-4 • Scramble & Wrestling",
+          "outcomeTag": "11-4",
+          "won": null
+        }
+      ]
+    },
+    "clubB": {
+      "code": "KGA",
+      "logo": "assets/images/clubs/club-kerala.jpg",
+      "name": "Kerala Grappling Academy",
+      "city": "Kochi • Head Coach: Rakesh Pillai",
+      "statusTag": "Challenger Club",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "11-4",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#2",
+          "key": "South Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Rakesh Pillai",
+          "rankWeight": "Black Belt • Lightweight -76kg",
+          "detail": "Record: 18-5 • Leg Weave Passing",
+          "outcomeTag": "18-5",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Nithin Varghese",
+          "rankWeight": "Brown Belt • Featherweight -70kg",
+          "detail": "Record: 14-4 • Darce Choke Specialist",
+          "outcomeTag": "14-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Meera Nair",
+          "rankWeight": "Purple Belt • Women Open",
+          "detail": "Record: 10-2 • Triangle & Collar Drag",
+          "outcomeTag": "10-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Arun Kurian",
+          "rankWeight": "Purple Belt • Middleweight -82kg",
+          "detail": "Record: 12-5 • Half-Guard Sweep Game",
+          "outcomeTag": "12-5",
+          "won": null
+        }
+      ]
+    },
+    "matchups": [
+      {
+        "div": "Main Event • Black Belt (-76kg)",
+        "mat": "Mat 1 • Jan 15, 18:00",
+        "f1": "Siddharth Nair",
+        "c1": "Guerilla BJJ South Coast",
+        "img1": "assets/images/coach5.jpg",
+        "specs1": "Black Belt • -76kg • 20-3",
+        "f2": "Rakesh Pillai",
+        "c2": "Kerala Grappling Academy",
+        "img2": "assets/images/coach2.jpg",
+        "specs2": "Black Belt • -76kg • 18-5"
+      },
+      {
+        "div": "Co-Main • Brown Belt (-70kg)",
+        "mat": "Mat 1 • Jan 15, 17:15",
+        "f1": "Farhan Qureshi",
+        "c1": "Guerilla BJJ South Coast",
+        "img1": "assets/images/coach3.jpg",
+        "specs1": "Brown Belt • -70kg • 15-2",
+        "f2": "Nithin Varghese",
+        "c2": "Kerala Grappling Academy",
+        "img2": "assets/images/coach4.jpg",
+        "specs2": "Brown Belt • -70kg • 14-4"
+      },
+      {
+        "div": "Bout 3 • Women's Open Gi",
+        "mat": "Mat 1 • Jan 15, 16:30",
+        "f1": "Sneha Reddy",
+        "c1": "Guerilla BJJ South Coast",
+        "img1": "assets/images/coach1.jpg",
+        "specs1": "Purple Belt • Open • 12-3",
+        "f2": "Meera Nair",
+        "c2": "Kerala Grappling Academy",
+        "img2": "assets/images/bjj13.jpg",
+        "specs2": "Purple Belt • Open • 10-2"
+      },
+      {
+        "div": "Bout 4 • Purple Belt (-82kg)",
+        "mat": "Mat 1 • Jan 15, 15:45",
+        "f1": "Vikram Menon",
+        "c1": "Guerilla BJJ South Coast",
+        "img1": "assets/images/coach4.jpg",
+        "specs1": "Purple Belt • -82kg • 11-4",
+        "f2": "Arun Kurian",
+        "c2": "Kerala Grappling Academy",
+        "img2": "assets/images/coach5.jpg",
+        "specs2": "Purple Belt • -82kg • 12-5"
+      }
+    ],
+    "logistics": [
+      {
+        "title": "Southern Tie-Breaker",
+        "sub": "If the 4-bout card finishes 2-2, fastest cumulative submission time determines the winning Fight Club."
+      },
+      {
+        "title": "Official Check-In",
+        "sub": "Both club rosters clear medical screening and Gi check 60 minutes before Bout 4 kickoff."
+      },
+      {
+        "title": "Live Mat Feed",
+        "sub": "All 4 bouts streamed with ringside IBJJF scoring overlay for academy members."
+      }
+    ]
+  },
+  "all-india-nogi-cup-2027": {
+    "status": "upcoming",
+    "badge": "Upcoming Dual • Sub-Only EBI",
+    "heroClass": "bjj-comp-hero-nogi",
+    "titleMain": "NO-GI SUB-ONLY CUP:",
+    "titleAccent": "MUMBAI SUBMISSIONS VS SPARTANS",
+    "desc": "No-points, submission-only dual clash in Mumbai featuring leg-lock legal EBI overtime bouts between Mumbai Submissions and Spartans Combat Club.",
+    "date": "Feb 27 - Mar 01, 2027",
+    "venue": "Andheri Sports Complex Arena, Mumbai",
+    "format": "4-Bout Submission-Only Dual (EBI OT)",
+    "entries": "Mumbai Submissions vs. Spartans Combat Club",
+    "ctaTitle": "FOLLOW MUMBAI SUBMISSIONS VS SPARTANS LIVE",
+    "centerHub": {
+      "label": "Sub-Only Dual",
+      "score": "VS",
+      "sub": "EBI Overtime Rules • Leg-Locks Legal",
+      "winnerTag": "Winner TBD"
+    },
+    "clubA": {
+      "code": "MSC",
+      "logo": "assets/images/clubs/club-mumbai.jpg",
+      "name": "Mumbai Submissions & Combat",
+      "city": "Mumbai • Head Coach: Tariq Khan",
+      "statusTag": "Home Club",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "13-4",
+          "key": "No-Gi Duals"
+        },
+        {
+          "val": "78%",
+          "key": "Sub Rate"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Tariq Khan",
+          "rankWeight": "Black Belt • Heavyweight -94kg",
+          "detail": "Record: 19-4 • Inside Heel Hook & RNC",
+          "outcomeTag": "19-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Pooja Deshmukh",
+          "rankWeight": "Black Belt • Women -64kg No-Gi",
+          "detail": "Record: 17-3 • Arm Triangle & Guillotine",
+          "outcomeTag": "17-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Nikhil Salvi",
+          "rankWeight": "Brown Belt • Lightweight -76kg",
+          "detail": "Record: 14-3 • Saddle & Ankle Locks",
+          "outcomeTag": "14-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Saurabh Sawant",
+          "rankWeight": "Purple Belt • Featherweight -70kg",
+          "detail": "Record: 11-2 • Snapdown Front Headlock",
+          "outcomeTag": "11-2",
+          "won": null
+        }
+      ]
+    },
+    "clubB": {
+      "code": "SCC",
+      "logo": "assets/images/clubs/club-spartans.jpg",
+      "name": "Spartans Combat Club",
+      "city": "New Delhi • Head Coach: Prof. Vikram Rao",
+      "statusTag": "Visiting Rivals",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "18-4",
+          "key": "Dual Record"
+        },
+        {
+          "val": "82%",
+          "key": "Sub Rate"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Rahul Verma",
+          "rankWeight": "Black Belt • Heavy/Open No-Gi",
+          "detail": "Record: 24-3 • Rear Naked Choke & Armbar",
+          "outcomeTag": "24-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Prof. Ananya Sen",
+          "rankWeight": "Black Belt • Women -64kg No-Gi",
+          "detail": "Record: 19-2 • Triangle & Kneebar",
+          "outcomeTag": "19-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Karan Mehta",
+          "rankWeight": "Brown Belt • Lightweight -76kg",
+          "detail": "Record: 16-4 • Back Control & Darce",
+          "outcomeTag": "16-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Aryan Dev",
+          "rankWeight": "Purple Belt • Featherweight -70kg",
+          "detail": "Record: 12-3 • 50/50 Straight Foot Lock",
+          "outcomeTag": "12-3",
+          "won": null
+        }
+      ]
+    },
+    "matchups": [
+      {
+        "div": "Main Event • Pro Sub-Only Heavyweight",
+        "mat": "Mat 1 • Feb 28, 19:00",
+        "f1": "Tariq Khan",
+        "c1": "Mumbai Submissions",
+        "img1": "assets/images/coach3.jpg",
+        "specs1": "Black Belt • -94kg • 19-4",
+        "f2": "Rahul Verma",
+        "c2": "Spartans Combat Club",
+        "img2": "assets/images/coach4.jpg",
+        "specs2": "Black Belt • -88kg • 24-3"
+      },
+      {
+        "div": "Co-Main • Women's Sub-Only (-64kg)",
+        "mat": "Mat 1 • Feb 28, 18:20",
+        "f1": "Pooja Deshmukh",
+        "c1": "Mumbai Submissions",
+        "img1": "assets/images/bjj13.jpg",
+        "specs1": "Black Belt • -64kg • 17-3",
+        "f2": "Prof. Ananya Sen",
+        "c2": "Spartans Combat Club",
+        "img2": "assets/images/coach1.jpg",
+        "specs2": "Black Belt • -64kg • 19-2"
+      },
+      {
+        "div": "Bout 3 • Brown Belt No-Gi (-76kg)",
+        "mat": "Mat 1 • Feb 28, 17:40",
+        "f1": "Nikhil Salvi",
+        "c1": "Mumbai Submissions",
+        "img1": "assets/images/coach5.jpg",
+        "specs1": "Brown Belt • -76kg • 14-3",
+        "f2": "Karan Mehta",
+        "c2": "Spartans Combat Club",
+        "img2": "assets/images/coach3.jpg",
+        "specs2": "Brown Belt • -76kg • 16-4"
+      },
+      {
+        "div": "Bout 4 • Purple Belt No-Gi (-70kg)",
+        "mat": "Mat 1 • Feb 28, 17:00",
+        "f1": "Saurabh Sawant",
+        "c1": "Mumbai Submissions",
+        "img1": "assets/images/coach2.jpg",
+        "specs1": "Purple Belt • -70kg • 11-2",
+        "f2": "Aryan Dev",
+        "c2": "Spartans Combat Club",
+        "img2": "assets/images/coach4.jpg",
+        "specs2": "Purple Belt • -70kg • 12-3"
+      }
+    ],
+    "logistics": [
+      {
+        "title": "Submission-Only Ruleset",
+        "sub": "8-minute regulation bout with no points; tied matches go immediately to EBI back-control/armbar overtime."
+      },
+      {
+        "title": "Leg-Lock Legality",
+        "sub": "Inside/outside heel hooks, knee bars, and toe holds fully legal for all 4 advanced bouts."
+      },
+      {
+        "title": "Rashguard Check",
+        "sub": "Club-matched ranked rashguards inspected 30 minutes before walkouts."
+      }
+    ]
+  },
+  "western-india-gi-2027": {
+    "status": "upcoming",
+    "badge": "Upcoming Dual • Masters & Gi",
+    "heroClass": "bjj-comp-hero-western",
+    "titleMain": "WESTERN INDIA GI:",
+    "titleAccent": "PUNE COMBAT LAB VS GUJARAT DOJO",
+    "desc": "Traditional IBJJF Gi team competition in Pune spotlighting Masters, Women, and Adult division captains from Pune Combat Lab and Gujarat Dojo Collective.",
+    "date": "Apr 10 - 12, 2027",
+    "venue": "Balewadi Boxing & Wrestling Hall, Pune",
+    "format": "4-Bout Gi Club Dual (Regional Cup)",
+    "entries": "Pune Combat Lab vs. Gujarat Dojo Collective",
+    "ctaTitle": "RESERVE RINGSIDE PASSES FOR PUNE VS GUJARAT",
+    "centerHub": {
+      "label": "Upcoming Dual",
+      "score": "VS",
+      "sub": "4 IBJJF Gi Bouts • Western Cup",
+      "winnerTag": "Winner TBD"
+    },
+    "clubA": {
+      "code": "PCL",
+      "logo": "assets/images/clubs/club-pune.jpg",
+      "name": "Pune Combat Lab",
+      "city": "Pune • Head Coach: Nihal Joshi",
+      "statusTag": "Host Club",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "12-5",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#1",
+          "key": "West Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Nihal Joshi",
+          "rankWeight": "Black Belt • Masters Middleweight",
+          "detail": "Record: 16-4 • Collar Sleeve Guard",
+          "outcomeTag": "16-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Pratik Deshpande",
+          "rankWeight": "Brown Belt • Heavyweight -94kg",
+          "detail": "Record: 13-3 • Knee Cut Passing",
+          "outcomeTag": "13-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Omkar Kulkarni",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Record: 11-2 • Bow & Arrow Choke",
+          "outcomeTag": "11-2",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Aditi Gokhale",
+          "rankWeight": "Blue Belt • Women Gi -60kg",
+          "detail": "Record: 9-1 • Closed Guard Sweeps",
+          "outcomeTag": "9-1",
+          "won": null
+        }
+      ]
+    },
+    "clubB": {
+      "code": "GJD",
+      "logo": "assets/images/clubs/club-gujarat.jpg",
+      "name": "Gujarat Dojo Collective",
+      "city": "Ahmedabad • Head Coach: Akshay Patel",
+      "statusTag": "Challenger Club",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "4",
+          "key": "Fighters"
+        },
+        {
+          "val": "10-6",
+          "key": "Dual Record"
+        },
+        {
+          "val": "#2",
+          "key": "West Seed"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Akshay Patel",
+          "rankWeight": "Black Belt • Masters Middleweight",
+          "detail": "Record: 15-5 • Loop Choke & X-Guard",
+          "outcomeTag": "15-5",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Harshvardhan Jadeja",
+          "rankWeight": "Brown Belt • Heavyweight -94kg",
+          "detail": "Record: 12-4 • Double Under Pass",
+          "outcomeTag": "12-4",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Kunal Trivedi",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Record: 10-3 • Triangle Choke",
+          "outcomeTag": "10-3",
+          "won": null
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Kavya Shah",
+          "rankWeight": "Blue Belt • Women Gi -60kg",
+          "detail": "Record: 8-2 • Ezekiel & Armbar",
+          "outcomeTag": "8-2",
+          "won": null
+        }
+      ]
+    },
+    "matchups": [
+      {
+        "div": "Bout 1 • Masters Black Belt (-82kg)",
+        "mat": "Mat 1 • Apr 11, 17:30",
+        "f1": "Nihal Joshi",
+        "c1": "Pune Combat Lab",
+        "img1": "assets/images/coach2.jpg",
+        "specs1": "Black Belt • -82kg • 16-4",
+        "f2": "Akshay Patel",
+        "c2": "Gujarat Dojo Collective",
+        "img2": "assets/images/coach5.jpg",
+        "specs2": "Black Belt • -82kg • 15-5"
+      },
+      {
+        "div": "Bout 2 • Brown Belt Heavyweight (-94kg)",
+        "mat": "Mat 1 • Apr 11, 16:45",
+        "f1": "Pratik Deshpande",
+        "c1": "Pune Combat Lab",
+        "img1": "assets/images/coach4.jpg",
+        "specs1": "Brown Belt • -94kg • 13-3",
+        "f2": "Harshvardhan Jadeja",
+        "c2": "Gujarat Dojo Collective",
+        "img2": "assets/images/coach3.jpg",
+        "specs2": "Brown Belt • -94kg • 12-4"
+      },
+      {
+        "div": "Bout 3 • Purple Belt Lightweight (-76kg)",
+        "mat": "Mat 1 • Apr 11, 16:00",
+        "f1": "Omkar Kulkarni",
+        "c1": "Pune Combat Lab",
+        "img1": "assets/images/coach3.jpg",
+        "specs1": "Purple Belt • -76kg • 11-2",
+        "f2": "Kunal Trivedi",
+        "c2": "Gujarat Dojo Collective",
+        "img2": "assets/images/coach2.jpg",
+        "specs2": "Purple Belt • -76kg • 10-3"
+      },
+      {
+        "div": "Bout 4 • Women's Blue Belt (-60kg)",
+        "mat": "Mat 1 • Apr 11, 15:15",
+        "f1": "Aditi Gokhale",
+        "c1": "Pune Combat Lab",
+        "img1": "assets/images/coach1.jpg",
+        "specs1": "Blue Belt • -60kg • 9-1",
+        "f2": "Kavya Shah",
+        "c2": "Gujarat Dojo Collective",
+        "img2": "assets/images/bjj13.jpg",
+        "specs2": "Blue Belt • -60kg • 8-2"
+      }
+    ],
+    "logistics": [
+      {
+        "title": "Gi Uniform Standard",
+        "sub": "Mandatory IBJJF Gi measurement test at bullpen for both Pune Combat Lab and Gujarat Dojo squads."
+      },
+      {
+        "title": "Masters Duration",
+        "sub": "5-minute regulation bouts with standard IBJJF points (4-3-2) and advantage scoring."
+      },
+      {
+        "title": "Corner Coaches",
+        "sub": "Maximum 2 black-belt coaches permitted inside matside box per fight club."
+      }
+    ]
+  },
+  "summer-grappling-open-2026": {
+    "status": "ended",
+    "badge": "Ended Dual Meet • Official Result Finalized",
+    "heroClass": "bjj-comp-hero-summer",
+    "titleMain": "SUMMER GRAPPLING OPEN:",
+    "titleAccent": "SPARTANS VS ALLIANCE",
+    "desc": "Concluded 6-bout national inter-club championship duel in New Delhi. Spartans Combat Club defeated Alliance Jiu-Jitsu India 4 - 2 to lift the Summer Trophy.",
+    "date": "Aug 22 - 23, 2026",
+    "venue": "Talkatora Indoor Stadium, New Delhi",
+    "format": "6-Bout Club Dual Meet (Completed)",
+    "entries": "Spartans Combat Club (4) vs. Alliance Jiu-Jitsu (2)",
+    "ctaTitle": "QUESTIONS ON THIS OFFICIAL DUAL MEET RESULT?",
+    "champTitle": "WINNER: SPARTANS COMBAT CLUB (DEFEATED ALLIANCE 4 - 2)",
+    "champDesc": "Spartans Combat Club captured 4 of 6 head-to-head bouts including 3 submission finishes to win the Summer Grappling Open Cup.",
+    "champStats": [
+      {
+        "num": "4 - 2",
+        "lbl": "Final Bout Score"
+      },
+      {
+        "num": "36 - 18",
+        "lbl": "Club Dual Pts"
+      },
+      {
+        "num": "3",
+        "lbl": "Club Submissions"
+      }
+    ],
+    "centerHub": {
+      "label": "Final Dual Score",
+      "score": "4 - 2",
+      "sub": "36 Team Pts vs 18 Team Pts",
+      "winnerTag": "Spartans Win"
+    },
+    "clubA": {
+      "code": "SCC",
+      "logo": "assets/images/clubs/club-spartans.jpg",
+      "name": "Spartans Combat Club",
+      "city": "New Delhi • Head Coach: Prof. Vikram Rao",
+      "statusTag": "Winner",
+      "isWinner": true,
+      "stats": [
+        {
+          "val": "4 - 2",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "36",
+          "key": "Team Pts"
+        },
+        {
+          "val": "3",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Rahul Verma",
+          "rankWeight": "Black Belt • Absolute Open",
+          "detail": "Beat Dhruv Saxena • Armbar (04:12)",
+          "outcomeTag": "WON • 6-0",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Prof. Vikram Rao",
+          "rankWeight": "Black Belt • Heavyweight -94kg",
+          "detail": "Beat Devender Malhotra • Points",
+          "outcomeTag": "WON • 9-2",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Karan Mehta",
+          "rankWeight": "Brown Belt • Middleweight -82kg",
+          "detail": "Beat Aman Sharma • Triangle Choke",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Prof. Ananya Sen",
+          "rankWeight": "Women's Gi • Open Weight",
+          "detail": "Beat Pooja Deshmukh • Points",
+          "outcomeTag": "WON • 6-0",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Kabir Bedi",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Lost to Rohit Verma • Guillotine",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Aryan Sen",
+          "rankWeight": "Blue Belt • Featherweight -70kg",
+          "detail": "Lost to Akshay Sharma • Points",
+          "outcomeTag": "LOST • 2-7",
+          "won": false
+        }
+      ]
+    },
+    "clubB": {
+      "code": "AJJ",
+      "logo": "assets/images/clubs/club-alliance.jpg",
+      "name": "Alliance Jiu-Jitsu India",
+      "city": "Delhi NCR • Head Coach: Prof. Arjun Kapoor",
+      "statusTag": "Runner-Up",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "2 - 4",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "18",
+          "key": "Team Pts"
+        },
+        {
+          "val": "1",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Dhruv Saxena",
+          "rankWeight": "Black Belt • Absolute Open",
+          "detail": "Lost to Rahul Verma • Armbar",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Devender Malhotra",
+          "rankWeight": "Black Belt • Heavyweight -94kg",
+          "detail": "Lost to Prof. Vikram Rao • Points",
+          "outcomeTag": "LOST • 2-9",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Aman Sharma",
+          "rankWeight": "Brown Belt • Middleweight -82kg",
+          "detail": "Lost to Karan Mehta • Triangle",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Pooja Deshmukh",
+          "rankWeight": "Women's Gi • Open Weight",
+          "detail": "Lost to Prof. Ananya Sen • Points",
+          "outcomeTag": "LOST • 0-6",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Rohit Verma",
+          "rankWeight": "Purple Belt • Lightweight -76kg",
+          "detail": "Beat Kabir Bedi • Guillotine (02:34)",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Akshay Sharma",
+          "rankWeight": "Blue Belt • Featherweight -70kg",
+          "detail": "Beat Aryan Sen • Points",
+          "outcomeTag": "WON • 7-2",
+          "won": true
+        }
+      ]
+    },
+    "bouts": [
+      {
+        "div": "Bout 1 • Black Belt Pro Absolute Open",
+        "mat": "Main Event • Mat 1",
+        "score": "Armbar (04:12) • Pts 6-0",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Rahul Verma",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Black Belt • 88kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Dhruv Saxena",
+          "avatar": "assets/images/coach5.jpg",
+          "rankWeight": "Black Belt • 87kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      },
+      {
+        "div": "Bout 2 • Black Belt Heavyweight (-94kg)",
+        "mat": "Co-Main • Mat 1",
+        "score": "Points 9 - 2",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Prof. Vikram Rao",
+          "avatar": "assets/images/coach2.jpg",
+          "rankWeight": "4th Deg Black • 93kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Devender Malhotra",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Black Belt • 94kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      },
+      {
+        "div": "Bout 3 • Brown Belt Middleweight (-82kg)",
+        "mat": "Mat 1",
+        "score": "Triangle Choke (03:45)",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Karan Mehta",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Brown Belt • 81kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Aman Sharma",
+          "avatar": "assets/images/coach2.jpg",
+          "rankWeight": "Brown Belt • 82kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      },
+      {
+        "div": "Bout 4 • Women's Gi Open Weight",
+        "mat": "Mat 1",
+        "score": "Points 6 - 0",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Prof. Ananya Sen",
+          "avatar": "assets/images/coach1.jpg",
+          "rankWeight": "Black Belt • 63kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Pooja Deshmukh",
+          "avatar": "assets/images/bjj13.jpg",
+          "rankWeight": "Black Belt • 64kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      },
+      {
+        "div": "Bout 5 • Purple Belt Lightweight (-76kg)",
+        "mat": "Mat 2",
+        "score": "Guillotine Choke (02:34)",
+        "winnerSide": "B",
+        "fA": {
+          "name": "Kabir Bedi",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Purple Belt • 75kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Rohit Verma",
+          "avatar": "assets/images/coach5.jpg",
+          "rankWeight": "Purple Belt • 76kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      },
+      {
+        "div": "Bout 6 • Blue Belt Featherweight (-70kg)",
+        "mat": "Mat 2",
+        "score": "Points 7 - 2",
+        "winnerSide": "B",
+        "fA": {
+          "name": "Aryan Sen",
+          "avatar": "assets/images/coach2.jpg",
+          "rankWeight": "Blue Belt • 69kg",
+          "club": "Spartans Combat Club"
+        },
+        "fB": {
+          "name": "Akshay Sharma",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Blue Belt • 70kg",
+          "club": "Alliance Jiu-Jitsu"
+        }
+      }
+    ]
+  },
+  "monsoon-coastal-classic-2026": {
+    "status": "ended",
+    "badge": "Ended Dual Meet • Official Result Finalized",
+    "heroClass": "bjj-comp-hero-monsoon",
+    "titleMain": "MONSOON COASTAL CLASSIC:",
+    "titleAccent": "ALLIANCE VS MUMBAI SUBMISSIONS",
+    "desc": "Completed 4-bout coastal showdown in Goa. Alliance Jiu-Jitsu India won 3 - 1 against Mumbai Submissions & Combat to claim the Monsoon Cup.",
+    "date": "Jul 18 - 19, 2026",
+    "venue": "Peddem Indoor Stadium, Mapusa, Goa",
+    "format": "4-Bout Coastal Club Dual (Completed)",
+    "entries": "Alliance Jiu-Jitsu (3) vs. Mumbai Submissions (1)",
+    "ctaTitle": "VERIFY OFFICIAL MONSOON CLASSIC SCORES",
+    "champTitle": "WINNER: ALLIANCE JIU-JITSU INDIA (DEFEATED MUMBAI 3 - 1)",
+    "champDesc": "Alliance Jiu-Jitsu closed out the Goa dual meet with 3 decisive wins across Middleweight, Featherweight, and Lightweight brackets.",
+    "champStats": [
+      {
+        "num": "3 - 1",
+        "lbl": "Final Bout Score"
+      },
+      {
+        "num": "27 - 11",
+        "lbl": "Club Dual Pts"
+      },
+      {
+        "num": "2",
+        "lbl": "Club Submissions"
+      }
+    ],
+    "centerHub": {
+      "label": "Final Dual Score",
+      "score": "3 - 1",
+      "sub": "27 Team Pts vs 11 Team Pts",
+      "winnerTag": "Alliance Wins"
+    },
+    "clubA": {
+      "code": "AJJ",
+      "logo": "assets/images/clubs/club-alliance.jpg",
+      "name": "Alliance Jiu-Jitsu India",
+      "city": "Delhi NCR • Head Coach: Prof. Arjun Kapoor",
+      "statusTag": "Winner",
+      "isWinner": true,
+      "stats": [
+        {
+          "val": "3 - 1",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "27",
+          "key": "Team Pts"
+        },
+        {
+          "val": "2",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Dhruv Saxena",
+          "rankWeight": "Black Belt • Middleweight -82kg",
+          "detail": "Beat Nikhil Salvi • Points",
+          "outcomeTag": "WON • 7-4",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Rohit Verma",
+          "rankWeight": "Purple Belt • Featherweight -70kg",
+          "detail": "Beat Saurabh Sawant • Cross Choke",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Aman Sharma",
+          "rankWeight": "Brown Belt • Heavyweight -94kg",
+          "detail": "Lost to Tariq Khan • RNC (03:58)",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Riya Kapoor",
+          "rankWeight": "Women's Gi • Lightweight -64kg",
+          "detail": "Beat Pooja Deshmukh • Armbar",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        }
+      ]
+    },
+    "clubB": {
+      "code": "MSC",
+      "logo": "assets/images/clubs/club-mumbai.jpg",
+      "name": "Mumbai Submissions & Combat",
+      "city": "Mumbai • Head Coach: Tariq Khan",
+      "statusTag": "Runner-Up",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "1 - 3",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "11",
+          "key": "Team Pts"
+        },
+        {
+          "val": "1",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Nikhil Salvi",
+          "rankWeight": "Black Belt • Middleweight -82kg",
+          "detail": "Lost to Dhruv Saxena • Points",
+          "outcomeTag": "LOST • 4-7",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Saurabh Sawant",
+          "rankWeight": "Purple Belt • Featherweight -70kg",
+          "detail": "Lost to Rohit Verma • Choke",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Tariq Khan",
+          "rankWeight": "Brown Belt • Heavyweight -94kg",
+          "detail": "Beat Aman Sharma • RNC (03:58)",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Pooja Deshmukh",
+          "rankWeight": "Women's Gi • Lightweight -64kg",
+          "detail": "Lost to Riya Kapoor • Armbar",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        }
+      ]
+    },
+    "bouts": [
+      {
+        "div": "Bout 1 • Black Belt Middleweight (-82kg)",
+        "mat": "Main Event • Mat 1",
+        "score": "Points 7 - 4",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Dhruv Saxena",
+          "avatar": "assets/images/coach5.jpg",
+          "rankWeight": "Black Belt • 82kg",
+          "club": "Alliance Jiu-Jitsu"
+        },
+        "fB": {
+          "name": "Nikhil Salvi",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Black Belt • 81kg",
+          "club": "Mumbai Submissions"
+        }
+      },
+      {
+        "div": "Bout 2 • Heavyweight (-94kg)",
+        "mat": "Co-Main • Mat 1",
+        "score": "Rear Naked Choke (03:58)",
+        "winnerSide": "B",
+        "fA": {
+          "name": "Aman Sharma",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Brown Belt • 92kg",
+          "club": "Alliance Jiu-Jitsu"
+        },
+        "fB": {
+          "name": "Tariq Khan",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Brown Belt • 94kg",
+          "club": "Mumbai Submissions"
+        }
+      },
+      {
+        "div": "Bout 3 • Purple Belt Featherweight (-70kg)",
+        "mat": "Mat 1",
+        "score": "Cross Collar Choke (04:10)",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Rohit Verma",
+          "avatar": "assets/images/coach2.jpg",
+          "rankWeight": "Purple Belt • 70kg",
+          "club": "Alliance Jiu-Jitsu"
+        },
+        "fB": {
+          "name": "Saurabh Sawant",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Purple Belt • 69kg",
+          "club": "Mumbai Submissions"
+        }
+      },
+      {
+        "div": "Bout 4 • Women's Gi Lightweight (-64kg)",
+        "mat": "Mat 1",
+        "score": "Armbar (03:15)",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Riya Kapoor",
+          "avatar": "assets/images/coach1.jpg",
+          "rankWeight": "Purple Belt • 63kg",
+          "club": "Alliance Jiu-Jitsu"
+        },
+        "fB": {
+          "name": "Pooja Deshmukh",
+          "avatar": "assets/images/bjj13.jpg",
+          "rankWeight": "Black Belt • 64kg",
+          "club": "Mumbai Submissions"
+        }
+      }
+    ]
+  },
+  "spring-national-trials-2026": {
+    "status": "ended",
+    "badge": "Ended Dual Meet • Official Result Finalized",
+    "heroClass": "bjj-comp-hero-spring",
+    "titleMain": "SPRING NATIONAL TRIALS:",
+    "titleAccent": "GUERILLA BJJ VS SPARTANS",
+    "desc": "Official 4-bout qualification showdown held in New Delhi. Guerilla BJJ South Coast edged Spartans Combat Club 3 - 1 on the night.",
+    "date": "May 08 - 09, 2026",
+    "venue": "Spartans Combat Club, New Delhi",
+    "format": "4-Bout IBJJF Gi Trials Dual (Completed)",
+    "entries": "Guerilla BJJ (3) vs. Spartans Combat Club (1)",
+    "ctaTitle": "BROWSE UPCOMING NATIONAL DUAL SHOWDOWNS",
+    "champTitle": "WINNER: GUERILLA BJJ SOUTH COAST (DEFEATED SPARTANS 3 - 1)",
+    "champDesc": "Guerilla BJJ swept the lightweight, featherweight, and women absolute trials bouts to win the Spring Dual Meet 3 - 1.",
+    "champStats": [
+      {
+        "num": "3 - 1",
+        "lbl": "Final Bout Score"
+      },
+      {
+        "num": "25 - 12",
+        "lbl": "Club Dual Pts"
+      },
+      {
+        "num": "2",
+        "lbl": "Club Submissions"
+      }
+    ],
+    "centerHub": {
+      "label": "Final Dual Score",
+      "score": "3 - 1",
+      "sub": "25 Team Pts vs 12 Team Pts",
+      "winnerTag": "Guerilla Wins"
+    },
+    "clubA": {
+      "code": "GBJ",
+      "logo": "assets/images/clubs/club-guerilla.jpg",
+      "name": "Guerilla BJJ South Coast",
+      "city": "Bangalore • Head Coach: Siddharth Nair",
+      "statusTag": "Winner",
+      "isWinner": true,
+      "stats": [
+        {
+          "val": "3 - 1",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "25",
+          "key": "Team Pts"
+        },
+        {
+          "val": "2",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach5.jpg",
+          "name": "Siddharth Nair",
+          "rankWeight": "Black Belt • Lightweight -76kg",
+          "detail": "Beat Rahul Verma • Points",
+          "outcomeTag": "WON • 5-3",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Farhan Qureshi",
+          "rankWeight": "Brown Belt • Featherweight -70kg",
+          "detail": "Beat Karan Mehta • Points",
+          "outcomeTag": "WON • 8-6",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach1.jpg",
+          "name": "Sneha Reddy",
+          "rankWeight": "Women's Gi • Open Weight",
+          "detail": "Beat Riya Varma • Armbar (02:48)",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        },
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Devender Singh",
+          "rankWeight": "Black Belt • Super Heavy +94kg",
+          "detail": "Lost to Prof. Vikram Rao • Choke",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        }
+      ]
+    },
+    "clubB": {
+      "code": "SCC",
+      "logo": "assets/images/clubs/club-spartans.jpg",
+      "name": "Spartans Combat Club",
+      "city": "New Delhi • Head Coach: Prof. Vikram Rao",
+      "statusTag": "Host Runner-Up",
+      "isWinner": false,
+      "stats": [
+        {
+          "val": "1 - 3",
+          "key": "Bouts Won"
+        },
+        {
+          "val": "12",
+          "key": "Team Pts"
+        },
+        {
+          "val": "1",
+          "key": "Submissions"
+        }
+      ],
+      "fighters": [
+        {
+          "avatar": "assets/images/coach4.jpg",
+          "name": "Rahul Verma",
+          "rankWeight": "Black Belt • Lightweight -76kg",
+          "detail": "Lost to Siddharth Nair • Points",
+          "outcomeTag": "LOST • 3-5",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach3.jpg",
+          "name": "Karan Mehta",
+          "rankWeight": "Brown Belt • Featherweight -70kg",
+          "detail": "Lost to Farhan Qureshi • Points",
+          "outcomeTag": "LOST • 6-8",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/bjj13.jpg",
+          "name": "Riya Varma",
+          "rankWeight": "Women's Gi • Open Weight",
+          "detail": "Lost to Sneha Reddy • Armbar",
+          "outcomeTag": "LOST • SUB",
+          "won": false
+        },
+        {
+          "avatar": "assets/images/coach2.jpg",
+          "name": "Prof. Vikram Rao",
+          "rankWeight": "Black Belt • Super Heavy +94kg",
+          "detail": "Beat Devender Singh • Collar Choke",
+          "outcomeTag": "WON • SUB",
+          "won": true
+        }
+      ]
+    },
+    "bouts": [
+      {
+        "div": "Bout 1 • Black Belt Lightweight (-76kg)",
+        "mat": "Main Event • Mat 1",
+        "score": "Points 5 - 3",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Siddharth Nair",
+          "avatar": "assets/images/coach5.jpg",
+          "rankWeight": "Black Belt • 76kg",
+          "club": "Guerilla BJJ"
+        },
+        "fB": {
+          "name": "Rahul Verma",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Black Belt • 76kg",
+          "club": "Spartans Combat Club"
+        }
+      },
+      {
+        "div": "Bout 2 • Black Belt Super Heavy (+94kg)",
+        "mat": "Co-Main • Mat 1",
+        "score": "Cross Collar Choke (03:19)",
+        "winnerSide": "B",
+        "fA": {
+          "name": "Devender Singh",
+          "avatar": "assets/images/coach4.jpg",
+          "rankWeight": "Black Belt • 100kg",
+          "club": "Guerilla BJJ"
+        },
+        "fB": {
+          "name": "Prof. Vikram Rao",
+          "avatar": "assets/images/coach2.jpg",
+          "rankWeight": "4th Deg Black • 96kg",
+          "club": "Spartans Combat Club"
+        }
+      },
+      {
+        "div": "Bout 3 • Brown Belt Featherweight (-70kg)",
+        "mat": "Mat 1",
+        "score": "Points 8 - 6",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Farhan Qureshi",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Brown Belt • 70kg",
+          "club": "Guerilla BJJ"
+        },
+        "fB": {
+          "name": "Karan Mehta",
+          "avatar": "assets/images/coach3.jpg",
+          "rankWeight": "Brown Belt • 70kg",
+          "club": "Spartans Combat Club"
+        }
+      },
+      {
+        "div": "Bout 4 • Women's Gi Open Weight",
+        "mat": "Mat 1",
+        "score": "Armbar (02:48)",
+        "winnerSide": "A",
+        "fA": {
+          "name": "Sneha Reddy",
+          "avatar": "assets/images/coach1.jpg",
+          "rankWeight": "Purple Belt • 62kg",
+          "club": "Guerilla BJJ"
+        },
+        "fB": {
+          "name": "Riya Varma",
+          "avatar": "assets/images/bjj13.jpg",
+          "rankWeight": "Purple Belt • 63kg",
+          "club": "Spartans Combat Club"
+        }
+      }
+    ]
+  }
+}

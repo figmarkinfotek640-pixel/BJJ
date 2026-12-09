@@ -1278,9 +1278,17 @@ document.addEventListener('DOMContentLoaded', function () {
             return el;
         }
 
+        function resolveAssetUrl(path) {
+            if (!path) return '';
+            if (window.location.protocol === 'file:' || path.startsWith('http') || path.startsWith('/')) {
+                return path;
+            }
+            return '/' + path;
+        }
+
         function createClubLogoImg(club, className) {
             const img = document.createElement('img');
-            img.src = club.logo || 'assets/images/clubs/club-spartans.jpg';
+            img.src = resolveAssetUrl(club.logo || 'assets/images/clubs/club-spartans.jpg');
             img.alt = club.name + ' Logo';
             img.className = className;
             img.loading = 'lazy';
@@ -1377,7 +1385,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const clubBannerInfo = clubBannerMap[club.code] || clubBannerMap.SCC;
             const bannerBox = createEl('div', 'bjj-club-panel-banner');
             const bannerImg = document.createElement('img');
-            bannerImg.src = clubBannerInfo.img;
+            bannerImg.src = resolveAssetUrl(clubBannerInfo.img);
             bannerImg.alt = clubBannerInfo.caption;
             bannerImg.className = 'bjj-club-panel-banner-img';
             bannerImg.loading = 'lazy';
@@ -1398,7 +1406,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 const left = createEl('div', 'bjj-fighter-mini-left');
                 const img = createEl('img', 'bjj-fighter-mini-avatar');
-                img.src = ftr.avatar;
+                img.src = resolveAssetUrl(ftr.avatar);
                 img.alt = ftr.name;
                 img.loading = 'lazy';
                 left.appendChild(img);
@@ -1430,7 +1438,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const box = createEl('div', boxClass);
             const avatar = createEl('img', 'bjj-matchup-avatar');
-            avatar.src = fighter.avatar;
+            avatar.src = resolveAssetUrl(fighter.avatar);
             avatar.alt = fighter.name;
             avatar.loading = 'lazy';
             box.appendChild(avatar);
@@ -1446,8 +1454,9 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         function renderCompetition(compId) {
-            const data = competitionsData[compId] || competitionsData['national-bjj-open-2026'];
-            const resolvedId = competitionsData[compId] ? compId : 'national-bjj-open-2026';
+            const backendData = window.__BJJ_COMPETITIONS_DATA__ || {};
+            const data = backendData[compId] || competitionsData[compId] || competitionsData['national-bjj-open-2026'];
+            const resolvedId = (backendData[compId] || competitionsData[compId]) ? compId : 'national-bjj-open-2026';
 
             // Update Hero Banner & Classes
             compHero.className = 'bjj-hero ' + data.heroClass;
@@ -1480,7 +1489,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const bgLeftInfo = clubBannerMap[data.clubA.code] || clubBannerMap.SCC;
             const bgLeftWrap = createEl('div', 'bjj-clash-bg-half bjj-clash-bg-left');
             const bgLeftImg = document.createElement('img');
-            bgLeftImg.src = bgLeftInfo.img;
+            bgLeftImg.src = resolveAssetUrl(bgLeftInfo.img);
             bgLeftImg.alt = '';
             bgLeftImg.className = 'bjj-clash-bg-img';
             bgLeftWrap.appendChild(bgLeftImg);
@@ -1489,7 +1498,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const bgRightInfo = clubBannerMap[data.clubB.code] || clubBannerMap.AJJ;
             const bgRightWrap = createEl('div', 'bjj-clash-bg-half bjj-clash-bg-right');
             const bgRightImg = document.createElement('img');
-            bgRightImg.src = bgRightInfo.img;
+            bgRightImg.src = resolveAssetUrl(bgRightInfo.img);
             bgRightImg.alt = '';
             bgRightImg.className = 'bjj-clash-bg-img';
             bgRightWrap.appendChild(bgRightImg);
@@ -1544,7 +1553,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     const head = createEl('div', 'bjj-bout-result-head');
                     const leftHead = createEl('div', 'bjj-bout-head-left');
                     const actionImg = document.createElement('img');
-                    actionImg.src = boutActionImgs[idx % boutActionImgs.length];
+                    actionImg.src = resolveAssetUrl(boutActionImgs[idx % boutActionImgs.length]);
                     actionImg.alt = b.div + ' Action';
                     actionImg.className = 'bjj-bout-action-thumb';
                     actionImg.loading = 'lazy';
@@ -1578,7 +1587,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     const top = createEl('div', 'bjj-matchup-top');
                     const leftTop = createEl('div', 'bjj-bout-head-left');
                     const thumb = document.createElement('img');
-                    thumb.src = boutActionImgs[idx % boutActionImgs.length];
+                    thumb.src = resolveAssetUrl(boutActionImgs[idx % boutActionImgs.length]);
                     thumb.alt = m.div + ' Preview';
                     thumb.className = 'bjj-bout-action-thumb';
                     thumb.loading = 'lazy';
@@ -1595,7 +1604,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                     const f1 = createEl('div', 'bjj-matchup-fighter');
                     const i1 = createEl('img', 'bjj-matchup-avatar');
-                    i1.src = m.img1;
+                    i1.src = resolveAssetUrl(m.img1);
                     i1.alt = m.f1;
                     i1.loading = 'lazy';
                     f1.appendChild(i1);
@@ -1610,7 +1619,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                     const f2 = createEl('div', 'bjj-matchup-fighter bjj-matchup-fighter-right');
                     const i2 = createEl('img', 'bjj-matchup-avatar');
-                    i2.src = m.img2;
+                    i2.src = resolveAssetUrl(m.img2);
                     i2.alt = m.f2;
                     i2.loading = 'lazy';
                     f2.appendChild(i2);
@@ -1643,7 +1652,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 photos.forEach(function (item) {
                     const fig = createEl('figure', 'bjj-comp-photo-card');
                     const img = createEl('img', 'bjj-comp-photo-img');
-                    img.src = item.img;
+                    img.src = resolveAssetUrl(item.img);
                     img.alt = item.title;
                     img.loading = 'lazy';
                     fig.appendChild(img);
@@ -1658,9 +1667,9 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        // Initialize from URL ?comp= parameter
+        // Initialize from URL ?comp= parameter or data-comp-slug attribute
         const params = new URLSearchParams(window.location.search);
-        const initialComp = params.get('comp') || 'national-bjj-open-2026';
+        const initialComp = params.get('comp') || compHero.getAttribute('data-comp-slug') || 'national-bjj-open-2026';
         renderCompetition(initialComp);
 
         // Bind switcher buttons
@@ -1882,7 +1891,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const imgEl = document.getElementById('bjjCoachImg');
             if (imgEl) {
-                imgEl.src = data.img;
+                imgEl.src = resolveAssetUrl(data.img);
                 imgEl.alt = data.name;
                 imgEl.className = 'bjj-trainer-spotlight-img' + (data.imgClass ? ' ' + data.imgClass : '');
             }
