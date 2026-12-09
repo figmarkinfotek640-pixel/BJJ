@@ -690,6 +690,7 @@ img, video, iframe, embed, object {
     .bjj-value-desc,
     .bjj-story-quote,
     .bjj-feedback-quote,
+    .bjj-section-subtitle,
     .bjj-footer p {
         text-align: left;
     }
@@ -796,6 +797,10 @@ img, video, iframe, embed, object {
     .bjj-feedback-arrow-btn {
         width: 30px;
         height: 30px;
+    }
+
+    .bjj-feedback-slider {
+        min-height: 0;
     }
 
     .bjj-feedback-quote {

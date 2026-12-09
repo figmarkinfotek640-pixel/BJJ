@@ -4181,7 +4181,6 @@ p:last-child {
 .bjj-feedback-card-wrap {
     background: var(--white);
     border: 1px solid rgba(33, 53, 85, 0.1);
-    border-top: 4px solid var(--primary-color);
     border-radius: 24px;
     padding: clamp(28px, 4vw, 44px);
     box-shadow: 0 16px 44px rgba(33, 53, 85, 0.08);
@@ -4305,6 +4304,7 @@ p:last-child {
     height: 60px;
     border-radius: 12px;
     object-fit: cover;
+    object-position: top center;
     border: 2px solid var(--accent-color);
     box-shadow: 0 4px 12px rgba(33, 53, 85, 0.12);
     flex-shrink: 0;
