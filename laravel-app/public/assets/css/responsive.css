@@ -57,7 +57,11 @@ img, video, iframe, embed, object {
    ========================================================================== */
 @media (max-width: 991.98px) {
     .bjj-container {
-        max-width: 720px;
+        max-width: 920px;
+    }
+
+    .bjj-topbar {
+        display: none !important;
     }
 
     /* Kickpro / Rumble Split Hero Stacking */
@@ -166,13 +170,14 @@ img, video, iframe, embed, object {
     }
 
     .bjj-hero-actions {
-        flex-direction: column;
-        align-items: stretch;
-        gap: var(--space-sm);
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
     }
 
     .bjj-hero-actions .bjj-btn {
-        width: 100%;
+        width: auto;
     }
 
     /* Section Headers */
@@ -194,7 +199,7 @@ img, video, iframe, embed, object {
     }
 
     .bjj-card-footer .bjj-btn {
-        width: 100%;
+        width: auto;
     }
 
     /* Schedule row on mobile */
@@ -249,11 +254,11 @@ img, video, iframe, embed, object {
     /* CTA Banner on mobile */
     .bjj-cta-banner {
         padding: var(--space-xl) var(--space-md);
-        text-align: left;
+        text-align: center;
     }
 
     .bjj-cta-banner .bjj-btn {
-        width: 100%;
+        width: auto;
     }
 
     /* Card Media on mobile */
@@ -387,7 +392,8 @@ img, video, iframe, embed, object {
     }
 
     .bjj-about-main-img {
-        height: 400px;
+        height: 100%;
+        min-height: 360px;
     }
 
     .bjj-curriculum-img {
@@ -467,14 +473,15 @@ img, video, iframe, embed, object {
     }
 
     .bjj-hero-banner-actions {
-        flex-direction: column;
-        align-items: stretch;
-        gap: var(--space-sm);
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
     }
 
     .bjj-btn-hero-solid,
     .bjj-btn-hero-outline {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 
@@ -510,7 +517,7 @@ img, video, iframe, embed, object {
     }
 
     .bjj-btn-more-classes {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 }
@@ -654,7 +661,7 @@ img, video, iframe, embed, object {
         padding: 8px 14px;
         font-size: 0.76rem;
         letter-spacing: 0.06em;
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 
@@ -763,9 +770,10 @@ img, video, iframe, embed, object {
     }
 
     .bjj-plan-ref-btn {
-        padding: 9px 16px;
+        padding: 9px 22px;
         font-size: 0.76rem;
-        width: 100%;
+        width: auto;
+        min-width: 150px;
     }
 
     .bjj-pricing-ref-trust {
@@ -1007,13 +1015,13 @@ img, video, iframe, embed, object {
 
     .bjj-fight-headliner-footer {
         flex-direction: column;
-        align-items: stretch;
+        align-items: flex-start;
         gap: 10px;
         padding-top: 12px;
     }
 
     .bjj-fight-headliner-footer .bjj-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 
@@ -1025,6 +1033,7 @@ img, video, iframe, embed, object {
 
     .bjj-fight-ticket-date {
         grid-column: 1 / -1;
+        grid-row: auto;
         display: flex;
         flex-direction: row;
         align-items: center;
@@ -1035,22 +1044,26 @@ img, video, iframe, embed, object {
 
     .bjj-fight-ticket-thumb {
         grid-column: 1 / -1;
+        grid-row: auto;
         width: 100%;
         height: 160px;
     }
 
     .bjj-fight-ticket-info {
         grid-column: 1 / -1;
+        grid-row: auto;
         width: 100%;
     }
 
     .bjj-fight-ticket-action {
         grid-column: 1 / -1;
+        grid-row: auto;
         width: 100%;
+        justify-content: flex-start;
     }
 
     .bjj-fight-ticket-action .bjj-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 
@@ -1161,14 +1174,14 @@ img, video, iframe, embed, object {
 
     .bjj-course-footer {
         flex-direction: column;
-        align-items: stretch;
+        align-items: flex-start;
         gap: 8px;
         padding-top: 10px;
     }
 
     .bjj-course-footer .bjj-btn,
     .bjj-course-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 
@@ -1195,35 +1208,64 @@ img, video, iframe, embed, object {
     }
 
     .bjj-schedule-modern {
-        padding: 10px 12px;
+        padding: 0;
     }
 
     .bjj-schedule-modern .bjj-schedule-row {
-        grid-template-columns: 1fr;
-        gap: 6px;
-        padding: 12px 0;
+        grid-template-columns: 1fr auto;
+        gap: 8px 12px;
+        padding: 14px 12px;
+        align-items: center;
     }
 
     .bjj-schedule-time {
+        grid-column: 1;
+        grid-row: 1;
         display: flex;
-        align-items: center;
-        justify-content: space-between;
-        font-size: 0.92rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        font-size: 0.94rem;
         font-weight: 800;
         color: var(--primary-color);
     }
 
     .bjj-schedule-time small {
-        font-size: 0.7rem;
+        font-size: 0.68rem;
         font-weight: 700;
         color: var(--secondary-color);
         letter-spacing: 0.06em;
     }
 
+    .bjj-schedule-modern .bjj-schedule-row > .bjj-btn,
+    .bjj-schedule-modern .bjj-schedule-row > a:last-child {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        align-self: center;
+        width: auto;
+    }
+
     .bjj-schedule-session {
-        flex-direction: column;
+        grid-column: 1 / -1;
+        grid-row: 2;
+        flex-direction: row;
+        flex-wrap: nowrap;
         align-items: flex-start;
-        gap: 4px;
+        text-align: left;
+        gap: 10px;
+    }
+
+    .bjj-schedule-coach {
+        grid-column: 1;
+        grid-row: 3;
+        text-align: left;
+    }
+
+    .bjj-schedule-mat {
+        grid-column: 2;
+        grid-row: 3;
+        text-align: right;
     }
 
     .bjj-schedule-coach,
@@ -1233,7 +1275,7 @@ img, video, iframe, embed, object {
     }
 
     .bjj-schedule-row .bjj-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
         margin-top: 2px;
     }
@@ -1278,15 +1320,15 @@ img, video, iframe, embed, object {
 
     .bjj-gym-footer {
         flex-direction: column;
-        align-items: stretch;
+        align-items: flex-start;
         gap: 8px;
         padding-top: 10px;
     }
 
     .bjj-gym-visit-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
-        padding: 8px 12px;
+        padding: 8px 14px;
         font-size: 0.74rem;
     }
 
@@ -1670,12 +1712,13 @@ img, video, iframe, embed, object {
     }
 
     .bjj-trainer-spotlight-actions {
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: wrap;
         gap: 8px;
     }
 
     .bjj-trainer-spotlight-actions .bjj-btn {
-        width: 100%;
+        width: auto;
         text-align: center;
     }
 }

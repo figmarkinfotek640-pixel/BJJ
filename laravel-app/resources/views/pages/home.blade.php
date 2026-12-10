@@ -111,19 +111,11 @@
         <section id="about" class="bjj-section bjj-section-bg-primary">
             <div class="bjj-container">
                 <div class="bjj-grid-2">
-                    <!-- Left: Staggered Collage with Overlapping Thumbnail (KickPro Reference Image 1) -->
+                    <!-- Left: About Us Image -->
                     <div class="bjj-about-collage-wrap bjj-reveal-left">
                         <div class="bjj-about-main-frame">
                             <img src="{{ asset('assets/images/img6.jpg') }}" alt="Athletes training on mats in white Gi"
                                 class="bjj-about-main-img" width="800" height="520" decoding="async" loading="lazy">
-                        </div>
-                        <div class="bjj-about-floating-card">
-                            <img src="{{ asset('assets/images/img2.jpg') }}" alt="Mat session thumbnail" class="bjj-about-card-thumb"
-                                width="64" height="64" decoding="async" loading="lazy">
-                            <div>
-                                <div class="bjj-about-card-stat-num">1,450+</div>
-                                <div class="bjj-about-card-stat-lbl">Active Student Training</div>
-                            </div>
                         </div>
                     </div>
 
@@ -519,7 +511,7 @@
                                 <div class="bjj-plan-ref-popular-tag">{{ $plan->badge ?? 'Most Popular' }}</div>
                             @endif
                             <h3 class="bjj-plan-ref-name">{{ strtoupper($plan->name) }}</h3>
-                            <div class="bjj-plan-ref-sub">{{ $plan->badge ?? 'Coach and Exercise' }}</div>
+                            <div class="bjj-plan-ref-sub">{{ $plan->is_popular ? 'Unlimited Gi & No-Gi Access' : ($plan->badge ?? 'Coach and Exercise') }}</div>
                             <div class="bjj-plan-ref-price">&#8377;{{ number_format($plan->price) }}</div>
                             <div class="bjj-plan-ref-cycle">per {{ $plan->billing_cycle }}</div>
                             <div class="bjj-plan-ref-includes">Training Session Includes</div>

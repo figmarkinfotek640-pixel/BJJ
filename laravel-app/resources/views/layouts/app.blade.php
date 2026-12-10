@@ -29,9 +29,9 @@
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@100;200;300;400;600;700;800;900&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
 
-    <link rel="stylesheet" href="{{ asset('assets/css/variables.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/responsive.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/variables.css') }}?v={{ filemtime(public_path('assets/css/variables.css')) }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}?v={{ filemtime(public_path('assets/css/style.css')) }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/responsive.css') }}?v={{ filemtime(public_path('assets/css/responsive.css')) }}">
     <link rel="preload" as="image" href="{{ asset('assets/images/bjj1.jpg') }}" fetchpriority="high">
 
     <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">

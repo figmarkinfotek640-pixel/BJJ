@@ -1734,11 +1734,11 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Trainers Detail Page Dynamic Controller (trainers.html?coach=...)
+    // Trainers Detail Page Dynamic Controller (legacy fallback only when backend payload is absent)
     const coachSwitcher = document.getElementById('bjjCoachSwitcher');
     const coachSpotlight = document.getElementById('bjjCoachSpotlight');
 
-    if (coachSwitcher && coachSpotlight) {
+    if (coachSwitcher && coachSpotlight && !window.__BJJ_COACHES_PAYLOAD__) {
         const coachesData = {
             'vikram-rao': {
                 name: 'PROF. VIKRAM RAO',
