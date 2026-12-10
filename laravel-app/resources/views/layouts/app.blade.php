@@ -22,17 +22,36 @@
     <meta name="twitter:description" content="@yield('og_description', View::yieldContent('meta_description'))">
     <meta name="twitter:image" content="@yield('og_image', asset('assets/images/bjj1.jpg'))">
 
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@100;200;300;400;600;700;800;900&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+        href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@400;600;700;800&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Basic&family=Blinker:wght@400;600;700;800&family=Caveat:wght@400;600;700&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+    </noscript>
 
-    <link rel="stylesheet" href="{{ asset('assets/css/variables.css') }}?v={{ filemtime(public_path('assets/css/variables.css')) }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}?v={{ filemtime(public_path('assets/css/style.css')) }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/responsive.css') }}?v={{ filemtime(public_path('assets/css/responsive.css')) }}">
-    <link rel="preload" as="image" href="{{ asset('assets/images/bjj1.jpg') }}" fetchpriority="high">
+    <link rel="stylesheet" href="{{ asset('assets/css/app.min.css') }}?v={{ filemtime(public_path('assets/css/app.min.css')) }}">
+    @if(request()->routeIs('home'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/bjj1-mobile.jpg') }}" media="(max-width: 767.98px)" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('assets/images/bjj1.jpg') }}" media="(min-width: 768px)" fetchpriority="high">
+    @elseif(request()->routeIs('gyms'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/img5-mobile.jpg') }}" media="(max-width: 767.98px)" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('assets/images/img5.jpg') }}" media="(min-width: 768px)" fetchpriority="high">
+    @elseif(request()->routeIs('trainers'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/team-hero-mobile.jpg') }}" media="(max-width: 767.98px)" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('assets/images/team-hero.jpg') }}" media="(min-width: 768px)" fetchpriority="high">
+    @elseif(request()->routeIs('competitions.index'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/img1-mobile.jpg') }}" media="(max-width: 767.98px)" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('assets/images/img1.jpg') }}" media="(min-width: 768px)" fetchpriority="high">
+    @elseif(request()->routeIs('about'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/bjj4.webp') }}" fetchpriority="high">
+    @elseif(request()->routeIs('courses'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/bjj12.jpg') }}" fetchpriority="high">
+    @elseif(request()->routeIs('contact'))
+        <link rel="preload" as="image" href="{{ asset('assets/images/banner.jpg') }}" fetchpriority="high">
+    @endif
 
     <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
     <meta name="theme-color" content="#051833">
@@ -53,7 +72,7 @@
     @include('partials.footer')
 
     <button class="bjj-back-to-top" id="bjjBackToTop" aria-label="Back to Top">&#8593;</button>
-    <script src="{{ asset('assets/js/main.js') }}" defer></script>
+    <script src="{{ asset('assets/js/main.min.js') }}?v={{ filemtime(public_path('assets/js/main.min.js')) }}" defer></script>
     @stack('scripts')
 </body>
 

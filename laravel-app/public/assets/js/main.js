@@ -79,6 +79,19 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('load', refreshDocHeight, { passive: true });
 
     let scrollTicking = false;
+    let cachedSections = [];
+    function cacheSectionBounds() {
+        cachedSections = Array.from(trackedSections).map(function (section) {
+            return {
+                id: section.getAttribute('id'),
+                top: section.offsetTop,
+                height: section.offsetHeight
+            };
+        });
+    }
+    cacheSectionBounds();
+    window.addEventListener('resize', cacheSectionBounds, { passive: true });
+
     function handleWindowScroll() {
         const scrollTop = window.scrollY || document.documentElement.scrollTop;
 
@@ -86,19 +99,13 @@ document.addEventListener('DOMContentLoaded', function () {
             backToTopBtn.classList.toggle('visible', scrollTop > 300);
         }
 
-        const percent = cachedDocHeight > 0 ? Math.min(Math.max((scrollTop / cachedDocHeight) * 100, 0), 100) : 0;
-        document.documentElement.style.setProperty('--bjj-scroll-percent', percent + '%');
-
-        if (trackedSections.length > 0) {
+        if (cachedSections.length > 0) {
             const scrollPos = scrollTop + 130;
-            trackedSections.forEach(function (section) {
-                const top = section.offsetTop;
-                const height = section.offsetHeight;
-                const id = section.getAttribute('id');
-                if (scrollPos >= top && scrollPos < top + height) {
+            cachedSections.forEach(function (sec) {
+                if (scrollPos >= sec.top && scrollPos < sec.top + sec.height) {
                     allNavLinks.forEach(function (link) {
                         const linkHref = link.getAttribute('href');
-                        if (linkHref && linkHref.includes('#' + id)) {
+                        if (linkHref && linkHref.includes('#' + sec.id)) {
                             link.classList.add('active');
                         } else if (linkHref && linkHref.includes('#')) {
                             link.classList.remove('active');
@@ -107,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             });
         }
+
+        const percent = cachedDocHeight > 0 ? Math.min(Math.max((scrollTop / cachedDocHeight) * 100, 0), 100) : 0;
+        document.documentElement.style.setProperty('--bjj-scroll-percent', percent + '%');
+
         scrollTicking = false;
     }
 
@@ -626,17 +637,7 @@ document.addEventListener('DOMContentLoaded', function () {
             });
 
             aosElements.forEach(function (el) {
-                const rect = el.getBoundingClientRect();
-                if (rect.top < window.innerHeight * 0.96) {
-                    // Double RAF ensures browser paints opacity: 0 before transitioning
-                    requestAnimationFrame(function () {
-                        requestAnimationFrame(function () {
-                            el.classList.add('aos-animate');
-                        });
-                    });
-                } else {
-                    aosObserver.observe(el);
-                }
+                aosObserver.observe(el);
             });
         } else {
             aosElements.forEach(function (el) {

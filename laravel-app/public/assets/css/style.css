@@ -1825,6 +1825,14 @@ p:last-child {
     background-position: center 40%;
 }
 
+@media (max-width: 767.98px) {
+    .bjj-hero-bg-events::before {
+        background-image:
+            linear-gradient(135deg, rgba(12, 22, 38, 0.62) 0%, rgba(20, 35, 58, 0.42) 55%, rgba(12, 22, 38, 0.50) 100%),
+            url('../images/img1-mobile.jpg');
+    }
+}
+
 .bjj-hero-bg-results::before {
     background-image:
         linear-gradient(135deg, rgba(12, 22, 38, 0.62) 0%, rgba(20, 35, 58, 0.42) 55%, rgba(12, 22, 38, 0.50) 100%),
@@ -1866,6 +1874,14 @@ p:last-child {
         linear-gradient(105deg, rgba(8, 16, 30, 0.86) 0%, rgba(14, 26, 46, 0.62) 52%, rgba(8, 16, 30, 0.45) 100%),
         url('../images/img5.jpg');
     background-position: center 35%;
+}
+
+@media (max-width: 767.98px) {
+    .bjj-hero-bg-gyms::before {
+        background-image:
+            linear-gradient(105deg, rgba(8, 16, 30, 0.86) 0%, rgba(14, 26, 46, 0.62) 52%, rgba(8, 16, 30, 0.45) 100%),
+            url('../images/img5-mobile.jpg');
+    }
 }
 
 .bjj-bg-pattern {
@@ -2613,12 +2629,20 @@ p:last-child {
     background-position: right 20%;
 }
 
-.bjj-slide-2::before {
+@media (max-width: 767.98px) {
+    .bjj-slide-1::before {
+        background-image: url('../images/bjj1-mobile.jpg');
+    }
+}
+
+.bjj-slide-2.active::before,
+.bjj-slide-2.is-exiting::before {
     background-image: url('../images/banner.jpg');
     background-position: right center;
 }
 
-.bjj-slide-3::before {
+.bjj-slide-3.active::before,
+.bjj-slide-3.is-exiting::before {
     background-image: url('../images/bjj4.webp');
     background-position: right center;
 }
@@ -2743,28 +2767,28 @@ p:last-child {
     transform: translateY(-2px);
 }
 
-/* Slide Entrance Animations (Choreographed Text AOS - Smooth Slow Timing) */
-.bjj-slide .bjj-hero-tag-wrap,
-.bjj-slide .bjj-hero-banner-title,
-.bjj-slide .bjj-hero-banner-lead,
-.bjj-slide .bjj-hero-banner-actions {
+/* Slide Entrance Animations (Keep Slide 1 immediately visible for fast LCP) */
+.bjj-slide:not(.bjj-slide-1) .bjj-hero-tag-wrap,
+.bjj-slide:not(.bjj-slide-1) .bjj-hero-banner-title,
+.bjj-slide:not(.bjj-slide-1) .bjj-hero-banner-lead,
+.bjj-slide:not(.bjj-slide-1) .bjj-hero-banner-actions {
     opacity: 0;
 }
 
-.bjj-slide.active .bjj-hero-tag-wrap {
-    animation: bjjTextWipeIn 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.12s forwards;
+.bjj-slide.active:not(.bjj-slide-1) .bjj-hero-tag-wrap {
+    animation: bjjTextWipeIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards;
 }
 
-.bjj-slide.active .bjj-hero-banner-title {
-    animation: bjjTextSkewIn 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards;
+.bjj-slide.active:not(.bjj-slide-1) .bjj-hero-banner-title {
+    animation: bjjTextSkewIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
 }
 
-.bjj-slide.active .bjj-hero-banner-lead {
-    animation: bjjFadeUp 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+.bjj-slide.active:not(.bjj-slide-1) .bjj-hero-banner-lead {
+    animation: bjjFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
 }
 
-.bjj-slide.active .bjj-hero-banner-actions {
-    animation: bjjFadeUp 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.76s forwards;
+.bjj-slide.active:not(.bjj-slide-1) .bjj-hero-banner-actions {
+    animation: bjjFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
 }
 
 @keyframes bjjFadeUp {
@@ -11316,6 +11340,14 @@ button:hover .bjj-arrow-icon {
         linear-gradient(105deg, rgba(2, 14, 32, 0.94) 0%, rgba(5, 24, 51, 0.84) 55%, rgba(2, 14, 32, 0.78) 100%),
         url('../images/team-hero.jpg');
     background-position: center 28%;
+}
+
+@media (max-width: 767.98px) {
+    .bjj-hero-coaches::before {
+        background-image:
+            linear-gradient(105deg, rgba(2, 14, 32, 0.94) 0%, rgba(5, 24, 51, 0.84) 55%, rgba(2, 14, 32, 0.78) 100%),
+            url('../images/team-hero-mobile.jpg');
+    }
 }
 
 .bjj-trainer-spotlight {
