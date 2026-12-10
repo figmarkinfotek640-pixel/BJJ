@@ -56,6 +56,41 @@ img, video, iframe, embed, object {
    3. TABLETS & COMPACT LAPTOPS (max-width: 991.98px)
    ========================================================================== */
 @media (max-width: 991.98px) {
+    :root {
+        --fs-display: clamp(2.1rem, 4.2vw, 2.85rem);
+        --fs-h1: clamp(1.85rem, 3.6vw, 2.45rem);
+        --fs-h2: clamp(1.5rem, 2.8vw, 2rem);
+        --fs-h3: clamp(1.22rem, 2.2vw, 1.55rem);
+        --fs-h4: 1.15rem;
+        --fs-h5: 1.02rem;
+        --fs-lead: 1rem;
+        --fs-body: 0.95rem;
+        --fs-small: 0.85rem;
+        --fs-caption: 0.74rem;
+    }
+
+    body {
+        font-size: var(--fs-body);
+    }
+
+    .bjj-hero-title,
+    .bjj-hero-banner-title {
+        font-size: clamp(1.85rem, 3.8vw, 2.45rem);
+    }
+
+    .bjj-section-title,
+    .bjj-service-heading,
+    .bjj-trainers-title,
+    .bjj-pricing-ref-title,
+    .bjj-champions-heading {
+        font-size: clamp(1.5rem, 2.8vw, 2rem);
+    }
+
+    .bjj-trainer-spotlight-name,
+    .bjj-fight-headliner-title {
+        font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+    }
+
     .bjj-container {
         max-width: 920px;
     }
@@ -253,8 +288,27 @@ img, video, iframe, embed, object {
 
     /* CTA Banner on mobile */
     .bjj-cta-banner {
-        padding: var(--space-xl) var(--space-md);
+        padding: 26px 20px;
+        gap: 18px;
         text-align: center;
+    }
+
+    .bjj-cta-banner .bjj-hero-badge,
+    .bjj-cta-banner .bjj-badge {
+        display: none !important;
+    }
+
+    .bjj-cta-banner h2 {
+        font-size: 1.24rem;
+        line-height: 1.24;
+        margin-bottom: 12px;
+    }
+
+    .bjj-cta-banner p {
+        text-align: center !important;
+        font-size: 0.86rem;
+        line-height: 1.65;
+        margin: 0;
     }
 
     .bjj-cta-banner .bjj-btn {
@@ -556,22 +610,22 @@ img, video, iframe, embed, object {
 
 @media (max-width: 767.98px) {
     :root {
-        --section-spacing-fluid: 20px;
-        --container-padding-fluid: 12px;
-        --fs-display: 1.65rem;
-        --fs-h1: 1.45rem;
-        --fs-h2: 1.25rem;
-        --fs-h3: 1.08rem;
-        --fs-h4: 0.96rem;
-        --fs-h5: 0.9rem;
-        --fs-lead: 0.84rem;
-        --fs-body: 0.82rem;
-        --fs-small: 0.75rem;
-        --fs-caption: 0.68rem;
+        --section-spacing-fluid: 24px;
+        --container-padding-fluid: 14px;
+        --fs-display: 1.85rem;
+        --fs-h1: 1.65rem;
+        --fs-h2: 1.4rem;
+        --fs-h3: 1.18rem;
+        --fs-h4: 1.05rem;
+        --fs-h5: 0.96rem;
+        --fs-lead: 0.94rem;
+        --fs-body: 0.9rem;
+        --fs-small: 0.82rem;
+        --fs-caption: 0.72rem;
     }
 
     body {
-        font-size: 0.82rem;
+        font-size: var(--fs-body);
     }
 
     /* Prevent any grid/flex child from forcing horizontal scroll */
@@ -853,19 +907,26 @@ img, video, iframe, embed, object {
     }
 
     .bjj-values-cards-wrap {
-        grid-template-columns: 1fr;
-        gap: 10px;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-top: 38px;
     }
 
     .bjj-value-card {
-        padding: 12px;
-        gap: 10px;
+        padding: 34px 16px 18px;
+        gap: 8px;
     }
 
     .bjj-value-check-box {
-        width: 30px;
-        height: 30px;
-        font-size: 0.85rem;
+        width: 52px;
+        height: 52px;
+        top: -26px;
+        font-size: 1.4rem;
+    }
+
+    .bjj-value-check-box svg {
+        width: 24px;
+        height: 24px;
     }
 
     .bjj-value-title {
@@ -1427,9 +1488,12 @@ img, video, iframe, embed, object {
     .bjj-standard-card,
     .bjj-plan-ref-card,
     .bjj-feedback-card,
-    .bjj-cta-banner,
     .bjj-step-card {
         padding: 12px;
+    }
+
+    .bjj-cta-banner {
+        padding: 26px 18px;
     }
 
     .bjj-comp-photo-grid {
@@ -1617,13 +1681,31 @@ img, video, iframe, embed, object {
     /* ======================================================================
        TRAINERS PAGE MOBILE FIXES (trainers.html)
        ====================================================================== */
+    #bjjCoachSpotlightSection {
+        padding-top: 14px;
+        padding-bottom: 18px;
+    }
+
     .bjj-trainer-spotlight {
         padding: 12px;
-        gap: 14px;
+        gap: 12px;
     }
 
     .bjj-trainer-spotlight-frame {
         aspect-ratio: 4 / 3;
+    }
+
+    .bjj-trainer-spotlight-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .bjj-trainer-spotlight-topbar .bjj-section-tag {
+        font-size: 0.72rem;
+        margin-bottom: 0;
     }
 
     .bjj-trainer-lineage-box {
@@ -1648,7 +1730,7 @@ img, video, iframe, embed, object {
     }
 
     .bjj-trainer-spotlight-body {
-        gap: 12px;
+        gap: 10px;
     }
 
     .bjj-trainer-spotlight-name {
@@ -1779,5 +1861,43 @@ img, video, iframe, embed, object {
     .bjj-bottom-nav-item.active {
         color: var(--accent-color);
         font-weight: 700;
+    }
+}
+
+@media (max-width: 499.98px) {
+    :root {
+        --fs-display: 1.65rem;
+        --fs-h1: 1.48rem;
+        --fs-h2: 1.28rem;
+        --fs-h3: 1.1rem;
+        --fs-h4: 1rem;
+        --fs-h5: 0.92rem;
+        --fs-lead: 0.88rem;
+        --fs-body: 0.86rem;
+        --fs-small: 0.78rem;
+        --fs-caption: 0.7rem;
+    }
+
+    .bjj-hero-title,
+    .bjj-hero-banner-title {
+        font-size: 1.45rem;
+    }
+
+    .bjj-section-title,
+    .bjj-service-heading,
+    .bjj-trainers-title,
+    .bjj-pricing-ref-title,
+    .bjj-champions-heading {
+        font-size: 1.28rem;
+    }
+
+    .bjj-trainer-spotlight-name,
+    .bjj-fight-headliner-title {
+        font-size: 1.22rem;
+    }
+
+    .bjj-values-cards-wrap {
+        grid-template-columns: 1fr;
+        gap: 38px;
     }
 }
