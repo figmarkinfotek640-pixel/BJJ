@@ -823,13 +823,13 @@ p:last-child {
     gap: var(--space-xl);
 }
 
-.bjj-cta-banner > div:first-child {
+.bjj-cta-banner>div:first-child {
     flex: 1 1 320px;
     min-width: 0;
     max-width: 620px;
 }
 
-.bjj-cta-banner > div:last-child {
+.bjj-cta-banner>div:last-child {
     flex: 0 0 auto;
     display: flex;
     flex-direction: column;
@@ -846,7 +846,7 @@ p:last-child {
         padding: clamp(28px, 4vw, 40px) clamp(20px, 4vw, 36px);
     }
 
-    .bjj-cta-banner > div:first-child {
+    .bjj-cta-banner>div:first-child {
         flex: 0 0 auto;
         width: 100%;
         max-width: 560px;
@@ -859,7 +859,7 @@ p:last-child {
         text-align: center !important;
     }
 
-    .bjj-cta-banner > div:last-child {
+    .bjj-cta-banner>div:last-child {
         align-items: center;
     }
 }
@@ -1783,7 +1783,7 @@ p:last-child {
     }
 }
 
-.bjj-hero > .bjj-container {
+.bjj-hero>.bjj-container {
     position: relative;
     z-index: 2;
 }
@@ -5536,7 +5536,7 @@ p:last-child {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .bjj-contact-channels-grid > :nth-child(3):last-child {
+    .bjj-contact-channels-grid> :nth-child(3):last-child {
         grid-column: 1 / -1;
         width: calc(50% - 12px);
         justify-self: center;
@@ -5556,7 +5556,7 @@ p:last-child {
         grid-template-columns: 1fr;
     }
 
-    .bjj-contact-channels-grid > :nth-child(3):last-child {
+    .bjj-contact-channels-grid> :nth-child(3):last-child {
         grid-column: auto;
         width: 100%;
     }
@@ -8252,7 +8252,7 @@ p:last-child {
         align-items: center;
     }
 
-    .bjj-about-awards-grid > :first-child {
+    .bjj-about-awards-grid> :first-child {
         grid-column: 1 / -1;
     }
 
@@ -10194,7 +10194,7 @@ button:hover .bjj-arrow-icon {
     align-items: start;
 }
 
-.bjj-ended-champion-stats > div:not(:last-child) {
+.bjj-ended-champion-stats>div:not(:last-child) {
     border-right: 1px solid rgba(216, 196, 182, 0.18);
     padding-right: 12px;
 }
@@ -10643,12 +10643,35 @@ button:hover .bjj-arrow-icon {
     flex-shrink: 0;
 }
 
-.bjj-schedule-session .bjj-sched-pill-gi { background: #E8EFF7; color: #213555; }
-.bjj-schedule-session .bjj-sched-pill-nogi { background: #FEE2E2; color: #991B1B; }
-.bjj-schedule-session .bjj-sched-pill-youth { background: #DCFCE7; color: #166534; }
-.bjj-schedule-session .bjj-sched-pill-women { background: #F3E8FF; color: #6B21A8; }
-.bjj-schedule-session .bjj-sched-pill-comp { background: #FEF3C7; color: #92400E; }
-.bjj-schedule-session .bjj-sched-pill-open { background: #020E20; color: #D8C4B6; }
+.bjj-schedule-session .bjj-sched-pill-gi {
+    background: #E8EFF7;
+    color: #213555;
+}
+
+.bjj-schedule-session .bjj-sched-pill-nogi {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.bjj-schedule-session .bjj-sched-pill-youth {
+    background: #DCFCE7;
+    color: #166534;
+}
+
+.bjj-schedule-session .bjj-sched-pill-women {
+    background: #F3E8FF;
+    color: #6B21A8;
+}
+
+.bjj-schedule-session .bjj-sched-pill-comp {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.bjj-schedule-session .bjj-sched-pill-open {
+    background: #020E20;
+    color: #D8C4B6;
+}
 
 .bjj-schedule-coach a {
     font-weight: 700;
@@ -10696,8 +10719,8 @@ button:hover .bjj-arrow-icon {
         font-size: 0.82rem;
     }
 
-    .bjj-schedule-modern .bjj-schedule-row > .bjj-btn,
-    .bjj-schedule-modern .bjj-schedule-row > a:last-child {
+    .bjj-schedule-modern .bjj-schedule-row>.bjj-btn,
+    .bjj-schedule-modern .bjj-schedule-row>a:last-child {
         grid-column: 4;
         grid-row: 1 / span 2;
         align-self: center;
@@ -10722,8 +10745,8 @@ button:hover .bjj-arrow-icon {
         grid-row: 1;
     }
 
-    .bjj-schedule-modern .bjj-schedule-row > .bjj-btn,
-    .bjj-schedule-modern .bjj-schedule-row > a:last-child {
+    .bjj-schedule-modern .bjj-schedule-row>.bjj-btn,
+    .bjj-schedule-modern .bjj-schedule-row>a:last-child {
         grid-column: 2;
         grid-row: 1;
         justify-self: end;
@@ -10781,11 +10804,25 @@ button:hover .bjj-arrow-icon {
     border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
-.bjj-belt-swatch-white { background: linear-gradient(90deg, #F8FAFC 80%, #111827 80%); }
-.bjj-belt-swatch-blue { background: linear-gradient(90deg, #1D4ED8 80%, #111827 80%); }
-.bjj-belt-swatch-purple { background: linear-gradient(90deg, #6D28D9 80%, #111827 80%); }
-.bjj-belt-swatch-brown { background: linear-gradient(90deg, #78350F 80%, #111827 80%); }
-.bjj-belt-swatch-black { background: linear-gradient(90deg, #040608 80%, #DC2626 80%); }
+.bjj-belt-swatch-white {
+    background: linear-gradient(90deg, #F8FAFC 80%, #111827 80%);
+}
+
+.bjj-belt-swatch-blue {
+    background: linear-gradient(90deg, #1D4ED8 80%, #111827 80%);
+}
+
+.bjj-belt-swatch-purple {
+    background: linear-gradient(90deg, #6D28D9 80%, #111827 80%);
+}
+
+.bjj-belt-swatch-brown {
+    background: linear-gradient(90deg, #78350F 80%, #111827 80%);
+}
+
+.bjj-belt-swatch-black {
+    background: linear-gradient(90deg, #040608 80%, #DC2626 80%);
+}
 
 .bjj-belt-stage-title {
     font-family: var(--font-heading);
@@ -11148,7 +11185,7 @@ button:hover .bjj-arrow-icon {
     text-align: center;
 }
 
-.bjj-gym-telemetry-cell + .bjj-gym-telemetry-cell {
+.bjj-gym-telemetry-cell+.bjj-gym-telemetry-cell {
     border-left: 1px solid rgba(216, 196, 182, 0.14);
 }
 
@@ -11304,6 +11341,7 @@ button:hover .bjj-arrow-icon {
 }
 
 @media (max-width: 991.98px) {
+
     .bjj-courses-grid,
     .bjj-gyms-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -11323,6 +11361,7 @@ button:hover .bjj-arrow-icon {
 }
 
 @media (max-width: 767.98px) {
+
     .bjj-courses-grid,
     .bjj-gyms-grid,
     .bjj-belt-pathway-grid,

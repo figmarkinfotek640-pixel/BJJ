@@ -498,10 +498,8 @@
         <section id="pricing" class="bjj-pricing-dark-section">
             <div class="bjj-container">
                 <div class="bjj-pricing-ref-header bjj-reveal">
-                    <span class="bjj-pricing-ref-bar"></span>
-                    <span class="bjj-pricing-ref-tag" data-aos="text-wipe">Start The Process</span>
-                    <h2 class="bjj-pricing-ref-title" data-aos="text-tracking" data-aos-delay="100">CHOOSE YOUR PLAN
-                    </h2>
+                    <span class="bjj-pricing-ref-tag">Start The Process</span>
+                    <h2 class="bjj-pricing-ref-title">CHOOSE YOUR PLAN</h2>
                 </div>
 
                 <div class="bjj-plan-ref-grid bjj-reveal">
